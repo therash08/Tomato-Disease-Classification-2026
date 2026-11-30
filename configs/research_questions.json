@@ -1,0 +1,22 @@
+{
+    "RQ1": {
+        "question": "How well do models trained on PlantVillage generalize to unseen PlantCity images?",
+        "hypothesis": "Standard deep learning models perform worse on external images than on internal test images."
+    },
+    "RQ2": {
+        "question": "Can foreground-consistent learning improve cross-domain classification performance?",
+        "hypothesis": "The proposed method achieves higher external Macro-F1 than a matched standard augmentation baseline."
+    },
+    "RQ3": {
+        "question": "Can counterfactual consistency reduce background dependency in disease classification?",
+        "hypothesis": "The proposed method produces more stable predictions under controlled background changes."
+    },
+    "RQ4": {
+        "question": "Can prediction disagreement improve uncertainty estimation under domain shift?",
+        "hypothesis": "Disagreement-aware uncertainty detects incorrect predictions better than confidence-only estimation."
+    },
+    "RQ5": {
+        "question": "Does the proposed model focus more on relevant leaf disease symptoms?",
+        "hypothesis": "The proposed model achieves better symptom localization when evaluated against verified reference annotations."
+    }
+}

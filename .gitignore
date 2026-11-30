@@ -1,0 +1,30 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Dataset folders
+PlantCity_Tomato/
+PlantVillage_Tomato_10Classes/
+
+# Model outputs and checkpoints
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoint
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

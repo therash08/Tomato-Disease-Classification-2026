@@ -1,0 +1,35 @@
+{
+    "research_title": "Foreground-Consistent Learning for Robust and Reliable Cross-Domain Tomato Leaf Disease Classification",
+    "status": "provisional",
+    "source_dataset": "PlantVillage",
+    "external_dataset": "PlantCity",
+    "expected_classes": 8,
+    "source_split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "group_aware_splitting": true,
+    "external_protocol": {
+        "training": false,
+        "fine_tuning": false,
+        "hyperparameter_tuning": false,
+        "original_images_only": true,
+        "independent_testing": true
+    },
+    "primary_metric": "External Macro-F1",
+    "random_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "image_size": 224,
+    "research_objectives": [
+        "Control image-family data leakage",
+        "Improve cross-domain generalization",
+        "Reduce background shortcut learning",
+        "Evaluate prediction uncertainty and calibration",
+        "Evaluate model explainability",
+        "Perform statistical and computational analysis"
+    ]
+}

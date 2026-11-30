@@ -1,0 +1,9 @@
+candidate_class,plantvillage_class,plantcity_class,mapping_status,compatibility,proposed_primary,class_id
+Bacterial_Spot,Tomato___Bacterial_spot,tomato_bacterial_spot,Name matched,Direct category match,True,0
+Early_Blight,Tomato___Early_blight,tomato_early_blight,Name matched,Direct category match,True,1
+Healthy,Tomato___healthy,tomato_healthy_leaf,Name matched,Direct category match,True,2
+Late_Blight,Tomato___Late_blight,tomato_late_blight,Name matched,Direct category match,True,3
+Leaf_Mold,Tomato___Leaf_Mold,tomato_leaf_mold,Name matched,Direct category match,True,4
+Septoria_Leaf_Spot,Tomato___Septoria_leaf_spot,tomato_septoria_leaf,Name matched,Direct category match,True,5
+Spider_Mites,Tomato___Spider_mites Two-spotted_spider_mite,tomato spider mites,Verification required,Broader category match,True,6
+Leaf_Curl,Tomato___Tomato_Yellow_Leaf_Curl_Virus,tomato_leaf_curl,Verification required,Biological equivalence unresolved,False,7
