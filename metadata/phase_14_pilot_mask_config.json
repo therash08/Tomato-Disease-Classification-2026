@@ -1,0 +1,40 @@
+{
+    "phase": "14",
+    "version": "pilot_v1",
+    "method": "HSV-Lab-guided GrabCut",
+    "selection_seed": 42,
+    "samples_per_class": 4,
+    "strong_foreground_hue": [
+        20,
+        95
+    ],
+    "strong_foreground_min_saturation": 65,
+    "strong_foreground_min_value": 45,
+    "probable_foreground_hue": [
+        12,
+        100
+    ],
+    "probable_foreground_min_saturation": 35,
+    "probable_foreground_min_value": 25,
+    "border_fraction": 0.05,
+    "background_distance_threshold": 18,
+    "probable_foreground_distance_threshold": 22,
+    "grabcut_iterations": 5,
+    "minimum_seed_pixels": 20,
+    "foreground_area_review_range": [
+        0.08,
+        0.95
+    ],
+    "largest_component_share_review_threshold": 0.85,
+    "border_foreground_review_threshold": 0.3,
+    "mask_resolution": "Original image resolution",
+    "mask_values": [
+        0,
+        255
+    ],
+    "postprocessing": "None",
+    "class_specific_thresholds": false,
+    "ground_truth_masks_available": false,
+    "external_images_used": 0,
+    "status": "CANDIDATE_NOT_FINALIZED"
+}

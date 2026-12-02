@@ -1,0 +1,16 @@
+{
+    "method": "Official PlantVillage segmented image",
+    "repository_commit": [
+        "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a"
+    ],
+    "mapping_sha256": "e40eb5451a2e9b2554a47c2ef1f03da2e0e282dca5fb7b6d4145a33b44089338",
+    "training_manifest_sha256": "1170af955b2b38b02cbfac7ecdf15bee7cf74a5ac74d82f704a9e7d3e01a8e1a",
+    "background_threshold": 15,
+    "minimum_alignment": 0.5,
+    "foreground_area_range": [
+        0.08,
+        0.95
+    ],
+    "manual_annotation_required": false,
+    "external_images_used": 0
+}

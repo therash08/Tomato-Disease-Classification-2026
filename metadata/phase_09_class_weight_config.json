@@ -1,0 +1,56 @@
+{
+    "source_dataset": "PlantVillage",
+    "source_split": "train",
+    "training_images": 6070,
+    "training_families": 1518,
+    "num_classes": 7,
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "class_names": [
+        "Bacterial_Spot",
+        "Early_Blight",
+        "Healthy",
+        "Late_Blight",
+        "Leaf_Mold",
+        "Septoria_Leaf_Spot",
+        "Spider_Mites"
+    ],
+    "uniform_weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+    ],
+    "balanced_class_weights": [
+        0.5831491978095878,
+        1.2387755102040816,
+        1.2405477212344165,
+        1.3464951197870452,
+        1.2981180496150555,
+        1.2387755102040816,
+        0.7398829839102876
+    ],
+    "family_balanced_weights": [
+        0.5829493087557603,
+        1.2391836734693877,
+        1.2391836734693877,
+        1.346938775510204,
+        1.298545765611634,
+        1.2391836734693877,
+        0.7401267674305217
+    ],
+    "weight_formula": "N / (K * n_c)",
+    "default_reference_loss": "Unweighted CrossEntropyLoss",
+    "weighting_status": "CANDIDATE_NOT_APPLIED",
+    "oversampling_applied": false
+}

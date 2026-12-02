@@ -1,0 +1,44 @@
+{
+    "phase": "10",
+    "image_size": [
+        224,
+        224
+    ],
+    "num_channels": 3,
+    "color_mode": "RGB",
+    "resize_method": "Fixed-size full-frame resize",
+    "interpolation": "Bilinear",
+    "antialias": true,
+    "preserve_aspect_ratio": false,
+    "pixel_scaling": "0-255 to 0-1",
+    "normalization": "ImageNet",
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "tensor_shape": [
+        3,
+        224,
+        224
+    ],
+    "tensor_dtype": "float32",
+    "cropping": false,
+    "padding": false,
+    "histogram_equalization": false,
+    "clahe": false,
+    "noise_removal": false,
+    "augmentation_applied": false,
+    "processing_mode": "On-the-fly",
+    "offline_image_modification": false,
+    "external_statistics_used": false,
+    "exif_orientation_transform": false,
+    "seed": 42,
+    "torch_version": "2.8.0+cu126",
+    "torchvision_version": "0.23.0+cu126"
+}

@@ -1,0 +1,54 @@
+{
+    "phase": "11",
+    "source_dataset": "PlantVillage",
+    "source_split": "train",
+    "image_size": [
+        224,
+        224
+    ],
+    "horizontal_flip_probability": 0.5,
+    "brightness_range": [
+        0.9,
+        1.1
+    ],
+    "contrast_range": [
+        0.9,
+        1.1
+    ],
+    "saturation_range": [
+        0.95,
+        1.05
+    ],
+    "rotation": false,
+    "vertical_flip": false,
+    "hue_adjustment": false,
+    "random_crop": false,
+    "random_erasing": false,
+    "gaussian_blur": false,
+    "mixup": false,
+    "cutmix": false,
+    "oversampling": false,
+    "processing_mode": "On-the-fly",
+    "augmentation_split": "train",
+    "validation_augmentation": false,
+    "internal_test_augmentation": false,
+    "external_test_augmentation": false,
+    "shared_geometry_for_image_and_mask": true,
+    "photometric_order": [
+        "brightness",
+        "contrast",
+        "saturation"
+    ],
+    "normalization": "ImageNet",
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "seed": 42
+}

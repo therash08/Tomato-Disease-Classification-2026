@@ -1,0 +1,22 @@
+{
+    "phase": "12",
+    "batch_size": 16,
+    "num_workers": 0,
+    "pin_memory": true,
+    "drop_last": false,
+    "training_shuffle": true,
+    "evaluation_shuffle": false,
+    "training_augmentation": true,
+    "evaluation_augmentation": false,
+    "weighted_sampler": false,
+    "seed": 42,
+    "image_size": [
+        224,
+        224
+    ],
+    "num_classes": 7,
+    "augmentation_rng": "Independent dataset generator",
+    "sampler_rng": "Independent DataLoader generator",
+    "external_loader_created": false,
+    "external_evaluation_requires_model_freeze": true
+}

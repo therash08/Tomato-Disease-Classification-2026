@@ -1,0 +1,23 @@
+{
+    "model": "FCL-ResNet18",
+    "pretrained": "IMAGENET1K_V1",
+    "num_classes": 7,
+    "batch_size": 16,
+    "max_epochs": 15,
+    "min_epochs": 8,
+    "patience": 5,
+    "learning_rate": 0.0001,
+    "optimizer": "AdamW",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "consistency_loss": "Jensen-Shannon divergence",
+    "quality_weighting": "Alignment correlation",
+    "loss_normalization": "Original batch size",
+    "mixed_precision": true,
+    "baseline_config_sha256": "4b4029dee1188e6b5d95973132f6e15eebb7c5d3cbf9f9c35b76c6086ec0649d"
+}

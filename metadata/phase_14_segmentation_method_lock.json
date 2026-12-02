@@ -1,0 +1,67 @@
+{
+    "phase": "14",
+    "selected_candidate": "V2",
+    "method": "HSV-Lab GrabCut with shadow-aware refinement",
+    "mask_purpose": "Approximate foreground protection",
+    "selection_images": 21,
+    "held_out_audit_images": 21,
+    "audit_candidate_methods": [
+        "V1",
+        "V2"
+    ],
+    "selected_before_audit": true,
+    "segmentation_method_finalized": false,
+    "audit_used_for_threshold_tuning": false,
+    "audit_used_for_method_switching": false,
+    "boundary_tolerance_pixels": 2,
+    "v1_configuration_sha256": "989fbf1fe0ba50ae067b28dfb4d9f4cb97136eafe6362d9f34c12243be0e331e",
+    "v2_configuration_sha256": "9eeef239fd4ee76deac9aedd3950c90a787ab268617069a19898d4319ca1355f",
+    "reference_queue_sha256": "d0aa6fc2945f9e9d80900b4dd2ed38ee526f32f92f71bb9d68d721b8e82a0e84",
+    "selection_evaluation_sha256": "aef2a63675f4c0e10bbb9901c97c22c9bd8c0e2fb6088840c75e776faa4f0f92",
+    "selection_metrics": [
+        {
+            "Method": "V1",
+            "Images": 21,
+            "Mean_Dice": 0.8438246721749187,
+            "SD_Dice": 0.07500445130466406,
+            "Mean_IoU": 0.7364372152960409,
+            "SD_IoU": 0.107153627023735,
+            "Mean_Foreground_Precision": 0.7385786412625017,
+            "SD_Foreground_Precision": 0.10881775918239503,
+            "Mean_Foreground_Recall": 0.9967854962459749,
+            "SD_Foreground_Recall": 0.00585856469391546,
+            "Mean_Boundary_F1": 0.16704169948121012,
+            "SD_Boundary_F1": 0.12311967599546143,
+            "Failed_Masks": 0,
+            "Degenerate_Masks": 0
+        },
+        {
+            "Method": "V2",
+            "Images": 21,
+            "Mean_Dice": 0.8567279162884889,
+            "SD_Dice": 0.07195572542509802,
+            "Mean_IoU": 0.7555973109843572,
+            "SD_IoU": 0.10432566682699666,
+            "Mean_Foreground_Precision": 0.7579389426588379,
+            "SD_Foreground_Precision": 0.10604394760016424,
+            "Mean_Foreground_Recall": 0.9965918060581975,
+            "SD_Foreground_Recall": 0.005813532961376991,
+            "Mean_Boundary_F1": 0.1634543600126187,
+            "SD_Boundary_F1": 0.11869239746698867,
+            "Failed_Masks": 0,
+            "Degenerate_Masks": 0
+        }
+    ],
+    "selection_rationale": [
+        "Higher mean Dice and IoU than V1.",
+        "Higher mean foreground precision.",
+        "High recall relative to corrected manual references.",
+        "Lower boundary F1 remains a limitation."
+    ],
+    "limitations": [
+        "Residual shadow and background inclusion.",
+        "Reference masks are not expert-verified.",
+        "Foreground recall does not establish lesion recall.",
+        "Held-out audit results remain unknown."
+    ]
+}
