@@ -1,0 +1,5 @@
+review_id,image_path_a,image_path_b,standardized_class_a,standardized_class_b,visual_relationship,review_notes
+FR_0052,PlantCity_Tomato\test\tomato_early_blight\308.JPG,PlantCity_Tomato\train\tomato_early_blight\tomato_1165.jpg,Early_Blight,Early_Blight,,
+FR_0053,PlantCity_Tomato\train\tomato_early_blight\tomato_1053.jpg,PlantCity_Tomato\train\tomato_early_blight\tomato_1059.jpg,Early_Blight,Early_Blight,,
+FR_0054,PlantCity_Tomato\train\tomato_late_blight\tomato_558.jpg,PlantCity_Tomato\train\tomato_late_blight\tomato_561.jpg,Late_Blight,Late_Blight,,
+FR_0003,PlantVillage_Tomato_10Classes\Tomato___Late_blight\9c02c389-6bdc-45d6-96ca-bce46283d2ab___GHLB2 Leaf 8660.JPG,PlantVillage_Tomato_10Classes\Tomato___healthy\af78f888-bd62-44bb-8223-6be0cf0950fc___GH_HL Leaf 491.JPG,Late_Blight,Healthy,,

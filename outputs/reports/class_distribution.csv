@@ -1,0 +1,25 @@
+Dataset,Class,Image Count
+PlantVillage,Tomato___Bacterial_spot,2127
+PlantVillage,Tomato___Early_blight,1000
+PlantVillage,Tomato___healthy,1591
+PlantVillage,Tomato___Late_blight,1909
+PlantVillage,Tomato___Leaf_Mold,952
+PlantVillage,Tomato___Septoria_leaf_spot,1771
+PlantVillage,Tomato___Spider_mites Two-spotted_spider_mite,1676
+PlantVillage,Tomato___Tomato_Yellow_Leaf_Curl_Virus,5357
+PlantCity Train,tomato spider mites,508
+PlantCity Train,tomato_bacterial_spot,1305
+PlantCity Train,tomato_early_blight,1525
+PlantCity Train,tomato_healthy_leaf,1478
+PlantCity Train,tomato_late_blight,1112
+PlantCity Train,tomato_leaf_curl,1480
+PlantCity Train,tomato_leaf_mold,1510
+PlantCity Train,tomato_septoria_leaf,1258
+PlantCity Test,tomato spider mites,127
+PlantCity Test,tomato_bacterial_spot,400
+PlantCity Test,tomato_early_blight,400
+PlantCity Test,tomato_healthy_leaf,400
+PlantCity Test,tomato_late_blight,294
+PlantCity Test,tomato_leaf_curl,413
+PlantCity Test,tomato_leaf_mold,400
+PlantCity Test,tomato_septoria_leaf,341

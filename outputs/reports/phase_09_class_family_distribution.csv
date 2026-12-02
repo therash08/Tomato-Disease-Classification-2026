@@ -1,0 +1,8 @@
+Class_Name,Total_Families,Total_Images,Minimum_Family_Size,Maximum_Family_Size
+Bacterial_Spot,532,2127,3,4
+Early_Blight,250,999,3,4
+Healthy,250,999,3,4
+Late_Blight,230,920,4,4
+Leaf_Mold,238,952,4,4
+Septoria_Leaf_Spot,250,1000,4,4
+Spider_Mites,419,1676,4,4

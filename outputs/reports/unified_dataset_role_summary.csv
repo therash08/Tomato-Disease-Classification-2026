@@ -1,0 +1,4 @@
+dataset_folder,Total_Images,Primary_Images,Assigned_Family_Images,Unique_Families,Quarantined_Images,Source_Training_Candidates,External_Test_Candidates,Train_Reference_Images
+PlantCity Test,2731,2325,2731,1041,9,0,2316,0
+PlantCity Train,10088,8622,10088,2878,27,0,0,8595
+PlantVillage,16369,11012,11411,2854,0,8673,0,0

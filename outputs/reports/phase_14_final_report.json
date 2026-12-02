@@ -1,0 +1,30 @@
+{
+    "phase": "14",
+    "status": "FOREGROUND_PIPELINE_READY_WITH_LIMITATIONS",
+    "foreground_method": "Official PlantVillage segmented images",
+    "training_images": 6070,
+    "usable_masks": 5618,
+    "images_without_usable_masks": 452,
+    "mask_coverage": 0.9255354200988468,
+    "training_images_removed": 0,
+    "counterfactual_samples_tested": 7,
+    "counterfactual_variants_generated": 14,
+    "protected_pixel_preservation_verified": true,
+    "background_variation_verified": true,
+    "seed_reproducibility_verified": true,
+    "mask_manifest_sha256": "e13264fd5c53d777884d24a670893db7dc708752218846625cf23d22d4f7116c",
+    "counterfactual_config_sha256": "a45016ff159d8dd7bc35a0d8f482d8fb1eb12c7786f5a4ecd8a0ba0f42e13809",
+    "source_split_locked": true,
+    "external_protocol_locked": true,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "additional_manual_annotation": false,
+    "model_training_started": false,
+    "limitations": [
+        "Foreground masks are approximate.",
+        "Mask availability varies across classes.",
+        "Independent manual mask audit was not completed.",
+        "Synthetic backgrounds may not represent real field conditions.",
+        "Paired training augmentation remains to be implemented."
+    ]
+}

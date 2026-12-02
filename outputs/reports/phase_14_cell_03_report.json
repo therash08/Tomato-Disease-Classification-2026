@@ -1,0 +1,23 @@
+{
+    "phase": "14",
+    "cell": "03",
+    "status": "SELECTION_REFERENCE_MASKS_ANNOTATED",
+    "selection_seed": 1403,
+    "total_reference_images": 42,
+    "selection_images": 21,
+    "selection_masks_completed": 21,
+    "audit_images": 21,
+    "audit_images_annotated": 0,
+    "reference_queue_sha256": "d0aa6fc2945f9e9d80900b4dd2ed38ee526f32f92f71bb9d68d721b8e82a0e84",
+    "pilot_families_excluded": true,
+    "source_training_only": true,
+    "internal_test_images_used": 0,
+    "external_test_images_used": 0,
+    "gpu_computation_used": false,
+    "limitations": [
+        "Reference masks require human annotation.",
+        "Manual annotation quality is not yet verified.",
+        "Reference sample size is limited.",
+        "Final segmentation method remains undecided."
+    ]
+}

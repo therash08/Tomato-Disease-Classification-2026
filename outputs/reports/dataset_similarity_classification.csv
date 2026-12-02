@@ -1,0 +1,7 @@
+dataset_folder_a,dataset_folder_b,High Similarity,Possible Similarity,Low Similarity,Total
+PlantCity Test,PlantCity Test,2945,14,9,2968
+PlantCity Test,PlantCity Train,25818,217,406,26441
+PlantCity Test,PlantVillage,0,0,4,4
+PlantCity Train,PlantCity Train,34977,620,1273,36870
+PlantCity Train,PlantVillage,0,0,12,12
+PlantVillage,PlantVillage,0,78,1458,1536

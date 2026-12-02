@@ -1,0 +1,8 @@
+standardized_class,Total_Images,Grouped_Images,Unresolved_Images,Coverage_Percent
+Bacterial_Spot,2127,2127,0,100.0
+Early_Blight,1000,999,1,99.9
+Healthy,1585,999,586,63.03
+Late_Blight,1901,920,981,48.4
+Leaf_Mold,952,952,0,100.0
+Septoria_Leaf_Spot,1771,1000,771,56.47
+Spider_Mites,1676,1676,0,100.0

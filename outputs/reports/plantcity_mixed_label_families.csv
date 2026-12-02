@@ -1,0 +1,4 @@
+candidate_family_id,Total_Images,Train_Images,Test_Images,Class_Count,Classes,Strict_Subfamilies,Similarity_Edges,Edge_Density,Train_Test_Overlap,Label_Conflict
+PC_00110,12,9,3,2,Leaf_Mold | Spider_Mites,1,66,1.0,True,True
+PC_00115,12,9,3,2,Leaf_Mold | Spider_Mites,1,66,1.0,True,True
+PC_00116,12,9,3,2,Leaf_Mold | Spider_Mites,1,66,1.0,True,True

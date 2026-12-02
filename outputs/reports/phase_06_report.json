@@ -1,0 +1,32 @@
+{
+    "phase": "06",
+    "name": "Near-Duplicate Detection",
+    "status": "SCREENING_COMPLETED",
+    "images_analyzed": 29188,
+    "total_candidate_pairs": 67831,
+    "high_similarity_pairs": 63740,
+    "possible_similarity_pairs": 929,
+    "low_similarity_pairs": 3162,
+    "cross_dataset_candidates": 16,
+    "high_similarity_label_conflicts": 96,
+    "priority_review_pairs": 204,
+    "manual_verification": "Pending",
+    "image_family_grouping": "Pending",
+    "checks": {
+        "manifest_image_count": true,
+        "unique_manifest_paths": true,
+        "candidate_count": true,
+        "candidate_accounting": true,
+        "unique_candidate_pairs": true,
+        "no_self_comparisons": true,
+        "valid_candidate_indices": true,
+        "candidate_paths_match": true,
+        "complete_similarity_scores": true,
+        "finite_similarity_scores": true,
+        "classification_consistency": true,
+        "category_accounting": true,
+        "cross_dataset_candidate_count": true,
+        "high_similarity_conflict_count": true,
+        "no_premature_duplicate_confirmation": true
+    }
+}

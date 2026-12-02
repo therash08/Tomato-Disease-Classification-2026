@@ -1,0 +1,24 @@
+{
+    "phase": "13",
+    "cell": "06",
+    "model": "ResNet18",
+    "status": "REPEATED_SEED_EXPERIMENTS_COMPLETED",
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_experiments": 3,
+    "all_best_checkpoints_verified": true,
+    "reference_seed_42_unchanged": true,
+    "same_locked_dataset_split": true,
+    "same_training_configuration": true,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "comparison_file": "outputs\\reports\\phase_13_resnet18_multiseed_validation_results.csv",
+    "limitations": [
+        "Results are from source validation only.",
+        "All seeds share the same locked dataset split.",
+        "Seed variation does not measure dataset sampling uncertainty."
+    ]
+}

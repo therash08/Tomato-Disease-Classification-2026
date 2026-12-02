@@ -1,0 +1,37 @@
+{
+    "phase": "10",
+    "cell": "01",
+    "name": "Preprocessing Configuration and Tensor Verification",
+    "status": "BASE_PREPROCESSING_VERIFIED",
+    "image_size": 224,
+    "num_classes": 7,
+    "training_samples_tested": 7,
+    "external_images_processed": 0,
+    "original_images_modified": 0,
+    "augmentation_applied": false,
+    "gpu_computation_used": false,
+    "config_sha256": "b4d2b386e86a6bca308da5fbf17fe3946fdd3506f940041d2d3b5e5624bd12aa",
+    "passed_checks": 14,
+    "total_checks": 14,
+    "checks": {
+        "source_split_locked": true,
+        "external_protocol_locked": true,
+        "training_image_count_correct": true,
+        "seven_training_classes": true,
+        "training_samples_only": true,
+        "plantvillage_samples_only": true,
+        "one_sample_per_class": true,
+        "sample_file_hashes_match": true,
+        "correct_tensor_shapes": true,
+        "float32_tensor_dtype": true,
+        "valid_scaled_pixel_ranges": true,
+        "no_nan_or_infinite_values": true,
+        "deterministic_preprocessing": true,
+        "normalization_correct": true
+    },
+    "limitations": [
+        "Fixed-size resizing may distort non-square images.",
+        "Preprocessing smoke tests cover seven training images only.",
+        "External image provenance and biological independence remain unverified."
+    ]
+}

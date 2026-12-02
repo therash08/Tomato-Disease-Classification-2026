@@ -1,0 +1,34 @@
+{
+    "phase": "13",
+    "cell": "12",
+    "model": "EfficientNet-B0",
+    "status": "EFFICIENTNET_B0_MULTISEED_TRAINING_COMPLETED",
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_experiments": 3,
+    "total_parameters": 4016515,
+    "all_best_checkpoints_verified": true,
+    "previous_baseline_artifacts_unchanged": true,
+    "protected_models": [
+        "resnet18",
+        "resnet50"
+    ],
+    "same_locked_dataset_split": true,
+    "same_training_configuration": true,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "total_training_minutes": 30.491714076667265,
+    "total_completed_epochs": 38,
+    "total_skipped_amp_updates": 0,
+    "configuration_sha256": "630da9f685386c8d46032a62b54943a5e7eaec11bcafaabc2f024bb8fe753dcc",
+    "comparison_file": "outputs\\reports\\phase_13_efficientnet_b0_multiseed_validation_results.csv",
+    "limitations": [
+        "All metrics represent source validation performance.",
+        "Three seeds share the same locked dataset split.",
+        "Shared hyperparameters may not be optimal for every architecture.",
+        "Independent internal and external evaluation is pending."
+    ]
+}

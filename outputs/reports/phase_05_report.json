@@ -1,0 +1,22 @@
+{
+    "phase": "05",
+    "name": "Exact Duplicate Detection",
+    "status": "COMPLETED",
+    "original_images": 29334,
+    "retained_images": 29188,
+    "excluded_images": 146,
+    "duplicate_groups": 146,
+    "checks": {
+        "original_image_count": true,
+        "retained_image_count": true,
+        "excluded_image_count": true,
+        "all_images_accounted_for": true,
+        "unique_file_hashes": true,
+        "unique_pixel_hashes": true,
+        "unique_image_paths": true,
+        "no_missing_hashes": true,
+        "no_cross_dataset_exact_overlap": true,
+        "no_cross_folder_exact_overlap": true,
+        "no_conflicting_exact_labels": true
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "phase": "13",
+    "cell": "09",
+    "model": "ResNet50",
+    "status": "RESNET50_MULTISEED_TRAINING_COMPLETED",
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_experiments": 3,
+    "total_parameters": 23522375,
+    "all_best_checkpoints_verified": true,
+    "resnet18_artifacts_unchanged": true,
+    "same_locked_dataset_split": true,
+    "same_training_configuration": true,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "total_training_minutes": 34.87165161333275,
+    "total_completed_epochs": 36,
+    "total_skipped_amp_updates": 0,
+    "configuration_sha256": "dd30d511b4506fd2c8b64b10eb5da4ad088a0dc02e7e36123ff5c047465db154",
+    "comparison_file": "outputs\\reports\\phase_13_resnet50_multiseed_validation_results.csv",
+    "limitations": [
+        "All metrics represent source validation performance.",
+        "Three seeds share the same locked source split.",
+        "Shared hyperparameters are not necessarily optimal for every architecture.",
+        "Independent internal and external evaluation is pending."
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "phase": "08",
+    "cell": "04D",
+    "name": "Corrected PlantCity Provenance Reconciliation",
+    "status": "COMPLETED",
+    "all_class_train_remaining": 10061,
+    "all_class_test_remaining": 2722,
+    "primary_train_remaining": 8595,
+    "primary_test_remaining": 2316,
+    "reserved_class": "Leaf_Curl",
+    "checks": {
+        "original_train_10176": true,
+        "original_test_2775": true,
+        "all_8_class_official_counts_match": true,
+        "exact_train_retained_10088": true,
+        "exact_test_retained_2731": true,
+        "train_exact_removed_88": true,
+        "test_exact_removed_44": true,
+        "train_quarantine_27": true,
+        "test_quarantine_9": true,
+        "all_class_train_remaining_10061": true,
+        "all_class_test_remaining_2722": true,
+        "primary_train_original_8696": true,
+        "primary_test_original_2362": true,
+        "primary_train_exact_8622": true,
+        "primary_test_exact_2325": true,
+        "primary_train_final_8595": true,
+        "primary_test_final_2316": true,
+        "quarantine_is_inside_exact_manifest": true
+    }
+}

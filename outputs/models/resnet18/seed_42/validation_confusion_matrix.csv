@@ -1,0 +1,8 @@
+,Bacterial_Spot,Early_Blight,Healthy,Late_Blight,Leaf_Mold,Septoria_Leaf_Spot,Spider_Mites
+Bacterial_Spot,320,0,0,0,0,0,0
+Early_Blight,0,146,0,0,0,0,2
+Healthy,0,0,148,0,0,0,0
+Late_Blight,0,2,0,138,0,0,0
+Leaf_Mold,0,0,0,0,144,0,0
+Septoria_Leaf_Spot,0,0,0,0,0,148,0
+Spider_Mites,0,0,0,0,0,0,252

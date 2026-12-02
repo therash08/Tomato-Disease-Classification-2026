@@ -1,0 +1,2 @@
+original_family_a,original_family_b,refined_family_id,candidate_pairs,visual_decision,reason,disease_class,image_deletion,label_change,decision_status
+PC_01026,PC_01027,PC_01026,5,Same Image Modified,Identical perceptual hashes and highly similar aligned images,Septoria_Leaf_Spot,False,False,Provisional Visual Family Merge

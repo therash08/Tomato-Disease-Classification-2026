@@ -1,0 +1,4 @@
+conservative_dependency_block_id,Total_Images,Base_Families,Class_Count,Disease_Classes,Local_Train_Images,Local_Test_Images,External_Candidate_Images,Quarantined_Images,Contains_Mixed_Labels,Contains_Quarantine,Requires_Conflict_Review
+PC_DEP::PC_00110,12,1,2,Leaf_Mold | Spider_Mites,9,3,0,12,True,True,True
+PC_DEP::PC_00115,12,1,2,Leaf_Mold | Spider_Mites,9,3,0,12,True,True,True
+PC_DEP::PC_00116,12,1,2,Leaf_Mold | Spider_Mites,9,3,0,12,True,True,True

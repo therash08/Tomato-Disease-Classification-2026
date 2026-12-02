@@ -1,0 +1,9 @@
+Class,Expected_Raw_Test,Local_Test,Test_Match,Expected_Augmented_Train,Local_Train,Train_Match
+Bacterial_Spot,400,400,True,1305,1305,True
+Early_Blight,400,400,True,1525,1525,True
+Healthy,400,385,False,1478,1448,False
+Late_Blight,294,282,False,1112,1088,False
+Leaf_Curl,413,406,False,1480,1466,False
+Leaf_Mold,400,396,False,1510,1502,False
+Septoria_Leaf_Spot,341,335,False,1258,1246,False
+Spider_Mites,127,127,True,508,508,True

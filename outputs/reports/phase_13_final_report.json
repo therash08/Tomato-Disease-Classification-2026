@@ -1,0 +1,419 @@
+{
+    "phase": "13",
+    "cell": "17",
+    "status": "BASELINE_PHASE_COMPLETED_WITH_LIMITATIONS",
+    "completed_models": [
+        "resnet18",
+        "resnet50",
+        "efficientnet_b0",
+        "mobilenet_v3_large"
+    ],
+    "completed_experiments": 12,
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "training_images": 6070,
+    "validation_images": 1300,
+    "total_training_epochs": 148,
+    "total_training_minutes": 112.85210927666581,
+    "total_skipped_amp_updates": 0,
+    "selection_metric": "Source validation Macro-F1",
+    "evaluation_scope": "PlantVillage validation only",
+    "primary_external_metric": "Dependency-block-weighted Macro-F1",
+    "source_split_locked": true,
+    "external_protocol_locked": true,
+    "baseline_checkpoints_verified": true,
+    "baseline_checkpoint_registry": {
+        "resnet18": {
+            "model_name": "ResNet18",
+            "configuration": {
+                "file": "metadata\\phase_13_resnet18_config.json",
+                "sha256": "4b4029dee1188e6b5d95973132f6e15eebb7c5d3cbf9f9c35b76c6086ec0649d"
+            },
+            "final_report": {
+                "file": "outputs\\reports\\phase_13_resnet18_final_report.json",
+                "sha256": "e9ea3e16e30070d9bdfe38e4cad265439170864752a2e1773a7f673e3e5626ae"
+            },
+            "seed_artifacts": {
+                "42": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\resnet18\\seed_42\\best_model.pt",
+                        "sha256": "9baad195b1eac396a30ca6b5e455c39bf17628b60400532ee88672d18fa0025a"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\resnet18\\seed_42\\training_history.csv",
+                        "sha256": "e54b67929a85f5bafb11e40ac37c74ee8b949fdbbdd177dc0e11174ed0067422"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_resnet18_seed42_report.json",
+                        "sha256": "b4f58ff53799da54c92e3c6b90cee5c82290aab404460d7378c6b6d5b0dded2d"
+                    }
+                },
+                "123": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\resnet18\\seed_123\\best_model.pt",
+                        "sha256": "019a1b21be2b49cc9701d3f1c8ac246f63e4773224dee232f5094ce43cfd3fc8"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\resnet18\\seed_123\\training_history.csv",
+                        "sha256": "4e891cd7152a8309e9f5f5577db45d2757ec570488d2e550d87df65c6622b30f"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_resnet18_seed123_report.json",
+                        "sha256": "b808d216f49b90691cfd1119b597e8385be92d60cb39ccd14d414e2f73bda9bd"
+                    }
+                },
+                "2026": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\resnet18\\seed_2026\\best_model.pt",
+                        "sha256": "8c817790c473a309ef53f1c22d9cffca60b4d4a4a226c4a54468903a281cfc29"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\resnet18\\seed_2026\\training_history.csv",
+                        "sha256": "ec7cd794b782138a504cbb9f7e2bf69dbb25f4b8bd8dff232266484b0fe2f605"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_resnet18_seed2026_report.json",
+                        "sha256": "1afd29131fb026fbdc94e685f34bc887633f0a66ac4d7f81f9626b35813c0390"
+                    }
+                }
+            }
+        },
+        "resnet50": {
+            "model_name": "ResNet50",
+            "configuration": {
+                "file": "metadata\\phase_13_resnet50_config.json",
+                "sha256": "dd30d511b4506fd2c8b64b10eb5da4ad088a0dc02e7e36123ff5c047465db154"
+            },
+            "final_report": {
+                "file": "outputs\\reports\\phase_13_resnet50_final_report.json",
+                "sha256": "043e4ddfae63b97da5c8894de4743983e0afe9e4a33c5a4db841a64375920baf"
+            },
+            "seed_artifacts": {
+                "42": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\resnet50\\seed_42\\best_model.pt",
+                        "sha256": "d59702aa86b3c7450292622038a470c0afef1932735a387725d597e8e4ccfeaf"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\resnet50\\seed_42\\training_history.csv",
+                        "sha256": "7a81ee7546d89e30eb594aecb858d7211ac353828633e51f0c7e9404aded5c97"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_resnet50_seed42_report.json",
+                        "sha256": "53b109f6f3b393dd91d0c9fcfabcdc473166387975220ec3fba39f06cf7ba1bb"
+                    }
+                },
+                "123": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\resnet50\\seed_123\\best_model.pt",
+                        "sha256": "8eab32710a299bd9cc9b4be961a2eee8a9ad9289a0bada6c62ed8f10ccb35585"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\resnet50\\seed_123\\training_history.csv",
+                        "sha256": "7b4973e0714cf6f4079aaabec64ee62f508859bc0613db6d4e5140ca9e7b2ce6"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_resnet50_seed123_report.json",
+                        "sha256": "9c019b16f759a208157ac6ef543bfa96bc6201c172f0c9a67cad42a4f63d9125"
+                    }
+                },
+                "2026": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\resnet50\\seed_2026\\best_model.pt",
+                        "sha256": "a88f969c710a030f2233b845406a14f2e1335142d726046e6cdc802423712782"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\resnet50\\seed_2026\\training_history.csv",
+                        "sha256": "258e55dd2713deaa0883cfce372cc35f8637b1b93d48166ace40fe8a1f5a4d83"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_resnet50_seed2026_report.json",
+                        "sha256": "131e94b8dd7b83e54a3e3169f33eaecde941314f11d96447b1d5b21eeafc9264"
+                    }
+                }
+            }
+        },
+        "efficientnet_b0": {
+            "model_name": "EfficientNet-B0",
+            "configuration": {
+                "file": "metadata\\phase_13_efficientnet_b0_config.json",
+                "sha256": "630da9f685386c8d46032a62b54943a5e7eaec11bcafaabc2f024bb8fe753dcc"
+            },
+            "final_report": {
+                "file": "outputs\\reports\\phase_13_efficientnet_b0_final_report.json",
+                "sha256": "13d4e937fd44efbcb488f28893df4f720e007579032f3abba9809d2958a1521b"
+            },
+            "seed_artifacts": {
+                "42": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\efficientnet_b0\\seed_42\\best_model.pt",
+                        "sha256": "f4aa458d0214c589b3dcd4038841e5acc83bd461c427f70b1b66c6a9cecd20b2"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\efficientnet_b0\\seed_42\\training_history.csv",
+                        "sha256": "a194e795e139dcf09050899da828a31f334de4826bb87ca25ab4953a04e3612d"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_efficientnet_b0_seed42_report.json",
+                        "sha256": "2af701f438a4d6df841fa573739a72d6bda68e7a9b0df4e01345bfa64224ab59"
+                    }
+                },
+                "123": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\efficientnet_b0\\seed_123\\best_model.pt",
+                        "sha256": "6f943570b1ab22b3e1c2d456ac0120821a3f6ef01e3333702d1644582e124665"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\efficientnet_b0\\seed_123\\training_history.csv",
+                        "sha256": "abca92e7b6ff956879b4f09ff5dade6a3e1926a820dfb610783b15925bc156c4"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_efficientnet_b0_seed123_report.json",
+                        "sha256": "85ca9198548ad2090106bc12d7c9a24b6ddace1d82ebdf931ae792dc8175087d"
+                    }
+                },
+                "2026": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\efficientnet_b0\\seed_2026\\best_model.pt",
+                        "sha256": "6021b6b6fbfc525b441b46d7a0c0b19e8e14e63a917cdbefec2fb0cf2069ae36"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\efficientnet_b0\\seed_2026\\training_history.csv",
+                        "sha256": "afea230020d6c27df85651a75105675aec09c6da8e3c440efc9d8798ed6e47a0"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_efficientnet_b0_seed2026_report.json",
+                        "sha256": "d5a25229d4f5820a965422fb8a313bb058838566f24a3f59d43316b651b1a150"
+                    }
+                }
+            }
+        },
+        "mobilenet_v3_large": {
+            "model_name": "MobileNetV3-Large",
+            "configuration": {
+                "file": "metadata\\phase_13_mobilenet_v3_large_config.json",
+                "sha256": "77dba0d4118a0a9ecb3e4ac26d2b24280d8b6385b3ca73047172d42720cbce60"
+            },
+            "final_report": {
+                "file": "outputs\\reports\\phase_13_mobilenet_v3_large_final_report.json",
+                "sha256": "efa43bce410c6b371781d8a0e1cdd5b958405a34fe3fb3f09fa6e2e55cbbcd80"
+            },
+            "seed_artifacts": {
+                "42": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\mobilenet_v3_large\\seed_42\\best_model.pt",
+                        "sha256": "e7ec2f5f237040deeb3d615412497883a486b624cc72caf252c4c3648002c0dd"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\mobilenet_v3_large\\seed_42\\training_history.csv",
+                        "sha256": "339bf11f1af7f36163638208c0c94b18c8422be391fe4317f08ae88bbc341303"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_mobilenet_v3_large_seed42_report.json",
+                        "sha256": "41cf8c0e89ccaf8db5e811a5dd11c1f92c94102fcf3fe2feaa67b9f9e6c86fe7"
+                    }
+                },
+                "123": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\mobilenet_v3_large\\seed_123\\best_model.pt",
+                        "sha256": "fb5e5faa6e8fa324a76e690ecb2784a954f935612c6a6a2fd7793565d92c0ffb"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\mobilenet_v3_large\\seed_123\\training_history.csv",
+                        "sha256": "0b9c4195220bebb83153a23c3268acf4facafa62c0d057b0ad6e7f2d5502bf67"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_mobilenet_v3_large_seed123_report.json",
+                        "sha256": "9754d5250178de46a4dccebbe2594435437537f19d734df54b3aa76f4c884535"
+                    }
+                },
+                "2026": {
+                    "best_checkpoint": {
+                        "file": "outputs\\models\\mobilenet_v3_large\\seed_2026\\best_model.pt",
+                        "sha256": "685bfeeb02bb77f46bf68a6239ba5364d717902cfc604cf1417c2531a20dcf51"
+                    },
+                    "training_history": {
+                        "file": "outputs\\models\\mobilenet_v3_large\\seed_2026\\training_history.csv",
+                        "sha256": "49faa4f5ec1df171781089cb7afd6110d8aa8feb9129444d66e3ba93e8e0b60b"
+                    },
+                    "experiment_report": {
+                        "file": "outputs\\reports\\phase_13_mobilenet_v3_large_seed2026_report.json",
+                        "sha256": "01463d00803c198e39a168b4bd549324136da7d143103e5e42676894a5f7a5c3"
+                    }
+                }
+            }
+        }
+    },
+    "global_model_freeze_completed": false,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "new_model_training": false,
+    "gpu_computation_used": false,
+    "performance_summary": [
+        {
+            "Model": "ResNet18",
+            "Accuracy (%)": 99.71794871794872,
+            "Macro Precision (%)": 99.69408856035865,
+            "Macro Recall (%)": 99.63136605993748,
+            "Macro-F1 (%)": 99.66027746975173,
+            "Balanced Accuracy (%)": 99.63136605993748,
+            "Validation Loss": 0.01569954546907003
+        },
+        {
+            "Model": "ResNet50",
+            "Accuracy (%)": 99.79487179487178,
+            "Macro Precision (%)": 99.7735134179281,
+            "Macro Recall (%)": 99.77167218238647,
+            "Macro-F1 (%)": 99.77180392026925,
+            "Balanced Accuracy (%)": 99.77167218238647,
+            "Validation Loss": 0.008272388705867903
+        },
+        {
+            "Model": "EfficientNet-B0",
+            "Accuracy (%)": 99.74358974358974,
+            "Macro Precision (%)": 99.69674026274784,
+            "Macro Recall (%)": 99.70180639823498,
+            "Macro-F1 (%)": 99.69759175245377,
+            "Balanced Accuracy (%)": 99.70180639823498,
+            "Validation Loss": 0.012394147267464994
+        },
+        {
+            "Model": "MobileNetV3-Large",
+            "Accuracy (%)": 99.69230769230768,
+            "Macro Precision (%)": 99.62293145684934,
+            "Macro Recall (%)": 99.65475041367898,
+            "Macro-F1 (%)": 99.63800399688903,
+            "Balanced Accuracy (%)": 99.65475041367898,
+            "Validation Loss": 0.015441140410618155
+        }
+    ],
+    "training_stability": [
+        {
+            "Model": "ResNet18",
+            "Number_of_Runs": 3,
+            "Accuracy SD (pp)": 0.044411559168426436,
+            "Macro Precision SD (pp)": 0.06984151261589763,
+            "Macro Recall SD (pp)": 0.05917093231017273,
+            "Macro-F1 SD (pp)": 0.06499473792096751,
+            "Balanced Accuracy SD (pp)": 0.05917093231017273
+        },
+        {
+            "Model": "ResNet50",
+            "Number_of_Runs": 3,
+            "Accuracy SD (pp)": 0.11750194089630239,
+            "Macro Precision SD (pp)": 0.16528889143056097,
+            "Macro Recall SD (pp)": 0.12502819687527716,
+            "Macro-F1 SD (pp)": 0.14587386683456022,
+            "Balanced Accuracy SD (pp)": 0.12502819687527716
+        },
+        {
+            "Model": "EfficientNet-B0",
+            "Number_of_Runs": 3,
+            "Accuracy SD (pp)": 0.044411559168426436,
+            "Macro Precision SD (pp)": 0.0695452119905867,
+            "Macro Recall SD (pp)": 0.05109111085885405,
+            "Macro-F1 SD (pp)": 0.057246563436334066,
+            "Balanced Accuracy SD (pp)": 0.05109111085885405
+        },
+        {
+            "Model": "MobileNetV3-Large",
+            "Number_of_Runs": 3,
+            "Accuracy SD (pp)": 0.0769230769230731,
+            "Macro Precision SD (pp)": 0.07706139327228181,
+            "Macro Recall SD (pp)": 0.10204081632653583,
+            "Macro-F1 SD (pp)": 0.08995684801442368,
+            "Balanced Accuracy SD (pp)": 0.10204081632653583
+        }
+    ],
+    "computational_complexity": [
+        {
+            "Model": "ResNet18",
+            "Parameters": 11180103,
+            "Parameters_Million": 11.180103,
+            "Completed_Runs": 3,
+            "Total_Epochs": 40,
+            "Total_Training_Time_Min": 25.972594693332937,
+            "Mean_Training_Time_Per_Run_Min": 8.657531564444312,
+            "Training_Seconds_Per_Epoch": 38.958892039999405,
+            "Peak_Allocated_VRAM_GiB": 0.3728809356689453,
+            "Skipped_AMP_Updates": 0
+        },
+        {
+            "Model": "ResNet50",
+            "Parameters": 23522375,
+            "Parameters_Million": 23.522375,
+            "Completed_Runs": 3,
+            "Total_Epochs": 36,
+            "Total_Training_Time_Min": 34.87165161333275,
+            "Mean_Training_Time_Per_Run_Min": 11.623883871110918,
+            "Training_Seconds_Per_Epoch": 58.119419355554584,
+            "Peak_Allocated_VRAM_GiB": 1.0185256004333496,
+            "Skipped_AMP_Updates": 0
+        },
+        {
+            "Model": "EfficientNet-B0",
+            "Parameters": 4016515,
+            "Parameters_Million": 4.016515,
+            "Completed_Runs": 3,
+            "Total_Epochs": 38,
+            "Total_Training_Time_Min": 30.491714076667265,
+            "Mean_Training_Time_Per_Run_Min": 10.163904692222422,
+            "Training_Seconds_Per_Epoch": 48.14481170000094,
+            "Peak_Allocated_VRAM_GiB": 0.7471122741699219,
+            "Skipped_AMP_Updates": 0
+        },
+        {
+            "Model": "MobileNetV3-Large",
+            "Parameters": 4210999,
+            "Parameters_Million": 4.210999,
+            "Completed_Runs": 3,
+            "Total_Epochs": 34,
+            "Total_Training_Time_Min": 21.51614889333287,
+            "Mean_Training_Time_Per_Run_Min": 7.172049631110956,
+            "Training_Seconds_Per_Epoch": 37.96967451764624,
+            "Peak_Allocated_VRAM_GiB": 0.4268150329589844,
+            "Skipped_AMP_Updates": 0
+        }
+    ],
+    "passed_checks": 16,
+    "total_checks": 16,
+    "checks": {
+        "four_baseline_models_completed": true,
+        "twelve_training_experiments_completed": true,
+        "twelve_best_checkpoints_verified": true,
+        "unique_model_seed_combinations": true,
+        "three_seeds_per_model": true,
+        "correct_total_training_epochs": true,
+        "all_amp_updates_successful": true,
+        "valid_performance_values": true,
+        "valid_standard_deviations": true,
+        "source_split_locked": true,
+        "external_protocol_locked": true,
+        "internal_test_unused": true,
+        "external_test_unused": true,
+        "all_comparison_tables_saved": true,
+        "png_figure_saved": true,
+        "pdf_figure_saved": true
+    },
+    "output_files": [
+        "outputs\\reports\\phase_13_baseline_validation_performance.csv",
+        "outputs\\reports\\phase_13_baseline_training_stability.csv",
+        "outputs\\reports\\phase_13_baseline_computational_complexity.csv",
+        "outputs\\reports\\phase_13_baseline_all_seed_results.csv",
+        "outputs\\figures\\phase_13\\comparison\\01_combined_baseline_comparison.png",
+        "outputs\\figures\\phase_13\\comparison\\01_combined_baseline_comparison.pdf"
+    ],
+    "limitations": [
+        "All reported performance metrics are source validation metrics.",
+        "Validation data were used for checkpoint selection.",
+        "Three seeds measure training variability on one fixed split.",
+        "Standard deviation is not a confidence interval.",
+        "Observed training time depends on caching and hardware conditions.",
+        "Peak allocated VRAM does not represent total GPU memory usage.",
+        "Independent internal and external generalization remain unevaluated.",
+        "Global model freeze remains pending."
+    ]
+}

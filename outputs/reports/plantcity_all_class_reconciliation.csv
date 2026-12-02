@@ -1,0 +1,9 @@
+Class,Primary_Class,Original_Train,Original_Test,Official_Count_Match,Exact_Removed_Train,Exact_Removed_Test,Quarantined_Train,Quarantined_Test,Remaining_Train_8Class,Remaining_Test_8Class
+Bacterial_Spot,True,1305,400,True,0,0,0,0,1305,400
+Early_Blight,True,1525,400,True,0,0,0,0,1525,400
+Healthy,True,1478,400,True,30,15,0,0,1448,385
+Late_Blight,True,1112,294,True,24,12,0,0,1088,282
+Leaf_Curl,False,1480,413,True,14,7,0,0,1466,406
+Leaf_Mold,True,1510,400,True,8,4,18,6,1484,390
+Septoria_Leaf_Spot,True,1258,341,True,12,6,0,0,1246,335
+Spider_Mites,True,508,127,True,0,0,9,3,499,124

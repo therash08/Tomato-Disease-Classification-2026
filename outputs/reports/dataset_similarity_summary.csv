@@ -1,0 +1,7 @@
+dataset_folder_a,dataset_folder_b,Candidate_Pairs,Mean_SSIM,Median_SSIM,Maximum_SSIM,Median_NCC,Median_RGB_MAE
+PlantCity Test,PlantCity Test,2968,0.9956,0.9989,0.9999,0.9999,0.0041
+PlantCity Test,PlantCity Train,26441,0.9867,0.9986,0.9999,0.9999,0.0043
+PlantCity Test,PlantVillage,4,0.1676,0.1677,0.1677,0.3244,0.1761
+PlantCity Train,PlantCity Train,36870,0.9726,0.9945,0.9999,0.9995,0.0055
+PlantCity Train,PlantVillage,12,0.1671,0.1675,0.1677,0.3243,0.176
+PlantVillage,PlantVillage,1536,0.3447,0.3351,0.8384,0.6674,0.0977

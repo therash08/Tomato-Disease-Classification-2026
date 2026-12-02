@@ -1,0 +1,3 @@
+Dataset,Original_Images,After_Exact_Deduplication,Exact_Removed,Quarantined,Final_Primary_Images
+PlantCity Train,8696,8622,74,27,8595
+PlantCity Test,2362,2325,37,9,2316

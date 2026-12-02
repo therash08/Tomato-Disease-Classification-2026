@@ -1,0 +1,3 @@
+Input_Width,Input_Height,Output_Shape,Valid_Shape,Valid_DType,Finite_Values
+1200,800,"(3, 224, 224)",True,True,True
+800,1200,"(3, 224, 224)",True,True,True

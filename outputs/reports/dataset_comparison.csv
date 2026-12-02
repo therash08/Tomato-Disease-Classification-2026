@@ -1,0 +1,4 @@
+Dataset,Total_Images,Total_Classes,Average_Width,Average_Height,Unique_Resolutions,Average_Aspect_Ratio
+PlantVillage,16383,8,256.0,256.0,1,1.0
+PlantCity Train,10176,8,1051.77,928.26,3,1.21
+PlantCity Test,2775,8,1052.4,929.3,3,1.21

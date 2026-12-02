@@ -1,0 +1,27 @@
+{
+    "phase": "07",
+    "cell": "06",
+    "name": "Unified Family Manifest",
+    "status": "COMPLETED",
+    "total_images": 29188,
+    "official_pv_families": 2854,
+    "provisional_pc_families": 2897,
+    "quarantined_images": 36,
+    "source_training_candidates": 8673,
+    "external_test_candidates": 2316,
+    "shared_plantcity_families": 1019,
+    "checks": {
+        "total_image_count": true,
+        "unique_image_paths": true,
+        "plantvillage_image_count": true,
+        "plantcity_train_count": true,
+        "plantcity_test_count": true,
+        "official_plantvillage_family_count": true,
+        "plantcity_candidate_family_count": true,
+        "quarantined_image_count": true,
+        "source_training_candidate_count": true,
+        "external_test_candidate_count": true,
+        "plantcity_reference_count": true,
+        "no_quarantined_training_candidates": true
+    }
+}

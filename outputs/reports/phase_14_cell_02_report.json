@@ -1,0 +1,43 @@
+{
+    "phase": "14",
+    "cell": "02",
+    "status": "V2_CANDIDATE_VISUAL_REVIEW_PENDING",
+    "pilot_images": 28,
+    "distinct_leaf_families": 28,
+    "masks_changed": 25,
+    "masks_unchanged": 3,
+    "mean_removed_fraction": 0.04209604523496976,
+    "v1_masks_preserved": true,
+    "source_training_only": true,
+    "internal_test_images_used": 0,
+    "external_test_images_used": 0,
+    "gpu_computation_used": false,
+    "method_finalized": false,
+    "ground_truth_masks_available": false,
+    "configuration_sha256": "9eeef239fd4ee76deac9aedd3950c90a787ab268617069a19898d4319ca1355f",
+    "passed_checks": 13,
+    "total_checks": 13,
+    "checks": {
+        "twenty_eight_samples_processed": true,
+        "seven_classes_retained": true,
+        "distinct_families_retained": true,
+        "v2_area_not_larger_than_v1": true,
+        "nonempty_v2_masks": true,
+        "valid_mask_agreement_range": true,
+        "v1_masks_unchanged": true,
+        "source_images_unchanged": true,
+        "v2_masks_saved": true,
+        "v1_manifest_unchanged": true,
+        "locked_training_manifest_unchanged": true,
+        "comparison_figures_saved": true,
+        "visual_review_pending": true
+    },
+    "limitations": [
+        "Shadow refinement is based on heuristic color estimates.",
+        "Removed pixels are not confirmed background pixels.",
+        "Necrotic boundary regions may be incorrectly removed.",
+        "The method cannot recover missing V1 foreground regions.",
+        "V1-V2 IoU measures mask agreement, not segmentation accuracy.",
+        "Independent mask quality assessment remains pending."
+    ]
+}

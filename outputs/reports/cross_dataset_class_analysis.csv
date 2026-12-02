@@ -1,0 +1,8 @@
+external_class,External_Images,Mean_Combined_Distance,Median_Combined_Distance,Minimum_Combined_Distance,Maximum_Combined_Distance,Mean_pHash_Distance,Mean_dHash_Distance,Same_Class_Neighbors,Same_Class_Percentage
+Bacterial_Spot,400,35.26,35.0,25,41,17.82,17.44,109,27.25
+Early_Blight,400,36.26,36.0,26,43,18.54,17.73,49,12.25
+Healthy,385,35.82,36.0,26,43,18.3,17.52,76,19.74
+Late_Blight,282,36.37,37.0,29,42,18.4,17.97,35,12.41
+Leaf_Mold,390,36.0,36.0,27,42,18.31,17.69,24,6.15
+Septoria_Leaf_Spot,335,36.27,37.0,25,42,18.42,17.85,42,12.54
+Spider_Mites,124,35.91,36.0,30,41,18.0,17.91,7,5.65

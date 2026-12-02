@@ -1,0 +1,30 @@
+{
+    "phase": "08",
+    "cell": "04C",
+    "name": "Corrected PlantCity Provenance Reconciliation",
+    "original_train": 10176,
+    "original_test": 2775,
+    "train_exact_duplicates": 88,
+    "test_exact_duplicates": 44,
+    "train_quarantine": 27,
+    "test_quarantine": 9,
+    "final_train_reference": 8595,
+    "final_external_test": 2316,
+    "source_training": 8673,
+    "external_testing": 2316,
+    "status": "INCOMPLETE",
+    "checks": {
+        "original_train_count": true,
+        "original_test_count": true,
+        "all_eight_train_class_counts_match": true,
+        "all_eight_test_class_counts_match": true,
+        "train_exact_duplicates": true,
+        "test_exact_duplicates": true,
+        "train_quarantine": true,
+        "test_quarantine": true,
+        "final_train_reference_count": false,
+        "final_external_test_count": false,
+        "source_training_count": true,
+        "external_testing_count": true
+    }
+}

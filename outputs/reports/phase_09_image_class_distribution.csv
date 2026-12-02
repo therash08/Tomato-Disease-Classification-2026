@@ -1,0 +1,8 @@
+standardized_class,train,validation,internal_test,Total
+Bacterial_Spot,1487,320,320,2127
+Early_Blight,700,148,151,999
+Healthy,699,148,152,999
+Late_Blight,644,140,136,920
+Leaf_Mold,668,144,140,952
+Septoria_Leaf_Spot,700,148,152,1000
+Spider_Mites,1172,252,252,1676

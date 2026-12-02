@@ -1,0 +1,5 @@
+Grouping_Strategy,External_Images,Unique_Groups,Singleton_Groups,Multi_Image_Groups,Maximum_Group_Size
+Original candidate families,2316,904,175,729,6
+Refined candidate families,2316,903,174,729,6
+Visual dependency blocks,2316,903,174,729,6
+Conservative dependency blocks,2316,903,174,729,6

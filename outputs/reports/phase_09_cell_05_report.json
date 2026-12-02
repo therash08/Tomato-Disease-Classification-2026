@@ -1,0 +1,39 @@
+{
+    "phase": "09",
+    "cell": "05",
+    "name": "Inter-Split Leakage Verification",
+    "status": "POSSIBLE_SIMILARITY_REVIEW_REQUIRED",
+    "source_images": 8673,
+    "source_families": 2169,
+    "source_candidate_pairs": 713,
+    "cross_split_candidate_pairs": 356,
+    "high_similarity_pairs": 0,
+    "possible_similarity_pairs": 1,
+    "low_similarity_pairs": 355,
+    "passed_checks": 17,
+    "total_checks": 17,
+    "checks": {
+        "all_source_images_preserved": true,
+        "unique_image_paths": true,
+        "all_family_ids_available": true,
+        "all_file_hashes_available": true,
+        "all_pixel_hashes_available": true,
+        "no_image_path_overlap": true,
+        "no_official_family_overlap": true,
+        "no_exact_file_overlap": true,
+        "no_exact_pixel_overlap": true,
+        "one_split_per_family": true,
+        "candidate_split_assignments_complete": true,
+        "candidate_categories_valid": true,
+        "candidate_pairs_accounted_for": true,
+        "no_plantcity_images": true,
+        "no_quarantined_images": true,
+        "expected_split_sizes": true,
+        "similarity_candidates_available": true
+    },
+    "limitations": [
+        "Near-duplicate verification is limited to previously screened candidates.",
+        "Official family IDs do not guarantee biological independence.",
+        "Possible similarity pairs require review before split locking."
+    ]
+}

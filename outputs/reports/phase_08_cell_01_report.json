@@ -1,0 +1,16 @@
+{
+    "phase": "08",
+    "cell": "01",
+    "name": "Cross-Dataset Nearest-Neighbor Audit",
+    "source_images": 8673,
+    "external_images": 2316,
+    "nearest_neighbors_per_image": 5,
+    "exact_file_overlap": 0,
+    "exact_pixel_overlap": 0,
+    "top1_both_hashes_le_6": 0,
+    "top1_either_hash_le_6": 1,
+    "nearest_same_class": 342,
+    "status": "SCREENING_COMPLETED",
+    "visual_verification": "Pending",
+    "provenance_verification": "Pending"
+}

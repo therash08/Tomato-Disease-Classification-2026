@@ -1,0 +1,8 @@
+class_id,standardized_class,External_Images,Dependency_Blocks,Total_Evaluation_Weight
+0,Bacterial_Spot,400,163,163.0
+1,Early_Blight,400,117,117.0
+2,Healthy,385,191,191.0
+3,Late_Blight,282,85,85.0
+4,Leaf_Mold,390,134,134.0
+5,Septoria_Leaf_Spot,335,89,88.99999999999999
+6,Spider_Mites,124,124,124.0

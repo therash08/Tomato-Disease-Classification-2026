@@ -1,0 +1,4 @@
+Split,Images,Batches,Batch_Size,Augmentation,Shuffle
+train,6070,380,16,True,True
+validation,1300,82,16,False,False
+internal_test,1303,82,16,False,False

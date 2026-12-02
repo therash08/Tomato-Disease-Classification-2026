@@ -1,0 +1,17 @@
+{
+    "phase": "14",
+    "cell": "07",
+    "status": "AUDIT_ANNOTATION_INCOMPLETE",
+    "selected_candidate": "V2",
+    "method_lock_sha256": "657406083636b38e824a5460d1a6d27612847b34a3a20d562b2fe310192edb3d",
+    "audit_masks_required": 21,
+    "audit_masks_completed": 0,
+    "audit_annotation_log_sha256": null,
+    "automatic_predictions_displayed": false,
+    "audit_segmentation_evaluation_completed": false,
+    "segmentation_method_finalized": false,
+    "source_training_only": true,
+    "internal_test_images_used": 0,
+    "external_test_images_used": 0,
+    "gpu_computation_used": false
+}

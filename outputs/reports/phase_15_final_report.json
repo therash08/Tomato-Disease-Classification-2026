@@ -1,0 +1,84 @@
+{
+    "phase": "15",
+    "status": "FCL_TRAINING_COMPLETED_WITH_LIMITATIONS",
+    "model": "FCL-ResNet18",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_runs": 3,
+    "total_epochs": 39,
+    "total_batch_steps": 14820,
+    "skipped_amp_steps": 3,
+    "configuration_sha256": "ec2b83e1006d7932754bd7fb7bf65d8f3bb5004147db6008cfeebf30acc01d15",
+    "best_checkpoints": {
+        "42": {
+            "path": "outputs\\models\\fcl_resnet18\\seed_42\\best_model.pt",
+            "sha256": "09484e728be2581abeb35cd90756909c12d83edb0e20f77e7b84f9425d721593"
+        },
+        "123": {
+            "path": "outputs\\models\\fcl_resnet18\\seed_123\\best_model.pt",
+            "sha256": "cba29c3aa71c4b41d45748af7c83f882c7a0f569bf73fa942bfd7c6455617bdc"
+        },
+        "2026": {
+            "path": "outputs\\models\\fcl_resnet18\\seed_2026\\best_model.pt",
+            "sha256": "8f0a335668956de8bc11710ec2f34250623a4be3fcb972aea4793f3f51a67a81"
+        }
+    },
+    "validation_comparison": [
+        {
+            "Metric": "Accuracy (%)",
+            "Baseline_Mean": 99.71794871794872,
+            "Baseline_SD_pp": 0.044411559168426436,
+            "FCL_Mean": 99.61538461538463,
+            "FCL_SD_pp": 0.0769230769230731,
+            "Difference_pp": -0.10256410256408799
+        },
+        {
+            "Metric": "Macro Precision (%)",
+            "Baseline_Mean": 99.69408856035865,
+            "Baseline_SD_pp": 0.06984151261589763,
+            "FCL_Mean": 99.64699048264136,
+            "FCL_SD_pp": 0.07588900188946196,
+            "Difference_pp": -0.04709807771729402
+        },
+        {
+            "Metric": "Macro Recall (%)",
+            "Baseline_Mean": 99.63136605993748,
+            "Baseline_SD_pp": 0.05917093231017273,
+            "FCL_Mean": 99.50455557598416,
+            "FCL_SD_pp": 0.10070316457883506,
+            "Difference_pp": -0.12681048395332084
+        },
+        {
+            "Metric": "Macro-F1 (%)",
+            "Baseline_Mean": 99.66027746975173,
+            "Baseline_SD_pp": 0.06499473792096751,
+            "FCL_Mean": 99.57452328292163,
+            "FCL_SD_pp": 0.08894588243686993,
+            "Difference_pp": -0.08575418683010128
+        },
+        {
+            "Metric": "Balanced Accuracy (%)",
+            "Baseline_Mean": 99.63136605993748,
+            "Baseline_SD_pp": 0.05917093231017273,
+            "FCL_Mean": 99.50455557598416,
+            "FCL_SD_pp": 0.10070316457883506,
+            "Difference_pp": -0.12681048395332084
+        }
+    ],
+    "source_split_locked": true,
+    "external_protocol_locked": true,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "ablation_completed": false,
+    "global_model_freeze": false,
+    "limitations": [
+        "External generalization remains untested.",
+        "Validation performance is slightly below ResNet18.",
+        "Three AMP optimizer updates were skipped.",
+        "Foreground masks are approximate.",
+        "Paired training introduces additional computation."
+    ]
+}

@@ -1,0 +1,8 @@
+Class_Name,Pilot_Images,Masks_Generated,Flagged_Masks,Failed_Masks
+Bacterial_Spot,4,4,0,0
+Early_Blight,4,4,0,0
+Healthy,4,4,0,0
+Late_Blight,4,4,0,0
+Leaf_Mold,4,4,0,0
+Septoria_Leaf_Spot,4,4,0,0
+Spider_Mites,4,4,0,0

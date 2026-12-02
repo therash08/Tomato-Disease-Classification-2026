@@ -1,0 +1,4 @@
+dataset_folder,Original_Images,Retained_Images,Excluded_Images
+PlantCity Test,2775,2731,44
+PlantCity Train,10176,10088,88
+PlantVillage,16383,16369,14

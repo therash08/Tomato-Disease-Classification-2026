@@ -1,0 +1,234 @@
+{
+    "phase": "13",
+    "cell": "10",
+    "model": "ResNet50",
+    "status": "RESNET50_BASELINE_COMPLETED_WITH_LIMITATIONS",
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_experiments": 3,
+    "total_parameters": 23522375,
+    "training_images": 6070,
+    "validation_images": 1300,
+    "source_split_locked": true,
+    "external_protocol_locked": true,
+    "selection_metric": "Validation Macro-F1",
+    "statistics": [
+        {
+            "Metric": "Accuracy (%)",
+            "N_Seeds": 3,
+            "Mean": 99.79487179487178,
+            "Standard_Deviation": 0.11750194089630239,
+            "Minimum": 99.6923076923077,
+            "Maximum": 99.92307692307692,
+            "Mean_Plus_Minus_SD": "99.7949 \u00b1 0.1175"
+        },
+        {
+            "Metric": "Macro Precision (%)",
+            "N_Seeds": 3,
+            "Mean": 99.7735134179281,
+            "Standard_Deviation": 0.16528889143056097,
+            "Minimum": 99.61340293895441,
+            "Maximum": 99.94353472614341,
+            "Mean_Plus_Minus_SD": "99.7735 \u00b1 0.1653"
+        },
+        {
+            "Metric": "Macro Recall (%)",
+            "N_Seeds": 3,
+            "Mean": 99.77167218238647,
+            "Standard_Deviation": 0.12502819687527716,
+            "Minimum": 99.65475041367898,
+            "Maximum": 99.9034749034749,
+            "Mean_Plus_Minus_SD": "99.7717 \u00b1 0.1250"
+        },
+        {
+            "Metric": "Macro-F1 (%)",
+            "N_Seeds": 3,
+            "Mean": 99.77180392026925,
+            "Standard_Deviation": 0.14587386683456022,
+            "Minimum": 99.6322727325216,
+            "Maximum": 99.9232853067389,
+            "Mean_Plus_Minus_SD": "99.7718 \u00b1 0.1459"
+        },
+        {
+            "Metric": "Balanced Accuracy (%)",
+            "N_Seeds": 3,
+            "Mean": 99.77167218238647,
+            "Standard_Deviation": 0.12502819687527716,
+            "Minimum": 99.65475041367898,
+            "Maximum": 99.9034749034749,
+            "Mean_Plus_Minus_SD": "99.7717 \u00b1 0.1250"
+        },
+        {
+            "Metric": "Cross-Entropy Loss",
+            "N_Seeds": 3,
+            "Mean": 0.008272388705867903,
+            "Standard_Deviation": 0.004936037237561822,
+            "Minimum": 0.0030646806468296118,
+            "Maximum": 0.012882307587147247,
+            "Mean_Plus_Minus_SD": "0.0083 \u00b1 0.0049"
+        },
+        {
+            "Metric": "Training Accuracy (%)",
+            "N_Seeds": 3,
+            "Mean": 99.55518945634266,
+            "Standard_Deviation": 0.3742278975815664,
+            "Minimum": 99.29159802306425,
+            "Maximum": 99.9835255354201,
+            "Mean_Plus_Minus_SD": "99.5552 \u00b1 0.3742"
+        },
+        {
+            "Metric": "Training Macro-F1 (%)",
+            "N_Seeds": 3,
+            "Mean": 99.5005026920162,
+            "Standard_Deviation": 0.42015118815889624,
+            "Minimum": 99.21702732516366,
+            "Maximum": 99.98320710138826,
+            "Mean_Plus_Minus_SD": "99.5005 \u00b1 0.4202"
+        },
+        {
+            "Metric": "Train-Val F1 Gap (percentage points)",
+            "N_Seeds": 3,
+            "Mean": -0.2713012282530662,
+            "Standard_Deviation": 0.3057764229737975,
+            "Minimum": -0.5428263963836111,
+            "Maximum": 0.059921794649353544,
+            "Mean_Plus_Minus_SD": "-0.2713 \u00b1 0.3058"
+        },
+        {
+            "Metric": "Completed Epochs",
+            "N_Seeds": 3,
+            "Mean": 12.0,
+            "Standard_Deviation": 2.6457513110645907,
+            "Minimum": 10.0,
+            "Maximum": 15.0,
+            "Mean_Plus_Minus_SD": "12.0000 \u00b1 2.6458"
+        },
+        {
+            "Metric": "Best Epoch",
+            "N_Seeds": 3,
+            "Mean": 8.0,
+            "Standard_Deviation": 4.358898943540674,
+            "Minimum": 5.0,
+            "Maximum": 13.0,
+            "Mean_Plus_Minus_SD": "8.0000 \u00b1 4.3589"
+        },
+        {
+            "Metric": "Training Time (min)",
+            "N_Seeds": 3,
+            "Mean": 11.623883871110918,
+            "Standard_Deviation": 2.771981612629646,
+            "Minimum": 9.570801474999946,
+            "Maximum": 14.777047171666345,
+            "Mean_Plus_Minus_SD": "11.6239 \u00b1 2.7720"
+        },
+        {
+            "Metric": "Validation Time (min)",
+            "N_Seeds": 3,
+            "Mean": 1.6327126349999972,
+            "Standard_Deviation": 0.3984052420394124,
+            "Minimum": 1.3390961983333303,
+            "Maximum": 2.086227191666694,
+            "Mean_Plus_Minus_SD": "1.6327 \u00b1 0.3984"
+        },
+        {
+            "Metric": "Peak Allocated VRAM (GiB)",
+            "N_Seeds": 3,
+            "Mean": 1.0185256004333496,
+            "Standard_Deviation": 0.0,
+            "Minimum": 1.0185256004333496,
+            "Maximum": 1.0185256004333496,
+            "Mean_Plus_Minus_SD": "1.0185 \u00b1 0.0000"
+        }
+    ],
+    "standard_deviation_definition": "Sample standard deviation, ddof=1",
+    "total_completed_epochs": 36,
+    "total_training_minutes": 34.87165161333275,
+    "total_skipped_amp_updates": 0,
+    "all_three_seed_checkpoints_retained": true,
+    "best_checkpoint_artifacts": {
+        "42": {
+            "best_checkpoint": {
+                "file": "outputs\\models\\resnet50\\seed_42\\best_model.pt",
+                "sha256": "d59702aa86b3c7450292622038a470c0afef1932735a387725d597e8e4ccfeaf"
+            },
+            "training_history": {
+                "file": "outputs\\models\\resnet50\\seed_42\\training_history.csv",
+                "sha256": "7a81ee7546d89e30eb594aecb858d7211ac353828633e51f0c7e9404aded5c97"
+            },
+            "experiment_report": {
+                "file": "outputs\\reports\\phase_13_resnet50_seed42_report.json",
+                "sha256": "53b109f6f3b393dd91d0c9fcfabcdc473166387975220ec3fba39f06cf7ba1bb"
+            }
+        },
+        "123": {
+            "best_checkpoint": {
+                "file": "outputs\\models\\resnet50\\seed_123\\best_model.pt",
+                "sha256": "8eab32710a299bd9cc9b4be961a2eee8a9ad9289a0bada6c62ed8f10ccb35585"
+            },
+            "training_history": {
+                "file": "outputs\\models\\resnet50\\seed_123\\training_history.csv",
+                "sha256": "7b4973e0714cf6f4079aaabec64ee62f508859bc0613db6d4e5140ca9e7b2ce6"
+            },
+            "experiment_report": {
+                "file": "outputs\\reports\\phase_13_resnet50_seed123_report.json",
+                "sha256": "9c019b16f759a208157ac6ef543bfa96bc6201c172f0c9a67cad42a4f63d9125"
+            }
+        },
+        "2026": {
+            "best_checkpoint": {
+                "file": "outputs\\models\\resnet50\\seed_2026\\best_model.pt",
+                "sha256": "a88f969c710a030f2233b845406a14f2e1335142d726046e6cdc802423712782"
+            },
+            "training_history": {
+                "file": "outputs\\models\\resnet50\\seed_2026\\training_history.csv",
+                "sha256": "258e55dd2713deaa0883cfce372cc35f8637b1b93d48166ace40fe8a1f5a4d83"
+            },
+            "experiment_report": {
+                "file": "outputs\\reports\\phase_13_resnet50_seed2026_report.json",
+                "sha256": "131e94b8dd7b83e54a3e3169f33eaecde941314f11d96447b1d5b21eeafc9264"
+            }
+        }
+    },
+    "configuration_sha256": "dd30d511b4506fd2c8b64b10eb5da4ad088a0dc02e7e36123ff5c047465db154",
+    "internal_test_used": false,
+    "external_test_used": false,
+    "global_model_freeze_completed": false,
+    "passed_checks": 17,
+    "total_checks": 17,
+    "checks": {
+        "three_seeds_completed": true,
+        "all_seed_artifacts_verified": true,
+        "all_learning_histories_available": true,
+        "same_locked_dataset_split": true,
+        "same_training_configuration": true,
+        "all_checkpoints_verified": true,
+        "valid_epoch_budgets": true,
+        "total_epochs_match_training_report": true,
+        "amp_update_counts_match": true,
+        "finite_statistical_values": true,
+        "nonnegative_standard_deviation": true,
+        "correct_statistical_sample_size": true,
+        "internal_test_unused": true,
+        "external_test_unused": true,
+        "png_figure_saved": true,
+        "pdf_figure_saved": true,
+        "statistical_results_saved": true
+    },
+    "output_files": [
+        "outputs\\reports\\phase_13_resnet50_final_seed_results.csv",
+        "outputs\\reports\\phase_13_resnet50_mean_std_summary.csv",
+        "outputs\\figures\\phase_13\\resnet50\\03_resnet50_multiseed_learning_curves.png",
+        "outputs\\figures\\phase_13\\resnet50\\03_resnet50_multiseed_learning_curves.pdf"
+    ],
+    "limitations": [
+        "All results represent source validation performance.",
+        "Validation data were used for checkpoint selection.",
+        "Three seeds quantify training variability on one split.",
+        "Seed standard deviation is not a confidence interval.",
+        "Shared hyperparameters may not be optimal for every architecture.",
+        "Independent internal and external evaluation is pending."
+    ]
+}

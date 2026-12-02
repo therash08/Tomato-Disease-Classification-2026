@@ -1,0 +1,15 @@
+{
+    "phase": "08",
+    "cell": "04B",
+    "train_images": 10088,
+    "test_images": 2731,
+    "exact_file_overlap": 0,
+    "exact_pixel_overlap": 0,
+    "shared_candidate_families": 1019,
+    "primary_external_test_images": 2316,
+    "primary_external_test_families": 904,
+    "visual_review_pairs": 51,
+    "visual_review_status": "Provisional; not a full lineage verification",
+    "official_class_count_match": "See Cell 04A report",
+    "individual_original_augmented_mapping": "Not yet fully verified"
+}

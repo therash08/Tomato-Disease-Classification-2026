@@ -1,0 +1,17 @@
+{
+    "phase": "14",
+    "cell": "05",
+    "status": "CORRECTED_SELECTION_MASKS_READY_FOR_REVIEW",
+    "selection_masks_required": 21,
+    "corrected_masks_completed": 21,
+    "original_masks_preserved": true,
+    "reference_queue_sha256": "d0aa6fc2945f9e9d80900b4dd2ed38ee526f32f92f71bb9d68d721b8e82a0e84",
+    "corrected_annotation_log_sha256": "98270d419caba1eda53a0634d069cab457f39c8b30c039b71e37822983f931e1",
+    "source_training_only": true,
+    "audit_images_used": 0,
+    "internal_test_images_used": 0,
+    "external_test_images_used": 0,
+    "gpu_computation_used": false,
+    "reference_quality_review_completed": false,
+    "segmentation_method_finalized": false
+}

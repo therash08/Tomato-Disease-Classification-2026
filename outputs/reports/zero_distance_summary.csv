@@ -1,0 +1,4 @@
+Method,Matching Groups,Images in Groups,Cross-Dataset Groups,PlantCity Train-Test,Label Conflict Candidates
+phash,2766,8030,0,2496,7
+dhash,2723,7740,0,2451,7
+joint,2614,7218,0,2304,7

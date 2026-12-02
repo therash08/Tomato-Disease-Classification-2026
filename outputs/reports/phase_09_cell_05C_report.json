@@ -1,0 +1,37 @@
+{
+    "phase": "09",
+    "cell": "05C",
+    "name": "Final Cross-Split Visual Screening",
+    "status": "PASSED_SCREENING_WITH_LIMITATIONS",
+    "source_images": 8673,
+    "source_families": 2169,
+    "high_similarity_cross_split_pairs": 0,
+    "possible_similarity_pairs_reviewed": 1,
+    "pairs_classified_as_different_leaves": 1,
+    "confirmed_duplicate_pairs": 0,
+    "pending_assistant_visual_reviews": 0,
+    "independent_human_reviews_pending": 1,
+    "images_removed": 0,
+    "families_merged": 0,
+    "split_assignments_changed": 0,
+    "passed_checks": 10,
+    "total_checks": 10,
+    "checks": {
+        "previous_structural_checks_passed": true,
+        "no_high_similarity_cross_split_pairs": true,
+        "one_possible_similarity_pair": true,
+        "correct_reviewed_families": true,
+        "correct_reviewed_splits": true,
+        "same_disease_class": true,
+        "reviewed_pair_matches_suspicious_record": true,
+        "pair_assignments_match_source_manifest": true,
+        "all_source_images_preserved": true,
+        "one_split_per_official_family": true
+    },
+    "limitations": [
+        "Visual screening was assistant-assisted, not expert-verified.",
+        "Perceptual similarity screening cannot guarantee absence of all duplicates.",
+        "Official leaf-family IDs do not establish biological independence.",
+        "Unresolved PlantVillage images remain excluded."
+    ]
+}

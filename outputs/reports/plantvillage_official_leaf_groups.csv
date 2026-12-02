@@ -1,0 +1,2855 @@
+official_leaf_id,Image_Count,Class_Count
+Tomato___Bacterial_spot:::1.0,4,1
+Tomato___Bacterial_spot:::10.0,4,1
+Tomato___Bacterial_spot:::100.0,4,1
+Tomato___Bacterial_spot:::101.0,4,1
+Tomato___Bacterial_spot:::102.0,4,1
+Tomato___Bacterial_spot:::103.0,4,1
+Tomato___Bacterial_spot:::104.0,4,1
+Tomato___Bacterial_spot:::105.0,4,1
+Tomato___Bacterial_spot:::106.0,4,1
+Tomato___Bacterial_spot:::107.0,4,1
+Tomato___Bacterial_spot:::108.0,4,1
+Tomato___Bacterial_spot:::109.0,4,1
+Tomato___Bacterial_spot:::11.0,4,1
+Tomato___Bacterial_spot:::110.0,4,1
+Tomato___Bacterial_spot:::111.0,4,1
+Tomato___Bacterial_spot:::112.0,4,1
+Tomato___Bacterial_spot:::113.0,4,1
+Tomato___Bacterial_spot:::114.0,4,1
+Tomato___Bacterial_spot:::115.0,4,1
+Tomato___Bacterial_spot:::116.0,4,1
+Tomato___Bacterial_spot:::117.0,4,1
+Tomato___Bacterial_spot:::118.0,4,1
+Tomato___Bacterial_spot:::119.0,4,1
+Tomato___Bacterial_spot:::12.0,4,1
+Tomato___Bacterial_spot:::120.0,4,1
+Tomato___Bacterial_spot:::121.0,4,1
+Tomato___Bacterial_spot:::122.0,4,1
+Tomato___Bacterial_spot:::123.0,4,1
+Tomato___Bacterial_spot:::124.0,4,1
+Tomato___Bacterial_spot:::125.0,4,1
+Tomato___Bacterial_spot:::126.0,4,1
+Tomato___Bacterial_spot:::127.0,4,1
+Tomato___Bacterial_spot:::128.0,4,1
+Tomato___Bacterial_spot:::129.0,4,1
+Tomato___Bacterial_spot:::13.0,4,1
+Tomato___Bacterial_spot:::130.0,4,1
+Tomato___Bacterial_spot:::131.0,4,1
+Tomato___Bacterial_spot:::132.0,4,1
+Tomato___Bacterial_spot:::133.0,4,1
+Tomato___Bacterial_spot:::134.0,4,1
+Tomato___Bacterial_spot:::135.0,4,1
+Tomato___Bacterial_spot:::136.0,4,1
+Tomato___Bacterial_spot:::137.0,4,1
+Tomato___Bacterial_spot:::138.0,4,1
+Tomato___Bacterial_spot:::139.0,4,1
+Tomato___Bacterial_spot:::14.0,4,1
+Tomato___Bacterial_spot:::140.0,4,1
+Tomato___Bacterial_spot:::141.0,4,1
+Tomato___Bacterial_spot:::142.0,4,1
+Tomato___Bacterial_spot:::143.0,4,1
+Tomato___Bacterial_spot:::144.0,4,1
+Tomato___Bacterial_spot:::145.0,4,1
+Tomato___Bacterial_spot:::146.0,4,1
+Tomato___Bacterial_spot:::147.0,4,1
+Tomato___Bacterial_spot:::148.0,4,1
+Tomato___Bacterial_spot:::149.0,4,1
+Tomato___Bacterial_spot:::15.0,4,1
+Tomato___Bacterial_spot:::150.0,4,1
+Tomato___Bacterial_spot:::151.0,4,1
+Tomato___Bacterial_spot:::152.0,4,1
+Tomato___Bacterial_spot:::153.0,4,1
+Tomato___Bacterial_spot:::154.0,4,1
+Tomato___Bacterial_spot:::155.0,4,1
+Tomato___Bacterial_spot:::156.0,4,1
+Tomato___Bacterial_spot:::157.0,4,1
+Tomato___Bacterial_spot:::158.0,4,1
+Tomato___Bacterial_spot:::159.0,4,1
+Tomato___Bacterial_spot:::16.0,4,1
+Tomato___Bacterial_spot:::160.0,4,1
+Tomato___Bacterial_spot:::161.0,4,1
+Tomato___Bacterial_spot:::162.0,4,1
+Tomato___Bacterial_spot:::163.0,4,1
+Tomato___Bacterial_spot:::164.0,4,1
+Tomato___Bacterial_spot:::165.0,4,1
+Tomato___Bacterial_spot:::166.0,4,1
+Tomato___Bacterial_spot:::167.0,4,1
+Tomato___Bacterial_spot:::168.0,4,1
+Tomato___Bacterial_spot:::169.0,4,1
+Tomato___Bacterial_spot:::17.0,4,1
+Tomato___Bacterial_spot:::170.0,4,1
+Tomato___Bacterial_spot:::171.0,4,1
+Tomato___Bacterial_spot:::172.0,4,1
+Tomato___Bacterial_spot:::173.0,4,1
+Tomato___Bacterial_spot:::174.0,4,1
+Tomato___Bacterial_spot:::175.0,4,1
+Tomato___Bacterial_spot:::176.0,4,1
+Tomato___Bacterial_spot:::177.0,4,1
+Tomato___Bacterial_spot:::178.0,4,1
+Tomato___Bacterial_spot:::179.0,4,1
+Tomato___Bacterial_spot:::18.0,4,1
+Tomato___Bacterial_spot:::180.0,4,1
+Tomato___Bacterial_spot:::181.0,4,1
+Tomato___Bacterial_spot:::182.0,4,1
+Tomato___Bacterial_spot:::183.0,4,1
+Tomato___Bacterial_spot:::184.0,4,1
+Tomato___Bacterial_spot:::185.0,4,1
+Tomato___Bacterial_spot:::186.0,4,1
+Tomato___Bacterial_spot:::187.0,4,1
+Tomato___Bacterial_spot:::188.0,4,1
+Tomato___Bacterial_spot:::189.0,4,1
+Tomato___Bacterial_spot:::19.0,4,1
+Tomato___Bacterial_spot:::190.0,4,1
+Tomato___Bacterial_spot:::191.0,4,1
+Tomato___Bacterial_spot:::192.0,4,1
+Tomato___Bacterial_spot:::193.0,4,1
+Tomato___Bacterial_spot:::194.0,4,1
+Tomato___Bacterial_spot:::195.0,4,1
+Tomato___Bacterial_spot:::196.0,4,1
+Tomato___Bacterial_spot:::197.0,4,1
+Tomato___Bacterial_spot:::198.0,4,1
+Tomato___Bacterial_spot:::199.0,4,1
+Tomato___Bacterial_spot:::2.0,4,1
+Tomato___Bacterial_spot:::20.0,4,1
+Tomato___Bacterial_spot:::200.0,4,1
+Tomato___Bacterial_spot:::201.0,4,1
+Tomato___Bacterial_spot:::202.0,4,1
+Tomato___Bacterial_spot:::203.0,4,1
+Tomato___Bacterial_spot:::204.0,4,1
+Tomato___Bacterial_spot:::205.0,4,1
+Tomato___Bacterial_spot:::206.0,4,1
+Tomato___Bacterial_spot:::207.0,4,1
+Tomato___Bacterial_spot:::208.0,4,1
+Tomato___Bacterial_spot:::209.0,4,1
+Tomato___Bacterial_spot:::21.0,4,1
+Tomato___Bacterial_spot:::210.0,4,1
+Tomato___Bacterial_spot:::211.0,4,1
+Tomato___Bacterial_spot:::212.0,4,1
+Tomato___Bacterial_spot:::213.0,4,1
+Tomato___Bacterial_spot:::214.0,4,1
+Tomato___Bacterial_spot:::215.0,4,1
+Tomato___Bacterial_spot:::216.0,4,1
+Tomato___Bacterial_spot:::217.0,4,1
+Tomato___Bacterial_spot:::218.0,4,1
+Tomato___Bacterial_spot:::219.0,4,1
+Tomato___Bacterial_spot:::22.0,4,1
+Tomato___Bacterial_spot:::220.0,4,1
+Tomato___Bacterial_spot:::221.0,4,1
+Tomato___Bacterial_spot:::222.0,4,1
+Tomato___Bacterial_spot:::223.0,4,1
+Tomato___Bacterial_spot:::224.0,4,1
+Tomato___Bacterial_spot:::225.0,4,1
+Tomato___Bacterial_spot:::226.0,4,1
+Tomato___Bacterial_spot:::227.0,4,1
+Tomato___Bacterial_spot:::228.0,4,1
+Tomato___Bacterial_spot:::229.0,4,1
+Tomato___Bacterial_spot:::23.0,4,1
+Tomato___Bacterial_spot:::230.0,4,1
+Tomato___Bacterial_spot:::231.0,4,1
+Tomato___Bacterial_spot:::232.0,4,1
+Tomato___Bacterial_spot:::233.0,4,1
+Tomato___Bacterial_spot:::234.0,4,1
+Tomato___Bacterial_spot:::235.0,4,1
+Tomato___Bacterial_spot:::236.0,4,1
+Tomato___Bacterial_spot:::237.0,4,1
+Tomato___Bacterial_spot:::238.0,4,1
+Tomato___Bacterial_spot:::239.0,4,1
+Tomato___Bacterial_spot:::24.0,4,1
+Tomato___Bacterial_spot:::240.0,4,1
+Tomato___Bacterial_spot:::241.0,4,1
+Tomato___Bacterial_spot:::242.0,4,1
+Tomato___Bacterial_spot:::243.0,4,1
+Tomato___Bacterial_spot:::244.0,4,1
+Tomato___Bacterial_spot:::245.0,4,1
+Tomato___Bacterial_spot:::246.0,4,1
+Tomato___Bacterial_spot:::247.0,4,1
+Tomato___Bacterial_spot:::248.0,4,1
+Tomato___Bacterial_spot:::249.0,4,1
+Tomato___Bacterial_spot:::25.0,4,1
+Tomato___Bacterial_spot:::250.0,4,1
+Tomato___Bacterial_spot:::251.0,4,1
+Tomato___Bacterial_spot:::252.0,4,1
+Tomato___Bacterial_spot:::253.0,4,1
+Tomato___Bacterial_spot:::254.0,4,1
+Tomato___Bacterial_spot:::255.0,4,1
+Tomato___Bacterial_spot:::256.0,4,1
+Tomato___Bacterial_spot:::257.0,4,1
+Tomato___Bacterial_spot:::258.0,4,1
+Tomato___Bacterial_spot:::259.0,4,1
+Tomato___Bacterial_spot:::26.0,4,1
+Tomato___Bacterial_spot:::260.0,4,1
+Tomato___Bacterial_spot:::261.0,4,1
+Tomato___Bacterial_spot:::262.0,4,1
+Tomato___Bacterial_spot:::263.0,4,1
+Tomato___Bacterial_spot:::264.0,4,1
+Tomato___Bacterial_spot:::265.0,4,1
+Tomato___Bacterial_spot:::266.0,4,1
+Tomato___Bacterial_spot:::267.0,4,1
+Tomato___Bacterial_spot:::268.0,4,1
+Tomato___Bacterial_spot:::269.0,4,1
+Tomato___Bacterial_spot:::27.0,4,1
+Tomato___Bacterial_spot:::270.0,4,1
+Tomato___Bacterial_spot:::271.0,4,1
+Tomato___Bacterial_spot:::272.0,4,1
+Tomato___Bacterial_spot:::273.0,4,1
+Tomato___Bacterial_spot:::274.0,4,1
+Tomato___Bacterial_spot:::275.0,4,1
+Tomato___Bacterial_spot:::276.0,4,1
+Tomato___Bacterial_spot:::277.0,4,1
+Tomato___Bacterial_spot:::278.0,4,1
+Tomato___Bacterial_spot:::279.0,4,1
+Tomato___Bacterial_spot:::28.0,4,1
+Tomato___Bacterial_spot:::280.0,4,1
+Tomato___Bacterial_spot:::281.0,4,1
+Tomato___Bacterial_spot:::282.0,4,1
+Tomato___Bacterial_spot:::283.0,4,1
+Tomato___Bacterial_spot:::284.0,4,1
+Tomato___Bacterial_spot:::285.0,4,1
+Tomato___Bacterial_spot:::286.0,4,1
+Tomato___Bacterial_spot:::287.0,4,1
+Tomato___Bacterial_spot:::288.0,4,1
+Tomato___Bacterial_spot:::289.0,4,1
+Tomato___Bacterial_spot:::29.0,4,1
+Tomato___Bacterial_spot:::290.0,4,1
+Tomato___Bacterial_spot:::291.0,4,1
+Tomato___Bacterial_spot:::292.0,4,1
+Tomato___Bacterial_spot:::293.0,4,1
+Tomato___Bacterial_spot:::294.0,4,1
+Tomato___Bacterial_spot:::295.0,4,1
+Tomato___Bacterial_spot:::296.0,4,1
+Tomato___Bacterial_spot:::297.0,4,1
+Tomato___Bacterial_spot:::298.0,4,1
+Tomato___Bacterial_spot:::299.0,4,1
+Tomato___Bacterial_spot:::3.0,4,1
+Tomato___Bacterial_spot:::30.0,4,1
+Tomato___Bacterial_spot:::300.0,4,1
+Tomato___Bacterial_spot:::301.0,4,1
+Tomato___Bacterial_spot:::302.0,4,1
+Tomato___Bacterial_spot:::303.0,4,1
+Tomato___Bacterial_spot:::304.0,4,1
+Tomato___Bacterial_spot:::305.0,4,1
+Tomato___Bacterial_spot:::306.0,4,1
+Tomato___Bacterial_spot:::307.0,4,1
+Tomato___Bacterial_spot:::308.0,4,1
+Tomato___Bacterial_spot:::309.0,4,1
+Tomato___Bacterial_spot:::31.0,4,1
+Tomato___Bacterial_spot:::310.0,4,1
+Tomato___Bacterial_spot:::311.0,4,1
+Tomato___Bacterial_spot:::312.0,4,1
+Tomato___Bacterial_spot:::313.0,4,1
+Tomato___Bacterial_spot:::314.0,4,1
+Tomato___Bacterial_spot:::315.0,4,1
+Tomato___Bacterial_spot:::316.0,4,1
+Tomato___Bacterial_spot:::317.0,4,1
+Tomato___Bacterial_spot:::318.0,4,1
+Tomato___Bacterial_spot:::319.0,4,1
+Tomato___Bacterial_spot:::32.0,4,1
+Tomato___Bacterial_spot:::320.0,4,1
+Tomato___Bacterial_spot:::321.0,4,1
+Tomato___Bacterial_spot:::322.0,4,1
+Tomato___Bacterial_spot:::323.0,4,1
+Tomato___Bacterial_spot:::324.0,4,1
+Tomato___Bacterial_spot:::325.0,4,1
+Tomato___Bacterial_spot:::326.0,4,1
+Tomato___Bacterial_spot:::327.0,4,1
+Tomato___Bacterial_spot:::328.0,4,1
+Tomato___Bacterial_spot:::329.0,4,1
+Tomato___Bacterial_spot:::33.0,4,1
+Tomato___Bacterial_spot:::330.0,4,1
+Tomato___Bacterial_spot:::331.0,4,1
+Tomato___Bacterial_spot:::332.0,4,1
+Tomato___Bacterial_spot:::333.0,4,1
+Tomato___Bacterial_spot:::334.0,4,1
+Tomato___Bacterial_spot:::335.0,4,1
+Tomato___Bacterial_spot:::336.0,4,1
+Tomato___Bacterial_spot:::337.0,4,1
+Tomato___Bacterial_spot:::338.0,4,1
+Tomato___Bacterial_spot:::339.0,4,1
+Tomato___Bacterial_spot:::34.0,4,1
+Tomato___Bacterial_spot:::340.0,4,1
+Tomato___Bacterial_spot:::341.0,4,1
+Tomato___Bacterial_spot:::342.0,4,1
+Tomato___Bacterial_spot:::343.0,4,1
+Tomato___Bacterial_spot:::344.0,4,1
+Tomato___Bacterial_spot:::345.0,4,1
+Tomato___Bacterial_spot:::346.0,4,1
+Tomato___Bacterial_spot:::347.0,4,1
+Tomato___Bacterial_spot:::348.0,4,1
+Tomato___Bacterial_spot:::349.0,4,1
+Tomato___Bacterial_spot:::35.0,4,1
+Tomato___Bacterial_spot:::350.0,4,1
+Tomato___Bacterial_spot:::351.0,4,1
+Tomato___Bacterial_spot:::352.0,4,1
+Tomato___Bacterial_spot:::353.0,4,1
+Tomato___Bacterial_spot:::354.0,4,1
+Tomato___Bacterial_spot:::355.0,4,1
+Tomato___Bacterial_spot:::356.0,4,1
+Tomato___Bacterial_spot:::357.0,4,1
+Tomato___Bacterial_spot:::358.0,4,1
+Tomato___Bacterial_spot:::359.0,4,1
+Tomato___Bacterial_spot:::36.0,4,1
+Tomato___Bacterial_spot:::360.0,4,1
+Tomato___Bacterial_spot:::361.0,4,1
+Tomato___Bacterial_spot:::362.0,4,1
+Tomato___Bacterial_spot:::363.0,4,1
+Tomato___Bacterial_spot:::364.0,4,1
+Tomato___Bacterial_spot:::365.0,4,1
+Tomato___Bacterial_spot:::366.0,4,1
+Tomato___Bacterial_spot:::367.0,4,1
+Tomato___Bacterial_spot:::368.0,4,1
+Tomato___Bacterial_spot:::369.0,4,1
+Tomato___Bacterial_spot:::37.0,4,1
+Tomato___Bacterial_spot:::370.0,4,1
+Tomato___Bacterial_spot:::371.0,4,1
+Tomato___Bacterial_spot:::372.0,4,1
+Tomato___Bacterial_spot:::373.0,4,1
+Tomato___Bacterial_spot:::374.0,4,1
+Tomato___Bacterial_spot:::375.0,4,1
+Tomato___Bacterial_spot:::376.0,4,1
+Tomato___Bacterial_spot:::377.0,4,1
+Tomato___Bacterial_spot:::378.0,4,1
+Tomato___Bacterial_spot:::379.0,4,1
+Tomato___Bacterial_spot:::38.0,4,1
+Tomato___Bacterial_spot:::380.0,4,1
+Tomato___Bacterial_spot:::381.0,4,1
+Tomato___Bacterial_spot:::382.0,4,1
+Tomato___Bacterial_spot:::383.0,4,1
+Tomato___Bacterial_spot:::384.0,4,1
+Tomato___Bacterial_spot:::385.0,4,1
+Tomato___Bacterial_spot:::386.0,4,1
+Tomato___Bacterial_spot:::387.0,4,1
+Tomato___Bacterial_spot:::388.0,4,1
+Tomato___Bacterial_spot:::389.0,4,1
+Tomato___Bacterial_spot:::39.0,4,1
+Tomato___Bacterial_spot:::390.0,4,1
+Tomato___Bacterial_spot:::391.0,4,1
+Tomato___Bacterial_spot:::392.0,4,1
+Tomato___Bacterial_spot:::393.0,4,1
+Tomato___Bacterial_spot:::394.0,4,1
+Tomato___Bacterial_spot:::395.0,4,1
+Tomato___Bacterial_spot:::396.0,4,1
+Tomato___Bacterial_spot:::397.0,4,1
+Tomato___Bacterial_spot:::398.0,4,1
+Tomato___Bacterial_spot:::399.0,4,1
+Tomato___Bacterial_spot:::4.0,4,1
+Tomato___Bacterial_spot:::40.0,4,1
+Tomato___Bacterial_spot:::400.0,4,1
+Tomato___Bacterial_spot:::401.0,4,1
+Tomato___Bacterial_spot:::402.0,4,1
+Tomato___Bacterial_spot:::403.0,4,1
+Tomato___Bacterial_spot:::404.0,4,1
+Tomato___Bacterial_spot:::405.0,4,1
+Tomato___Bacterial_spot:::406.0,4,1
+Tomato___Bacterial_spot:::407.0,4,1
+Tomato___Bacterial_spot:::408.0,4,1
+Tomato___Bacterial_spot:::409.0,4,1
+Tomato___Bacterial_spot:::41.0,4,1
+Tomato___Bacterial_spot:::410.0,4,1
+Tomato___Bacterial_spot:::411.0,4,1
+Tomato___Bacterial_spot:::412.0,4,1
+Tomato___Bacterial_spot:::413.0,4,1
+Tomato___Bacterial_spot:::414.0,4,1
+Tomato___Bacterial_spot:::415.0,4,1
+Tomato___Bacterial_spot:::416.0,4,1
+Tomato___Bacterial_spot:::417.0,4,1
+Tomato___Bacterial_spot:::418.0,4,1
+Tomato___Bacterial_spot:::419.0,4,1
+Tomato___Bacterial_spot:::42.0,4,1
+Tomato___Bacterial_spot:::420.0,4,1
+Tomato___Bacterial_spot:::421.0,4,1
+Tomato___Bacterial_spot:::422.0,4,1
+Tomato___Bacterial_spot:::423.0,4,1
+Tomato___Bacterial_spot:::424.0,4,1
+Tomato___Bacterial_spot:::425.0,4,1
+Tomato___Bacterial_spot:::426.0,4,1
+Tomato___Bacterial_spot:::427.0,4,1
+Tomato___Bacterial_spot:::428.0,4,1
+Tomato___Bacterial_spot:::429.0,4,1
+Tomato___Bacterial_spot:::43.0,4,1
+Tomato___Bacterial_spot:::430.0,4,1
+Tomato___Bacterial_spot:::431.0,4,1
+Tomato___Bacterial_spot:::432.0,4,1
+Tomato___Bacterial_spot:::433.0,4,1
+Tomato___Bacterial_spot:::434.0,4,1
+Tomato___Bacterial_spot:::435.0,4,1
+Tomato___Bacterial_spot:::436.0,4,1
+Tomato___Bacterial_spot:::437.0,4,1
+Tomato___Bacterial_spot:::438.0,4,1
+Tomato___Bacterial_spot:::439.0,4,1
+Tomato___Bacterial_spot:::44.0,4,1
+Tomato___Bacterial_spot:::440.0,4,1
+Tomato___Bacterial_spot:::441.0,4,1
+Tomato___Bacterial_spot:::442.0,4,1
+Tomato___Bacterial_spot:::443.0,4,1
+Tomato___Bacterial_spot:::444.0,4,1
+Tomato___Bacterial_spot:::445.0,4,1
+Tomato___Bacterial_spot:::446.0,4,1
+Tomato___Bacterial_spot:::447.0,4,1
+Tomato___Bacterial_spot:::448.0,4,1
+Tomato___Bacterial_spot:::449.0,4,1
+Tomato___Bacterial_spot:::45.0,4,1
+Tomato___Bacterial_spot:::450.0,4,1
+Tomato___Bacterial_spot:::451.0,4,1
+Tomato___Bacterial_spot:::452.0,4,1
+Tomato___Bacterial_spot:::453.0,4,1
+Tomato___Bacterial_spot:::454.0,4,1
+Tomato___Bacterial_spot:::455.0,4,1
+Tomato___Bacterial_spot:::456.0,4,1
+Tomato___Bacterial_spot:::457.0,4,1
+Tomato___Bacterial_spot:::458.0,3,1
+Tomato___Bacterial_spot:::459.0,4,1
+Tomato___Bacterial_spot:::46.0,4,1
+Tomato___Bacterial_spot:::460.0,4,1
+Tomato___Bacterial_spot:::461.0,4,1
+Tomato___Bacterial_spot:::462.0,4,1
+Tomato___Bacterial_spot:::463.0,4,1
+Tomato___Bacterial_spot:::464.0,4,1
+Tomato___Bacterial_spot:::465.0,4,1
+Tomato___Bacterial_spot:::466.0,4,1
+Tomato___Bacterial_spot:::467.0,4,1
+Tomato___Bacterial_spot:::468.0,4,1
+Tomato___Bacterial_spot:::469.0,4,1
+Tomato___Bacterial_spot:::47.0,4,1
+Tomato___Bacterial_spot:::470.0,4,1
+Tomato___Bacterial_spot:::471.0,4,1
+Tomato___Bacterial_spot:::472.0,4,1
+Tomato___Bacterial_spot:::473.0,4,1
+Tomato___Bacterial_spot:::474.0,4,1
+Tomato___Bacterial_spot:::475.0,4,1
+Tomato___Bacterial_spot:::476.0,4,1
+Tomato___Bacterial_spot:::477.0,4,1
+Tomato___Bacterial_spot:::478.0,4,1
+Tomato___Bacterial_spot:::479.0,4,1
+Tomato___Bacterial_spot:::48.0,4,1
+Tomato___Bacterial_spot:::480.0,4,1
+Tomato___Bacterial_spot:::481.0,4,1
+Tomato___Bacterial_spot:::482.0,4,1
+Tomato___Bacterial_spot:::483.0,4,1
+Tomato___Bacterial_spot:::484.0,4,1
+Tomato___Bacterial_spot:::485.0,4,1
+Tomato___Bacterial_spot:::486.0,4,1
+Tomato___Bacterial_spot:::487.0,4,1
+Tomato___Bacterial_spot:::488.0,4,1
+Tomato___Bacterial_spot:::489.0,4,1
+Tomato___Bacterial_spot:::49.0,4,1
+Tomato___Bacterial_spot:::490.0,4,1
+Tomato___Bacterial_spot:::491.0,4,1
+Tomato___Bacterial_spot:::492.0,4,1
+Tomato___Bacterial_spot:::493.0,4,1
+Tomato___Bacterial_spot:::494.0,4,1
+Tomato___Bacterial_spot:::495.0,4,1
+Tomato___Bacterial_spot:::496.0,4,1
+Tomato___Bacterial_spot:::497.0,4,1
+Tomato___Bacterial_spot:::498.0,4,1
+Tomato___Bacterial_spot:::499.0,4,1
+Tomato___Bacterial_spot:::5.0,4,1
+Tomato___Bacterial_spot:::50.0,4,1
+Tomato___Bacterial_spot:::500.0,4,1
+Tomato___Bacterial_spot:::501.0,4,1
+Tomato___Bacterial_spot:::502.0,4,1
+Tomato___Bacterial_spot:::503.0,4,1
+Tomato___Bacterial_spot:::504.0,4,1
+Tomato___Bacterial_spot:::505.0,4,1
+Tomato___Bacterial_spot:::506.0,4,1
+Tomato___Bacterial_spot:::507.0,4,1
+Tomato___Bacterial_spot:::508.0,4,1
+Tomato___Bacterial_spot:::509.0,4,1
+Tomato___Bacterial_spot:::51.0,4,1
+Tomato___Bacterial_spot:::510.0,4,1
+Tomato___Bacterial_spot:::511.0,4,1
+Tomato___Bacterial_spot:::512.0,4,1
+Tomato___Bacterial_spot:::513.0,4,1
+Tomato___Bacterial_spot:::514.0,4,1
+Tomato___Bacterial_spot:::515.0,4,1
+Tomato___Bacterial_spot:::516.0,4,1
+Tomato___Bacterial_spot:::517.0,4,1
+Tomato___Bacterial_spot:::518.0,4,1
+Tomato___Bacterial_spot:::519.0,4,1
+Tomato___Bacterial_spot:::52.0,4,1
+Tomato___Bacterial_spot:::520.0,4,1
+Tomato___Bacterial_spot:::521.0,4,1
+Tomato___Bacterial_spot:::522.0,4,1
+Tomato___Bacterial_spot:::523.0,4,1
+Tomato___Bacterial_spot:::524.0,4,1
+Tomato___Bacterial_spot:::525.0,4,1
+Tomato___Bacterial_spot:::526.0,4,1
+Tomato___Bacterial_spot:::527.0,4,1
+Tomato___Bacterial_spot:::528.0,4,1
+Tomato___Bacterial_spot:::529.0,4,1
+Tomato___Bacterial_spot:::53.0,4,1
+Tomato___Bacterial_spot:::530.0,4,1
+Tomato___Bacterial_spot:::531.0,4,1
+Tomato___Bacterial_spot:::532.0,4,1
+Tomato___Bacterial_spot:::54.0,4,1
+Tomato___Bacterial_spot:::55.0,4,1
+Tomato___Bacterial_spot:::56.0,4,1
+Tomato___Bacterial_spot:::57.0,4,1
+Tomato___Bacterial_spot:::58.0,4,1
+Tomato___Bacterial_spot:::59.0,4,1
+Tomato___Bacterial_spot:::6.0,4,1
+Tomato___Bacterial_spot:::60.0,4,1
+Tomato___Bacterial_spot:::61.0,4,1
+Tomato___Bacterial_spot:::62.0,4,1
+Tomato___Bacterial_spot:::63.0,4,1
+Tomato___Bacterial_spot:::64.0,4,1
+Tomato___Bacterial_spot:::65.0,4,1
+Tomato___Bacterial_spot:::66.0,4,1
+Tomato___Bacterial_spot:::67.0,4,1
+Tomato___Bacterial_spot:::68.0,4,1
+Tomato___Bacterial_spot:::69.0,4,1
+Tomato___Bacterial_spot:::7.0,4,1
+Tomato___Bacterial_spot:::70.0,4,1
+Tomato___Bacterial_spot:::71.0,4,1
+Tomato___Bacterial_spot:::72.0,4,1
+Tomato___Bacterial_spot:::73.0,4,1
+Tomato___Bacterial_spot:::74.0,4,1
+Tomato___Bacterial_spot:::75.0,4,1
+Tomato___Bacterial_spot:::76.0,4,1
+Tomato___Bacterial_spot:::77.0,4,1
+Tomato___Bacterial_spot:::78.0,4,1
+Tomato___Bacterial_spot:::79.0,4,1
+Tomato___Bacterial_spot:::8.0,4,1
+Tomato___Bacterial_spot:::80.0,4,1
+Tomato___Bacterial_spot:::81.0,4,1
+Tomato___Bacterial_spot:::82.0,4,1
+Tomato___Bacterial_spot:::83.0,4,1
+Tomato___Bacterial_spot:::84.0,4,1
+Tomato___Bacterial_spot:::85.0,4,1
+Tomato___Bacterial_spot:::86.0,4,1
+Tomato___Bacterial_spot:::87.0,4,1
+Tomato___Bacterial_spot:::88.0,4,1
+Tomato___Bacterial_spot:::89.0,4,1
+Tomato___Bacterial_spot:::9.0,4,1
+Tomato___Bacterial_spot:::90.0,4,1
+Tomato___Bacterial_spot:::91.0,4,1
+Tomato___Bacterial_spot:::92.0,4,1
+Tomato___Bacterial_spot:::93.0,4,1
+Tomato___Bacterial_spot:::94.0,4,1
+Tomato___Bacterial_spot:::95.0,4,1
+Tomato___Bacterial_spot:::96.0,4,1
+Tomato___Bacterial_spot:::97.0,4,1
+Tomato___Bacterial_spot:::98.0,4,1
+Tomato___Bacterial_spot:::99.0,4,1
+Tomato___Early_blight:::1.0,4,1
+Tomato___Early_blight:::10.0,4,1
+Tomato___Early_blight:::100.0,4,1
+Tomato___Early_blight:::101.0,4,1
+Tomato___Early_blight:::102.0,4,1
+Tomato___Early_blight:::103.0,4,1
+Tomato___Early_blight:::104.0,4,1
+Tomato___Early_blight:::105.0,4,1
+Tomato___Early_blight:::106.0,4,1
+Tomato___Early_blight:::107.0,4,1
+Tomato___Early_blight:::108.0,4,1
+Tomato___Early_blight:::109.0,4,1
+Tomato___Early_blight:::11.0,4,1
+Tomato___Early_blight:::110.0,4,1
+Tomato___Early_blight:::111.0,4,1
+Tomato___Early_blight:::112.0,4,1
+Tomato___Early_blight:::113.0,4,1
+Tomato___Early_blight:::114.0,4,1
+Tomato___Early_blight:::115.0,4,1
+Tomato___Early_blight:::116.0,4,1
+Tomato___Early_blight:::117.0,4,1
+Tomato___Early_blight:::118.0,4,1
+Tomato___Early_blight:::119.0,4,1
+Tomato___Early_blight:::12.0,4,1
+Tomato___Early_blight:::120.0,4,1
+Tomato___Early_blight:::121.0,4,1
+Tomato___Early_blight:::122.0,4,1
+Tomato___Early_blight:::123.0,4,1
+Tomato___Early_blight:::124.0,4,1
+Tomato___Early_blight:::125.0,4,1
+Tomato___Early_blight:::126.0,4,1
+Tomato___Early_blight:::127.0,4,1
+Tomato___Early_blight:::128.0,4,1
+Tomato___Early_blight:::129.0,4,1
+Tomato___Early_blight:::13.0,4,1
+Tomato___Early_blight:::130.0,4,1
+Tomato___Early_blight:::131.0,4,1
+Tomato___Early_blight:::132.0,4,1
+Tomato___Early_blight:::133.0,4,1
+Tomato___Early_blight:::134.0,4,1
+Tomato___Early_blight:::135.0,4,1
+Tomato___Early_blight:::136.0,4,1
+Tomato___Early_blight:::137.0,4,1
+Tomato___Early_blight:::138.0,4,1
+Tomato___Early_blight:::139.0,4,1
+Tomato___Early_blight:::14.0,4,1
+Tomato___Early_blight:::140.0,4,1
+Tomato___Early_blight:::141.0,4,1
+Tomato___Early_blight:::142.0,4,1
+Tomato___Early_blight:::143.0,4,1
+Tomato___Early_blight:::144.0,4,1
+Tomato___Early_blight:::145.0,3,1
+Tomato___Early_blight:::146.0,4,1
+Tomato___Early_blight:::147.0,4,1
+Tomato___Early_blight:::148.0,4,1
+Tomato___Early_blight:::149.0,4,1
+Tomato___Early_blight:::15.0,4,1
+Tomato___Early_blight:::150.0,4,1
+Tomato___Early_blight:::151.0,4,1
+Tomato___Early_blight:::152.0,4,1
+Tomato___Early_blight:::153.0,4,1
+Tomato___Early_blight:::154.0,4,1
+Tomato___Early_blight:::155.0,4,1
+Tomato___Early_blight:::156.0,4,1
+Tomato___Early_blight:::157.0,4,1
+Tomato___Early_blight:::158.0,4,1
+Tomato___Early_blight:::159.0,4,1
+Tomato___Early_blight:::16.0,4,1
+Tomato___Early_blight:::160.0,4,1
+Tomato___Early_blight:::161.0,4,1
+Tomato___Early_blight:::162.0,4,1
+Tomato___Early_blight:::163.0,4,1
+Tomato___Early_blight:::164.0,4,1
+Tomato___Early_blight:::165.0,4,1
+Tomato___Early_blight:::166.0,4,1
+Tomato___Early_blight:::167.0,4,1
+Tomato___Early_blight:::168.0,4,1
+Tomato___Early_blight:::169.0,4,1
+Tomato___Early_blight:::17.0,4,1
+Tomato___Early_blight:::170.0,4,1
+Tomato___Early_blight:::171.0,4,1
+Tomato___Early_blight:::172.0,4,1
+Tomato___Early_blight:::173.0,4,1
+Tomato___Early_blight:::174.0,4,1
+Tomato___Early_blight:::175.0,4,1
+Tomato___Early_blight:::176.0,4,1
+Tomato___Early_blight:::177.0,4,1
+Tomato___Early_blight:::178.0,4,1
+Tomato___Early_blight:::179.0,4,1
+Tomato___Early_blight:::18.0,4,1
+Tomato___Early_blight:::180.0,4,1
+Tomato___Early_blight:::181.0,4,1
+Tomato___Early_blight:::182.0,4,1
+Tomato___Early_blight:::183.0,4,1
+Tomato___Early_blight:::184.0,4,1
+Tomato___Early_blight:::185.0,4,1
+Tomato___Early_blight:::186.0,4,1
+Tomato___Early_blight:::187.0,4,1
+Tomato___Early_blight:::188.0,4,1
+Tomato___Early_blight:::189.0,4,1
+Tomato___Early_blight:::19.0,4,1
+Tomato___Early_blight:::190.0,4,1
+Tomato___Early_blight:::191.0,4,1
+Tomato___Early_blight:::192.0,4,1
+Tomato___Early_blight:::193.0,4,1
+Tomato___Early_blight:::194.0,4,1
+Tomato___Early_blight:::195.0,4,1
+Tomato___Early_blight:::196.0,4,1
+Tomato___Early_blight:::197.0,4,1
+Tomato___Early_blight:::198.0,4,1
+Tomato___Early_blight:::199.0,4,1
+Tomato___Early_blight:::2.0,4,1
+Tomato___Early_blight:::20.0,4,1
+Tomato___Early_blight:::200.0,4,1
+Tomato___Early_blight:::201.0,4,1
+Tomato___Early_blight:::202.0,4,1
+Tomato___Early_blight:::203.0,4,1
+Tomato___Early_blight:::204.0,4,1
+Tomato___Early_blight:::205.0,4,1
+Tomato___Early_blight:::206.0,4,1
+Tomato___Early_blight:::207.0,4,1
+Tomato___Early_blight:::208.0,4,1
+Tomato___Early_blight:::209.0,4,1
+Tomato___Early_blight:::21.0,4,1
+Tomato___Early_blight:::210.0,4,1
+Tomato___Early_blight:::211.0,4,1
+Tomato___Early_blight:::212.0,4,1
+Tomato___Early_blight:::213.0,4,1
+Tomato___Early_blight:::214.0,4,1
+Tomato___Early_blight:::215.0,4,1
+Tomato___Early_blight:::216.0,4,1
+Tomato___Early_blight:::217.0,4,1
+Tomato___Early_blight:::218.0,4,1
+Tomato___Early_blight:::219.0,4,1
+Tomato___Early_blight:::22.0,4,1
+Tomato___Early_blight:::220.0,4,1
+Tomato___Early_blight:::221.0,4,1
+Tomato___Early_blight:::222.0,4,1
+Tomato___Early_blight:::223.0,4,1
+Tomato___Early_blight:::224.0,4,1
+Tomato___Early_blight:::225.0,4,1
+Tomato___Early_blight:::226.0,4,1
+Tomato___Early_blight:::227.0,4,1
+Tomato___Early_blight:::228.0,4,1
+Tomato___Early_blight:::229.0,4,1
+Tomato___Early_blight:::23.0,4,1
+Tomato___Early_blight:::230.0,4,1
+Tomato___Early_blight:::231.0,4,1
+Tomato___Early_blight:::232.0,4,1
+Tomato___Early_blight:::233.0,4,1
+Tomato___Early_blight:::234.0,4,1
+Tomato___Early_blight:::235.0,4,1
+Tomato___Early_blight:::236.0,4,1
+Tomato___Early_blight:::237.0,4,1
+Tomato___Early_blight:::238.0,4,1
+Tomato___Early_blight:::239.0,4,1
+Tomato___Early_blight:::24.0,4,1
+Tomato___Early_blight:::240.0,4,1
+Tomato___Early_blight:::241.0,4,1
+Tomato___Early_blight:::242.0,4,1
+Tomato___Early_blight:::243.0,4,1
+Tomato___Early_blight:::244.0,4,1
+Tomato___Early_blight:::245.0,4,1
+Tomato___Early_blight:::246.0,4,1
+Tomato___Early_blight:::247.0,4,1
+Tomato___Early_blight:::248.0,4,1
+Tomato___Early_blight:::249.0,4,1
+Tomato___Early_blight:::25.0,4,1
+Tomato___Early_blight:::250.0,4,1
+Tomato___Early_blight:::26.0,4,1
+Tomato___Early_blight:::27.0,4,1
+Tomato___Early_blight:::28.0,4,1
+Tomato___Early_blight:::29.0,4,1
+Tomato___Early_blight:::3.0,4,1
+Tomato___Early_blight:::30.0,4,1
+Tomato___Early_blight:::31.0,4,1
+Tomato___Early_blight:::32.0,4,1
+Tomato___Early_blight:::33.0,4,1
+Tomato___Early_blight:::34.0,4,1
+Tomato___Early_blight:::35.0,4,1
+Tomato___Early_blight:::36.0,4,1
+Tomato___Early_blight:::37.0,4,1
+Tomato___Early_blight:::38.0,4,1
+Tomato___Early_blight:::39.0,4,1
+Tomato___Early_blight:::4.0,4,1
+Tomato___Early_blight:::40.0,4,1
+Tomato___Early_blight:::41.0,4,1
+Tomato___Early_blight:::42.0,4,1
+Tomato___Early_blight:::43.0,4,1
+Tomato___Early_blight:::44.0,4,1
+Tomato___Early_blight:::45.0,4,1
+Tomato___Early_blight:::46.0,4,1
+Tomato___Early_blight:::47.0,4,1
+Tomato___Early_blight:::48.0,4,1
+Tomato___Early_blight:::49.0,4,1
+Tomato___Early_blight:::5.0,4,1
+Tomato___Early_blight:::50.0,4,1
+Tomato___Early_blight:::51.0,4,1
+Tomato___Early_blight:::52.0,4,1
+Tomato___Early_blight:::53.0,4,1
+Tomato___Early_blight:::54.0,4,1
+Tomato___Early_blight:::55.0,4,1
+Tomato___Early_blight:::56.0,4,1
+Tomato___Early_blight:::57.0,4,1
+Tomato___Early_blight:::58.0,4,1
+Tomato___Early_blight:::59.0,4,1
+Tomato___Early_blight:::6.0,4,1
+Tomato___Early_blight:::60.0,4,1
+Tomato___Early_blight:::61.0,4,1
+Tomato___Early_blight:::62.0,4,1
+Tomato___Early_blight:::63.0,4,1
+Tomato___Early_blight:::64.0,4,1
+Tomato___Early_blight:::65.0,4,1
+Tomato___Early_blight:::66.0,4,1
+Tomato___Early_blight:::67.0,4,1
+Tomato___Early_blight:::68.0,4,1
+Tomato___Early_blight:::69.0,4,1
+Tomato___Early_blight:::7.0,4,1
+Tomato___Early_blight:::70.0,4,1
+Tomato___Early_blight:::71.0,4,1
+Tomato___Early_blight:::72.0,4,1
+Tomato___Early_blight:::73.0,4,1
+Tomato___Early_blight:::74.0,4,1
+Tomato___Early_blight:::75.0,4,1
+Tomato___Early_blight:::76.0,4,1
+Tomato___Early_blight:::77.0,4,1
+Tomato___Early_blight:::78.0,4,1
+Tomato___Early_blight:::79.0,4,1
+Tomato___Early_blight:::8.0,4,1
+Tomato___Early_blight:::80.0,4,1
+Tomato___Early_blight:::81.0,4,1
+Tomato___Early_blight:::82.0,4,1
+Tomato___Early_blight:::83.0,4,1
+Tomato___Early_blight:::84.0,4,1
+Tomato___Early_blight:::85.0,4,1
+Tomato___Early_blight:::86.0,4,1
+Tomato___Early_blight:::87.0,4,1
+Tomato___Early_blight:::88.0,4,1
+Tomato___Early_blight:::89.0,4,1
+Tomato___Early_blight:::9.0,4,1
+Tomato___Early_blight:::90.0,4,1
+Tomato___Early_blight:::91.0,4,1
+Tomato___Early_blight:::92.0,4,1
+Tomato___Early_blight:::93.0,4,1
+Tomato___Early_blight:::94.0,4,1
+Tomato___Early_blight:::95.0,4,1
+Tomato___Early_blight:::96.0,4,1
+Tomato___Early_blight:::97.0,4,1
+Tomato___Early_blight:::98.0,4,1
+Tomato___Early_blight:::99.0,4,1
+Tomato___Late_blight:::1.0,4,1
+Tomato___Late_blight:::10.0,4,1
+Tomato___Late_blight:::100.0,4,1
+Tomato___Late_blight:::101.0,4,1
+Tomato___Late_blight:::102.0,4,1
+Tomato___Late_blight:::103.0,4,1
+Tomato___Late_blight:::104.0,4,1
+Tomato___Late_blight:::105.0,4,1
+Tomato___Late_blight:::106.0,4,1
+Tomato___Late_blight:::107.0,4,1
+Tomato___Late_blight:::108.0,4,1
+Tomato___Late_blight:::109.0,4,1
+Tomato___Late_blight:::11.0,4,1
+Tomato___Late_blight:::110.0,4,1
+Tomato___Late_blight:::111.0,4,1
+Tomato___Late_blight:::112.0,4,1
+Tomato___Late_blight:::113.0,4,1
+Tomato___Late_blight:::114.0,4,1
+Tomato___Late_blight:::115.0,4,1
+Tomato___Late_blight:::116.0,4,1
+Tomato___Late_blight:::117.0,4,1
+Tomato___Late_blight:::118.0,4,1
+Tomato___Late_blight:::119.0,4,1
+Tomato___Late_blight:::12.0,4,1
+Tomato___Late_blight:::120.0,4,1
+Tomato___Late_blight:::121.0,4,1
+Tomato___Late_blight:::122.0,4,1
+Tomato___Late_blight:::123.0,4,1
+Tomato___Late_blight:::124.0,4,1
+Tomato___Late_blight:::125.0,4,1
+Tomato___Late_blight:::126.0,4,1
+Tomato___Late_blight:::127.0,4,1
+Tomato___Late_blight:::128.0,4,1
+Tomato___Late_blight:::129.0,4,1
+Tomato___Late_blight:::13.0,4,1
+Tomato___Late_blight:::130.0,4,1
+Tomato___Late_blight:::131.0,4,1
+Tomato___Late_blight:::132.0,4,1
+Tomato___Late_blight:::133.0,4,1
+Tomato___Late_blight:::134.0,4,1
+Tomato___Late_blight:::135.0,4,1
+Tomato___Late_blight:::136.0,4,1
+Tomato___Late_blight:::137.0,4,1
+Tomato___Late_blight:::138.0,4,1
+Tomato___Late_blight:::139.0,4,1
+Tomato___Late_blight:::14.0,4,1
+Tomato___Late_blight:::140.0,4,1
+Tomato___Late_blight:::141.0,4,1
+Tomato___Late_blight:::142.0,4,1
+Tomato___Late_blight:::143.0,4,1
+Tomato___Late_blight:::144.0,4,1
+Tomato___Late_blight:::145.0,4,1
+Tomato___Late_blight:::146.0,4,1
+Tomato___Late_blight:::147.0,4,1
+Tomato___Late_blight:::148.0,4,1
+Tomato___Late_blight:::149.0,4,1
+Tomato___Late_blight:::15.0,4,1
+Tomato___Late_blight:::150.0,4,1
+Tomato___Late_blight:::151.0,4,1
+Tomato___Late_blight:::152.0,4,1
+Tomato___Late_blight:::153.0,4,1
+Tomato___Late_blight:::154.0,4,1
+Tomato___Late_blight:::155.0,4,1
+Tomato___Late_blight:::156.0,4,1
+Tomato___Late_blight:::157.0,4,1
+Tomato___Late_blight:::158.0,4,1
+Tomato___Late_blight:::159.0,4,1
+Tomato___Late_blight:::16.0,4,1
+Tomato___Late_blight:::160.0,4,1
+Tomato___Late_blight:::161.0,4,1
+Tomato___Late_blight:::162.0,4,1
+Tomato___Late_blight:::163.0,4,1
+Tomato___Late_blight:::164.0,4,1
+Tomato___Late_blight:::165.0,4,1
+Tomato___Late_blight:::166.0,4,1
+Tomato___Late_blight:::167.0,4,1
+Tomato___Late_blight:::168.0,4,1
+Tomato___Late_blight:::169.0,4,1
+Tomato___Late_blight:::17.0,4,1
+Tomato___Late_blight:::170.0,4,1
+Tomato___Late_blight:::171.0,4,1
+Tomato___Late_blight:::172.0,4,1
+Tomato___Late_blight:::173.0,4,1
+Tomato___Late_blight:::174.0,4,1
+Tomato___Late_blight:::175.0,4,1
+Tomato___Late_blight:::176.0,4,1
+Tomato___Late_blight:::177.0,4,1
+Tomato___Late_blight:::178.0,4,1
+Tomato___Late_blight:::179.0,4,1
+Tomato___Late_blight:::18.0,4,1
+Tomato___Late_blight:::180.0,4,1
+Tomato___Late_blight:::181.0,4,1
+Tomato___Late_blight:::182.0,4,1
+Tomato___Late_blight:::183.0,4,1
+Tomato___Late_blight:::184.0,4,1
+Tomato___Late_blight:::185.0,4,1
+Tomato___Late_blight:::186.0,4,1
+Tomato___Late_blight:::187.0,4,1
+Tomato___Late_blight:::188.0,4,1
+Tomato___Late_blight:::189.0,4,1
+Tomato___Late_blight:::19.0,4,1
+Tomato___Late_blight:::190.0,4,1
+Tomato___Late_blight:::191.0,4,1
+Tomato___Late_blight:::192.0,4,1
+Tomato___Late_blight:::193.0,4,1
+Tomato___Late_blight:::194.0,4,1
+Tomato___Late_blight:::195.0,4,1
+Tomato___Late_blight:::196.0,4,1
+Tomato___Late_blight:::197.0,4,1
+Tomato___Late_blight:::198.0,4,1
+Tomato___Late_blight:::199.0,4,1
+Tomato___Late_blight:::2.0,4,1
+Tomato___Late_blight:::20.0,4,1
+Tomato___Late_blight:::200.0,4,1
+Tomato___Late_blight:::201.0,4,1
+Tomato___Late_blight:::202.0,4,1
+Tomato___Late_blight:::203.0,4,1
+Tomato___Late_blight:::204.0,4,1
+Tomato___Late_blight:::205.0,4,1
+Tomato___Late_blight:::206.0,4,1
+Tomato___Late_blight:::207.0,4,1
+Tomato___Late_blight:::208.0,4,1
+Tomato___Late_blight:::209.0,4,1
+Tomato___Late_blight:::21.0,4,1
+Tomato___Late_blight:::210.0,4,1
+Tomato___Late_blight:::211.0,4,1
+Tomato___Late_blight:::212.0,4,1
+Tomato___Late_blight:::213.0,4,1
+Tomato___Late_blight:::214.0,4,1
+Tomato___Late_blight:::215.0,4,1
+Tomato___Late_blight:::216.0,4,1
+Tomato___Late_blight:::217.0,4,1
+Tomato___Late_blight:::218.0,4,1
+Tomato___Late_blight:::219.0,4,1
+Tomato___Late_blight:::22.0,4,1
+Tomato___Late_blight:::220.0,4,1
+Tomato___Late_blight:::221.0,4,1
+Tomato___Late_blight:::222.0,4,1
+Tomato___Late_blight:::223.0,4,1
+Tomato___Late_blight:::224.0,4,1
+Tomato___Late_blight:::225.0,4,1
+Tomato___Late_blight:::226.0,4,1
+Tomato___Late_blight:::227.0,4,1
+Tomato___Late_blight:::228.0,4,1
+Tomato___Late_blight:::229.0,4,1
+Tomato___Late_blight:::23.0,4,1
+Tomato___Late_blight:::230.0,4,1
+Tomato___Late_blight:::24.0,4,1
+Tomato___Late_blight:::25.0,4,1
+Tomato___Late_blight:::26.0,4,1
+Tomato___Late_blight:::27.0,4,1
+Tomato___Late_blight:::28.0,4,1
+Tomato___Late_blight:::29.0,4,1
+Tomato___Late_blight:::3.0,4,1
+Tomato___Late_blight:::30.0,4,1
+Tomato___Late_blight:::31.0,4,1
+Tomato___Late_blight:::32.0,4,1
+Tomato___Late_blight:::33.0,4,1
+Tomato___Late_blight:::34.0,4,1
+Tomato___Late_blight:::35.0,4,1
+Tomato___Late_blight:::36.0,4,1
+Tomato___Late_blight:::37.0,4,1
+Tomato___Late_blight:::38.0,4,1
+Tomato___Late_blight:::39.0,4,1
+Tomato___Late_blight:::4.0,4,1
+Tomato___Late_blight:::40.0,4,1
+Tomato___Late_blight:::41.0,4,1
+Tomato___Late_blight:::42.0,4,1
+Tomato___Late_blight:::43.0,4,1
+Tomato___Late_blight:::44.0,4,1
+Tomato___Late_blight:::45.0,4,1
+Tomato___Late_blight:::46.0,4,1
+Tomato___Late_blight:::47.0,4,1
+Tomato___Late_blight:::48.0,4,1
+Tomato___Late_blight:::49.0,4,1
+Tomato___Late_blight:::5.0,4,1
+Tomato___Late_blight:::50.0,4,1
+Tomato___Late_blight:::51.0,4,1
+Tomato___Late_blight:::52.0,4,1
+Tomato___Late_blight:::53.0,4,1
+Tomato___Late_blight:::54.0,4,1
+Tomato___Late_blight:::55.0,4,1
+Tomato___Late_blight:::56.0,4,1
+Tomato___Late_blight:::57.0,4,1
+Tomato___Late_blight:::58.0,4,1
+Tomato___Late_blight:::59.0,4,1
+Tomato___Late_blight:::6.0,4,1
+Tomato___Late_blight:::60.0,4,1
+Tomato___Late_blight:::61.0,4,1
+Tomato___Late_blight:::62.0,4,1
+Tomato___Late_blight:::63.0,4,1
+Tomato___Late_blight:::64.0,4,1
+Tomato___Late_blight:::65.0,4,1
+Tomato___Late_blight:::66.0,4,1
+Tomato___Late_blight:::67.0,4,1
+Tomato___Late_blight:::68.0,4,1
+Tomato___Late_blight:::69.0,4,1
+Tomato___Late_blight:::7.0,4,1
+Tomato___Late_blight:::70.0,4,1
+Tomato___Late_blight:::71.0,4,1
+Tomato___Late_blight:::72.0,4,1
+Tomato___Late_blight:::73.0,4,1
+Tomato___Late_blight:::74.0,4,1
+Tomato___Late_blight:::75.0,4,1
+Tomato___Late_blight:::76.0,4,1
+Tomato___Late_blight:::77.0,4,1
+Tomato___Late_blight:::78.0,4,1
+Tomato___Late_blight:::79.0,4,1
+Tomato___Late_blight:::8.0,4,1
+Tomato___Late_blight:::80.0,4,1
+Tomato___Late_blight:::81.0,4,1
+Tomato___Late_blight:::82.0,4,1
+Tomato___Late_blight:::83.0,4,1
+Tomato___Late_blight:::84.0,4,1
+Tomato___Late_blight:::85.0,4,1
+Tomato___Late_blight:::86.0,4,1
+Tomato___Late_blight:::87.0,4,1
+Tomato___Late_blight:::88.0,4,1
+Tomato___Late_blight:::89.0,4,1
+Tomato___Late_blight:::9.0,4,1
+Tomato___Late_blight:::90.0,4,1
+Tomato___Late_blight:::91.0,4,1
+Tomato___Late_blight:::92.0,4,1
+Tomato___Late_blight:::93.0,4,1
+Tomato___Late_blight:::94.0,4,1
+Tomato___Late_blight:::95.0,4,1
+Tomato___Late_blight:::96.0,4,1
+Tomato___Late_blight:::97.0,4,1
+Tomato___Late_blight:::98.0,4,1
+Tomato___Late_blight:::99.0,4,1
+Tomato___Leaf_Mold:::1.0,4,1
+Tomato___Leaf_Mold:::10.0,4,1
+Tomato___Leaf_Mold:::100.0,4,1
+Tomato___Leaf_Mold:::101.0,4,1
+Tomato___Leaf_Mold:::102.0,4,1
+Tomato___Leaf_Mold:::103.0,4,1
+Tomato___Leaf_Mold:::104.0,4,1
+Tomato___Leaf_Mold:::105.0,4,1
+Tomato___Leaf_Mold:::106.0,4,1
+Tomato___Leaf_Mold:::107.0,4,1
+Tomato___Leaf_Mold:::108.0,4,1
+Tomato___Leaf_Mold:::109.0,4,1
+Tomato___Leaf_Mold:::11.0,4,1
+Tomato___Leaf_Mold:::110.0,4,1
+Tomato___Leaf_Mold:::111.0,4,1
+Tomato___Leaf_Mold:::112.0,4,1
+Tomato___Leaf_Mold:::113.0,4,1
+Tomato___Leaf_Mold:::114.0,4,1
+Tomato___Leaf_Mold:::115.0,4,1
+Tomato___Leaf_Mold:::116.0,4,1
+Tomato___Leaf_Mold:::117.0,4,1
+Tomato___Leaf_Mold:::118.0,4,1
+Tomato___Leaf_Mold:::119.0,4,1
+Tomato___Leaf_Mold:::12.0,4,1
+Tomato___Leaf_Mold:::120.0,4,1
+Tomato___Leaf_Mold:::121.0,4,1
+Tomato___Leaf_Mold:::122.0,4,1
+Tomato___Leaf_Mold:::123.0,4,1
+Tomato___Leaf_Mold:::124.0,4,1
+Tomato___Leaf_Mold:::125.0,4,1
+Tomato___Leaf_Mold:::126.0,4,1
+Tomato___Leaf_Mold:::127.0,4,1
+Tomato___Leaf_Mold:::128.0,4,1
+Tomato___Leaf_Mold:::129.0,4,1
+Tomato___Leaf_Mold:::13.0,4,1
+Tomato___Leaf_Mold:::130.0,4,1
+Tomato___Leaf_Mold:::131.0,4,1
+Tomato___Leaf_Mold:::132.0,4,1
+Tomato___Leaf_Mold:::133.0,4,1
+Tomato___Leaf_Mold:::134.0,4,1
+Tomato___Leaf_Mold:::135.0,4,1
+Tomato___Leaf_Mold:::136.0,4,1
+Tomato___Leaf_Mold:::137.0,4,1
+Tomato___Leaf_Mold:::138.0,4,1
+Tomato___Leaf_Mold:::139.0,4,1
+Tomato___Leaf_Mold:::14.0,4,1
+Tomato___Leaf_Mold:::140.0,4,1
+Tomato___Leaf_Mold:::141.0,4,1
+Tomato___Leaf_Mold:::142.0,4,1
+Tomato___Leaf_Mold:::143.0,4,1
+Tomato___Leaf_Mold:::144.0,4,1
+Tomato___Leaf_Mold:::145.0,4,1
+Tomato___Leaf_Mold:::146.0,4,1
+Tomato___Leaf_Mold:::147.0,4,1
+Tomato___Leaf_Mold:::148.0,4,1
+Tomato___Leaf_Mold:::149.0,4,1
+Tomato___Leaf_Mold:::15.0,4,1
+Tomato___Leaf_Mold:::150.0,4,1
+Tomato___Leaf_Mold:::151.0,4,1
+Tomato___Leaf_Mold:::152.0,4,1
+Tomato___Leaf_Mold:::153.0,4,1
+Tomato___Leaf_Mold:::154.0,4,1
+Tomato___Leaf_Mold:::155.0,4,1
+Tomato___Leaf_Mold:::156.0,4,1
+Tomato___Leaf_Mold:::157.0,4,1
+Tomato___Leaf_Mold:::158.0,4,1
+Tomato___Leaf_Mold:::159.0,4,1
+Tomato___Leaf_Mold:::16.0,4,1
+Tomato___Leaf_Mold:::160.0,4,1
+Tomato___Leaf_Mold:::161.0,4,1
+Tomato___Leaf_Mold:::162.0,4,1
+Tomato___Leaf_Mold:::163.0,4,1
+Tomato___Leaf_Mold:::164.0,4,1
+Tomato___Leaf_Mold:::165.0,4,1
+Tomato___Leaf_Mold:::166.0,4,1
+Tomato___Leaf_Mold:::167.0,4,1
+Tomato___Leaf_Mold:::168.0,4,1
+Tomato___Leaf_Mold:::169.0,4,1
+Tomato___Leaf_Mold:::17.0,4,1
+Tomato___Leaf_Mold:::170.0,4,1
+Tomato___Leaf_Mold:::171.0,4,1
+Tomato___Leaf_Mold:::172.0,4,1
+Tomato___Leaf_Mold:::173.0,4,1
+Tomato___Leaf_Mold:::174.0,4,1
+Tomato___Leaf_Mold:::175.0,4,1
+Tomato___Leaf_Mold:::176.0,4,1
+Tomato___Leaf_Mold:::177.0,4,1
+Tomato___Leaf_Mold:::178.0,4,1
+Tomato___Leaf_Mold:::179.0,4,1
+Tomato___Leaf_Mold:::18.0,4,1
+Tomato___Leaf_Mold:::180.0,4,1
+Tomato___Leaf_Mold:::181.0,4,1
+Tomato___Leaf_Mold:::182.0,4,1
+Tomato___Leaf_Mold:::183.0,4,1
+Tomato___Leaf_Mold:::184.0,4,1
+Tomato___Leaf_Mold:::185.0,4,1
+Tomato___Leaf_Mold:::186.0,4,1
+Tomato___Leaf_Mold:::187.0,4,1
+Tomato___Leaf_Mold:::188.0,4,1
+Tomato___Leaf_Mold:::189.0,4,1
+Tomato___Leaf_Mold:::19.0,4,1
+Tomato___Leaf_Mold:::190.0,4,1
+Tomato___Leaf_Mold:::191.0,4,1
+Tomato___Leaf_Mold:::192.0,4,1
+Tomato___Leaf_Mold:::193.0,4,1
+Tomato___Leaf_Mold:::194.0,4,1
+Tomato___Leaf_Mold:::195.0,4,1
+Tomato___Leaf_Mold:::196.0,4,1
+Tomato___Leaf_Mold:::197.0,4,1
+Tomato___Leaf_Mold:::198.0,4,1
+Tomato___Leaf_Mold:::199.0,4,1
+Tomato___Leaf_Mold:::2.0,4,1
+Tomato___Leaf_Mold:::20.0,4,1
+Tomato___Leaf_Mold:::200.0,4,1
+Tomato___Leaf_Mold:::201.0,4,1
+Tomato___Leaf_Mold:::202.0,4,1
+Tomato___Leaf_Mold:::203.0,4,1
+Tomato___Leaf_Mold:::204.0,4,1
+Tomato___Leaf_Mold:::205.0,4,1
+Tomato___Leaf_Mold:::206.0,4,1
+Tomato___Leaf_Mold:::207.0,4,1
+Tomato___Leaf_Mold:::208.0,4,1
+Tomato___Leaf_Mold:::209.0,4,1
+Tomato___Leaf_Mold:::21.0,4,1
+Tomato___Leaf_Mold:::210.0,4,1
+Tomato___Leaf_Mold:::211.0,4,1
+Tomato___Leaf_Mold:::212.0,4,1
+Tomato___Leaf_Mold:::213.0,4,1
+Tomato___Leaf_Mold:::214.0,4,1
+Tomato___Leaf_Mold:::215.0,4,1
+Tomato___Leaf_Mold:::216.0,4,1
+Tomato___Leaf_Mold:::217.0,4,1
+Tomato___Leaf_Mold:::218.0,4,1
+Tomato___Leaf_Mold:::219.0,4,1
+Tomato___Leaf_Mold:::22.0,4,1
+Tomato___Leaf_Mold:::220.0,4,1
+Tomato___Leaf_Mold:::221.0,4,1
+Tomato___Leaf_Mold:::222.0,4,1
+Tomato___Leaf_Mold:::223.0,4,1
+Tomato___Leaf_Mold:::224.0,4,1
+Tomato___Leaf_Mold:::225.0,4,1
+Tomato___Leaf_Mold:::226.0,4,1
+Tomato___Leaf_Mold:::227.0,4,1
+Tomato___Leaf_Mold:::228.0,4,1
+Tomato___Leaf_Mold:::229.0,4,1
+Tomato___Leaf_Mold:::23.0,4,1
+Tomato___Leaf_Mold:::230.0,4,1
+Tomato___Leaf_Mold:::231.0,4,1
+Tomato___Leaf_Mold:::232.0,4,1
+Tomato___Leaf_Mold:::233.0,4,1
+Tomato___Leaf_Mold:::234.0,4,1
+Tomato___Leaf_Mold:::235.0,4,1
+Tomato___Leaf_Mold:::236.0,4,1
+Tomato___Leaf_Mold:::237.0,4,1
+Tomato___Leaf_Mold:::238.0,4,1
+Tomato___Leaf_Mold:::24.0,4,1
+Tomato___Leaf_Mold:::25.0,4,1
+Tomato___Leaf_Mold:::26.0,4,1
+Tomato___Leaf_Mold:::27.0,4,1
+Tomato___Leaf_Mold:::28.0,4,1
+Tomato___Leaf_Mold:::29.0,4,1
+Tomato___Leaf_Mold:::3.0,4,1
+Tomato___Leaf_Mold:::30.0,4,1
+Tomato___Leaf_Mold:::31.0,4,1
+Tomato___Leaf_Mold:::32.0,4,1
+Tomato___Leaf_Mold:::33.0,4,1
+Tomato___Leaf_Mold:::34.0,4,1
+Tomato___Leaf_Mold:::35.0,4,1
+Tomato___Leaf_Mold:::36.0,4,1
+Tomato___Leaf_Mold:::37.0,4,1
+Tomato___Leaf_Mold:::38.0,4,1
+Tomato___Leaf_Mold:::39.0,4,1
+Tomato___Leaf_Mold:::4.0,4,1
+Tomato___Leaf_Mold:::40.0,4,1
+Tomato___Leaf_Mold:::41.0,4,1
+Tomato___Leaf_Mold:::42.0,4,1
+Tomato___Leaf_Mold:::43.0,4,1
+Tomato___Leaf_Mold:::44.0,4,1
+Tomato___Leaf_Mold:::45.0,4,1
+Tomato___Leaf_Mold:::46.0,4,1
+Tomato___Leaf_Mold:::47.0,4,1
+Tomato___Leaf_Mold:::48.0,4,1
+Tomato___Leaf_Mold:::49.0,4,1
+Tomato___Leaf_Mold:::5.0,4,1
+Tomato___Leaf_Mold:::50.0,4,1
+Tomato___Leaf_Mold:::51.0,4,1
+Tomato___Leaf_Mold:::52.0,4,1
+Tomato___Leaf_Mold:::53.0,4,1
+Tomato___Leaf_Mold:::54.0,4,1
+Tomato___Leaf_Mold:::55.0,4,1
+Tomato___Leaf_Mold:::56.0,4,1
+Tomato___Leaf_Mold:::57.0,4,1
+Tomato___Leaf_Mold:::58.0,4,1
+Tomato___Leaf_Mold:::59.0,4,1
+Tomato___Leaf_Mold:::6.0,4,1
+Tomato___Leaf_Mold:::60.0,4,1
+Tomato___Leaf_Mold:::61.0,4,1
+Tomato___Leaf_Mold:::62.0,4,1
+Tomato___Leaf_Mold:::63.0,4,1
+Tomato___Leaf_Mold:::64.0,4,1
+Tomato___Leaf_Mold:::65.0,4,1
+Tomato___Leaf_Mold:::66.0,4,1
+Tomato___Leaf_Mold:::67.0,4,1
+Tomato___Leaf_Mold:::68.0,4,1
+Tomato___Leaf_Mold:::69.0,4,1
+Tomato___Leaf_Mold:::7.0,4,1
+Tomato___Leaf_Mold:::70.0,4,1
+Tomato___Leaf_Mold:::71.0,4,1
+Tomato___Leaf_Mold:::72.0,4,1
+Tomato___Leaf_Mold:::73.0,4,1
+Tomato___Leaf_Mold:::74.0,4,1
+Tomato___Leaf_Mold:::75.0,4,1
+Tomato___Leaf_Mold:::76.0,4,1
+Tomato___Leaf_Mold:::77.0,4,1
+Tomato___Leaf_Mold:::78.0,4,1
+Tomato___Leaf_Mold:::79.0,4,1
+Tomato___Leaf_Mold:::8.0,4,1
+Tomato___Leaf_Mold:::80.0,4,1
+Tomato___Leaf_Mold:::81.0,4,1
+Tomato___Leaf_Mold:::82.0,4,1
+Tomato___Leaf_Mold:::83.0,4,1
+Tomato___Leaf_Mold:::84.0,4,1
+Tomato___Leaf_Mold:::85.0,4,1
+Tomato___Leaf_Mold:::86.0,4,1
+Tomato___Leaf_Mold:::87.0,4,1
+Tomato___Leaf_Mold:::88.0,4,1
+Tomato___Leaf_Mold:::89.0,4,1
+Tomato___Leaf_Mold:::9.0,4,1
+Tomato___Leaf_Mold:::90.0,4,1
+Tomato___Leaf_Mold:::91.0,4,1
+Tomato___Leaf_Mold:::92.0,4,1
+Tomato___Leaf_Mold:::93.0,4,1
+Tomato___Leaf_Mold:::94.0,4,1
+Tomato___Leaf_Mold:::95.0,4,1
+Tomato___Leaf_Mold:::96.0,4,1
+Tomato___Leaf_Mold:::97.0,4,1
+Tomato___Leaf_Mold:::98.0,4,1
+Tomato___Leaf_Mold:::99.0,4,1
+Tomato___Septoria_leaf_spot:::1.0,4,1
+Tomato___Septoria_leaf_spot:::10.0,4,1
+Tomato___Septoria_leaf_spot:::100.0,4,1
+Tomato___Septoria_leaf_spot:::101.0,4,1
+Tomato___Septoria_leaf_spot:::102.0,4,1
+Tomato___Septoria_leaf_spot:::103.0,4,1
+Tomato___Septoria_leaf_spot:::104.0,4,1
+Tomato___Septoria_leaf_spot:::105.0,4,1
+Tomato___Septoria_leaf_spot:::106.0,4,1
+Tomato___Septoria_leaf_spot:::107.0,4,1
+Tomato___Septoria_leaf_spot:::108.0,4,1
+Tomato___Septoria_leaf_spot:::109.0,4,1
+Tomato___Septoria_leaf_spot:::11.0,4,1
+Tomato___Septoria_leaf_spot:::110.0,4,1
+Tomato___Septoria_leaf_spot:::111.0,4,1
+Tomato___Septoria_leaf_spot:::112.0,4,1
+Tomato___Septoria_leaf_spot:::113.0,4,1
+Tomato___Septoria_leaf_spot:::114.0,4,1
+Tomato___Septoria_leaf_spot:::115.0,4,1
+Tomato___Septoria_leaf_spot:::116.0,4,1
+Tomato___Septoria_leaf_spot:::117.0,4,1
+Tomato___Septoria_leaf_spot:::118.0,4,1
+Tomato___Septoria_leaf_spot:::119.0,4,1
+Tomato___Septoria_leaf_spot:::12.0,4,1
+Tomato___Septoria_leaf_spot:::120.0,4,1
+Tomato___Septoria_leaf_spot:::121.0,4,1
+Tomato___Septoria_leaf_spot:::122.0,4,1
+Tomato___Septoria_leaf_spot:::123.0,4,1
+Tomato___Septoria_leaf_spot:::124.0,4,1
+Tomato___Septoria_leaf_spot:::125.0,4,1
+Tomato___Septoria_leaf_spot:::126.0,4,1
+Tomato___Septoria_leaf_spot:::127.0,4,1
+Tomato___Septoria_leaf_spot:::128.0,4,1
+Tomato___Septoria_leaf_spot:::129.0,4,1
+Tomato___Septoria_leaf_spot:::13.0,4,1
+Tomato___Septoria_leaf_spot:::130.0,4,1
+Tomato___Septoria_leaf_spot:::131.0,4,1
+Tomato___Septoria_leaf_spot:::132.0,4,1
+Tomato___Septoria_leaf_spot:::133.0,4,1
+Tomato___Septoria_leaf_spot:::134.0,4,1
+Tomato___Septoria_leaf_spot:::135.0,4,1
+Tomato___Septoria_leaf_spot:::136.0,4,1
+Tomato___Septoria_leaf_spot:::137.0,4,1
+Tomato___Septoria_leaf_spot:::138.0,4,1
+Tomato___Septoria_leaf_spot:::139.0,4,1
+Tomato___Septoria_leaf_spot:::14.0,4,1
+Tomato___Septoria_leaf_spot:::140.0,4,1
+Tomato___Septoria_leaf_spot:::141.0,4,1
+Tomato___Septoria_leaf_spot:::142.0,4,1
+Tomato___Septoria_leaf_spot:::143.0,4,1
+Tomato___Septoria_leaf_spot:::144.0,4,1
+Tomato___Septoria_leaf_spot:::145.0,4,1
+Tomato___Septoria_leaf_spot:::146.0,4,1
+Tomato___Septoria_leaf_spot:::147.0,4,1
+Tomato___Septoria_leaf_spot:::148.0,4,1
+Tomato___Septoria_leaf_spot:::149.0,4,1
+Tomato___Septoria_leaf_spot:::15.0,4,1
+Tomato___Septoria_leaf_spot:::150.0,4,1
+Tomato___Septoria_leaf_spot:::151.0,4,1
+Tomato___Septoria_leaf_spot:::152.0,4,1
+Tomato___Septoria_leaf_spot:::153.0,4,1
+Tomato___Septoria_leaf_spot:::154.0,4,1
+Tomato___Septoria_leaf_spot:::155.0,4,1
+Tomato___Septoria_leaf_spot:::156.0,4,1
+Tomato___Septoria_leaf_spot:::157.0,4,1
+Tomato___Septoria_leaf_spot:::158.0,4,1
+Tomato___Septoria_leaf_spot:::159.0,4,1
+Tomato___Septoria_leaf_spot:::16.0,4,1
+Tomato___Septoria_leaf_spot:::160.0,4,1
+Tomato___Septoria_leaf_spot:::161.0,4,1
+Tomato___Septoria_leaf_spot:::162.0,4,1
+Tomato___Septoria_leaf_spot:::163.0,4,1
+Tomato___Septoria_leaf_spot:::164.0,4,1
+Tomato___Septoria_leaf_spot:::165.0,4,1
+Tomato___Septoria_leaf_spot:::166.0,4,1
+Tomato___Septoria_leaf_spot:::167.0,4,1
+Tomato___Septoria_leaf_spot:::168.0,4,1
+Tomato___Septoria_leaf_spot:::169.0,4,1
+Tomato___Septoria_leaf_spot:::17.0,4,1
+Tomato___Septoria_leaf_spot:::170.0,4,1
+Tomato___Septoria_leaf_spot:::171.0,4,1
+Tomato___Septoria_leaf_spot:::172.0,4,1
+Tomato___Septoria_leaf_spot:::173.0,4,1
+Tomato___Septoria_leaf_spot:::174.0,4,1
+Tomato___Septoria_leaf_spot:::175.0,4,1
+Tomato___Septoria_leaf_spot:::176.0,4,1
+Tomato___Septoria_leaf_spot:::177.0,4,1
+Tomato___Septoria_leaf_spot:::178.0,4,1
+Tomato___Septoria_leaf_spot:::179.0,4,1
+Tomato___Septoria_leaf_spot:::18.0,4,1
+Tomato___Septoria_leaf_spot:::180.0,4,1
+Tomato___Septoria_leaf_spot:::181.0,4,1
+Tomato___Septoria_leaf_spot:::182.0,4,1
+Tomato___Septoria_leaf_spot:::183.0,4,1
+Tomato___Septoria_leaf_spot:::184.0,4,1
+Tomato___Septoria_leaf_spot:::185.0,4,1
+Tomato___Septoria_leaf_spot:::186.0,4,1
+Tomato___Septoria_leaf_spot:::187.0,4,1
+Tomato___Septoria_leaf_spot:::188.0,4,1
+Tomato___Septoria_leaf_spot:::189.0,4,1
+Tomato___Septoria_leaf_spot:::19.0,4,1
+Tomato___Septoria_leaf_spot:::190.0,4,1
+Tomato___Septoria_leaf_spot:::191.0,4,1
+Tomato___Septoria_leaf_spot:::192.0,4,1
+Tomato___Septoria_leaf_spot:::193.0,4,1
+Tomato___Septoria_leaf_spot:::194.0,4,1
+Tomato___Septoria_leaf_spot:::195.0,4,1
+Tomato___Septoria_leaf_spot:::196.0,4,1
+Tomato___Septoria_leaf_spot:::197.0,4,1
+Tomato___Septoria_leaf_spot:::198.0,4,1
+Tomato___Septoria_leaf_spot:::199.0,4,1
+Tomato___Septoria_leaf_spot:::2.0,4,1
+Tomato___Septoria_leaf_spot:::20.0,4,1
+Tomato___Septoria_leaf_spot:::200.0,4,1
+Tomato___Septoria_leaf_spot:::201.0,4,1
+Tomato___Septoria_leaf_spot:::202.0,4,1
+Tomato___Septoria_leaf_spot:::203.0,4,1
+Tomato___Septoria_leaf_spot:::204.0,4,1
+Tomato___Septoria_leaf_spot:::205.0,4,1
+Tomato___Septoria_leaf_spot:::206.0,4,1
+Tomato___Septoria_leaf_spot:::207.0,4,1
+Tomato___Septoria_leaf_spot:::208.0,4,1
+Tomato___Septoria_leaf_spot:::209.0,4,1
+Tomato___Septoria_leaf_spot:::21.0,4,1
+Tomato___Septoria_leaf_spot:::210.0,4,1
+Tomato___Septoria_leaf_spot:::211.0,4,1
+Tomato___Septoria_leaf_spot:::212.0,4,1
+Tomato___Septoria_leaf_spot:::213.0,4,1
+Tomato___Septoria_leaf_spot:::214.0,4,1
+Tomato___Septoria_leaf_spot:::215.0,4,1
+Tomato___Septoria_leaf_spot:::216.0,4,1
+Tomato___Septoria_leaf_spot:::217.0,4,1
+Tomato___Septoria_leaf_spot:::218.0,4,1
+Tomato___Septoria_leaf_spot:::219.0,4,1
+Tomato___Septoria_leaf_spot:::22.0,4,1
+Tomato___Septoria_leaf_spot:::220.0,4,1
+Tomato___Septoria_leaf_spot:::221.0,4,1
+Tomato___Septoria_leaf_spot:::222.0,4,1
+Tomato___Septoria_leaf_spot:::223.0,4,1
+Tomato___Septoria_leaf_spot:::224.0,4,1
+Tomato___Septoria_leaf_spot:::225.0,4,1
+Tomato___Septoria_leaf_spot:::226.0,4,1
+Tomato___Septoria_leaf_spot:::227.0,4,1
+Tomato___Septoria_leaf_spot:::228.0,4,1
+Tomato___Septoria_leaf_spot:::229.0,4,1
+Tomato___Septoria_leaf_spot:::23.0,4,1
+Tomato___Septoria_leaf_spot:::230.0,4,1
+Tomato___Septoria_leaf_spot:::231.0,4,1
+Tomato___Septoria_leaf_spot:::232.0,4,1
+Tomato___Septoria_leaf_spot:::233.0,4,1
+Tomato___Septoria_leaf_spot:::234.0,4,1
+Tomato___Septoria_leaf_spot:::235.0,4,1
+Tomato___Septoria_leaf_spot:::236.0,4,1
+Tomato___Septoria_leaf_spot:::237.0,4,1
+Tomato___Septoria_leaf_spot:::238.0,4,1
+Tomato___Septoria_leaf_spot:::239.0,4,1
+Tomato___Septoria_leaf_spot:::24.0,4,1
+Tomato___Septoria_leaf_spot:::240.0,4,1
+Tomato___Septoria_leaf_spot:::241.0,4,1
+Tomato___Septoria_leaf_spot:::242.0,4,1
+Tomato___Septoria_leaf_spot:::243.0,4,1
+Tomato___Septoria_leaf_spot:::244.0,4,1
+Tomato___Septoria_leaf_spot:::245.0,4,1
+Tomato___Septoria_leaf_spot:::246.0,4,1
+Tomato___Septoria_leaf_spot:::247.0,4,1
+Tomato___Septoria_leaf_spot:::248.0,4,1
+Tomato___Septoria_leaf_spot:::249.0,4,1
+Tomato___Septoria_leaf_spot:::25.0,4,1
+Tomato___Septoria_leaf_spot:::250.0,4,1
+Tomato___Septoria_leaf_spot:::26.0,4,1
+Tomato___Septoria_leaf_spot:::27.0,4,1
+Tomato___Septoria_leaf_spot:::28.0,4,1
+Tomato___Septoria_leaf_spot:::29.0,4,1
+Tomato___Septoria_leaf_spot:::3.0,4,1
+Tomato___Septoria_leaf_spot:::30.0,4,1
+Tomato___Septoria_leaf_spot:::31.0,4,1
+Tomato___Septoria_leaf_spot:::32.0,4,1
+Tomato___Septoria_leaf_spot:::33.0,4,1
+Tomato___Septoria_leaf_spot:::34.0,4,1
+Tomato___Septoria_leaf_spot:::35.0,4,1
+Tomato___Septoria_leaf_spot:::36.0,4,1
+Tomato___Septoria_leaf_spot:::37.0,4,1
+Tomato___Septoria_leaf_spot:::38.0,4,1
+Tomato___Septoria_leaf_spot:::39.0,4,1
+Tomato___Septoria_leaf_spot:::4.0,4,1
+Tomato___Septoria_leaf_spot:::40.0,4,1
+Tomato___Septoria_leaf_spot:::41.0,4,1
+Tomato___Septoria_leaf_spot:::42.0,4,1
+Tomato___Septoria_leaf_spot:::43.0,4,1
+Tomato___Septoria_leaf_spot:::44.0,4,1
+Tomato___Septoria_leaf_spot:::45.0,4,1
+Tomato___Septoria_leaf_spot:::46.0,4,1
+Tomato___Septoria_leaf_spot:::47.0,4,1
+Tomato___Septoria_leaf_spot:::48.0,4,1
+Tomato___Septoria_leaf_spot:::49.0,4,1
+Tomato___Septoria_leaf_spot:::5.0,4,1
+Tomato___Septoria_leaf_spot:::50.0,4,1
+Tomato___Septoria_leaf_spot:::51.0,4,1
+Tomato___Septoria_leaf_spot:::52.0,4,1
+Tomato___Septoria_leaf_spot:::53.0,4,1
+Tomato___Septoria_leaf_spot:::54.0,4,1
+Tomato___Septoria_leaf_spot:::55.0,4,1
+Tomato___Septoria_leaf_spot:::56.0,4,1
+Tomato___Septoria_leaf_spot:::57.0,4,1
+Tomato___Septoria_leaf_spot:::58.0,4,1
+Tomato___Septoria_leaf_spot:::59.0,4,1
+Tomato___Septoria_leaf_spot:::6.0,4,1
+Tomato___Septoria_leaf_spot:::60.0,4,1
+Tomato___Septoria_leaf_spot:::61.0,4,1
+Tomato___Septoria_leaf_spot:::62.0,4,1
+Tomato___Septoria_leaf_spot:::63.0,4,1
+Tomato___Septoria_leaf_spot:::64.0,4,1
+Tomato___Septoria_leaf_spot:::65.0,4,1
+Tomato___Septoria_leaf_spot:::66.0,4,1
+Tomato___Septoria_leaf_spot:::67.0,4,1
+Tomato___Septoria_leaf_spot:::68.0,4,1
+Tomato___Septoria_leaf_spot:::69.0,4,1
+Tomato___Septoria_leaf_spot:::7.0,4,1
+Tomato___Septoria_leaf_spot:::70.0,4,1
+Tomato___Septoria_leaf_spot:::71.0,4,1
+Tomato___Septoria_leaf_spot:::72.0,4,1
+Tomato___Septoria_leaf_spot:::73.0,4,1
+Tomato___Septoria_leaf_spot:::74.0,4,1
+Tomato___Septoria_leaf_spot:::75.0,4,1
+Tomato___Septoria_leaf_spot:::76.0,4,1
+Tomato___Septoria_leaf_spot:::77.0,4,1
+Tomato___Septoria_leaf_spot:::78.0,4,1
+Tomato___Septoria_leaf_spot:::79.0,4,1
+Tomato___Septoria_leaf_spot:::8.0,4,1
+Tomato___Septoria_leaf_spot:::80.0,4,1
+Tomato___Septoria_leaf_spot:::81.0,4,1
+Tomato___Septoria_leaf_spot:::82.0,4,1
+Tomato___Septoria_leaf_spot:::83.0,4,1
+Tomato___Septoria_leaf_spot:::84.0,4,1
+Tomato___Septoria_leaf_spot:::85.0,4,1
+Tomato___Septoria_leaf_spot:::86.0,4,1
+Tomato___Septoria_leaf_spot:::87.0,4,1
+Tomato___Septoria_leaf_spot:::88.0,4,1
+Tomato___Septoria_leaf_spot:::89.0,4,1
+Tomato___Septoria_leaf_spot:::9.0,4,1
+Tomato___Septoria_leaf_spot:::90.0,4,1
+Tomato___Septoria_leaf_spot:::91.0,4,1
+Tomato___Septoria_leaf_spot:::92.0,4,1
+Tomato___Septoria_leaf_spot:::93.0,4,1
+Tomato___Septoria_leaf_spot:::94.0,4,1
+Tomato___Septoria_leaf_spot:::95.0,4,1
+Tomato___Septoria_leaf_spot:::96.0,4,1
+Tomato___Septoria_leaf_spot:::97.0,4,1
+Tomato___Septoria_leaf_spot:::98.0,4,1
+Tomato___Septoria_leaf_spot:::99.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::1.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::10.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::100.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::101.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::102.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::103.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::104.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::105.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::106.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::107.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::108.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::109.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::11.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::110.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::111.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::112.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::113.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::114.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::115.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::116.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::117.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::118.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::119.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::12.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::120.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::121.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::122.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::123.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::124.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::125.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::126.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::127.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::128.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::129.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::13.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::130.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::131.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::132.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::133.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::134.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::135.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::136.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::137.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::138.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::139.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::14.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::140.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::141.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::142.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::143.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::144.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::145.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::146.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::147.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::148.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::149.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::15.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::150.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::151.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::152.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::153.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::154.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::155.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::156.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::157.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::158.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::159.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::16.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::160.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::161.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::162.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::163.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::164.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::165.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::166.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::167.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::168.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::169.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::17.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::170.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::171.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::172.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::173.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::174.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::175.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::176.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::177.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::178.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::179.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::18.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::180.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::181.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::182.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::183.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::184.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::185.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::186.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::187.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::188.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::189.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::19.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::190.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::191.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::192.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::193.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::194.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::195.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::196.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::197.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::198.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::199.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::2.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::20.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::200.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::201.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::202.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::203.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::204.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::205.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::206.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::207.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::208.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::209.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::21.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::210.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::211.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::212.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::213.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::214.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::215.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::216.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::217.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::218.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::219.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::22.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::220.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::221.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::222.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::223.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::224.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::225.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::226.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::227.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::228.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::229.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::23.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::230.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::231.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::232.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::233.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::234.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::235.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::236.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::237.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::238.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::239.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::24.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::240.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::241.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::242.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::243.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::244.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::245.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::246.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::247.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::248.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::249.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::25.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::250.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::251.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::252.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::253.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::254.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::255.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::256.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::257.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::258.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::259.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::26.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::260.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::261.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::262.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::263.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::264.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::265.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::266.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::267.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::268.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::269.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::27.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::270.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::271.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::272.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::273.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::274.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::275.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::276.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::277.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::278.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::279.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::28.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::280.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::281.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::282.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::283.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::284.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::285.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::286.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::287.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::288.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::289.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::29.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::290.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::291.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::292.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::293.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::294.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::295.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::296.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::297.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::298.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::299.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::3.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::30.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::300.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::301.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::302.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::303.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::304.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::305.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::306.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::307.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::308.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::309.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::31.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::310.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::311.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::312.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::313.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::314.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::315.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::316.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::317.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::318.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::319.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::32.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::320.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::321.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::322.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::323.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::324.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::325.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::326.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::327.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::328.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::329.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::33.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::330.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::331.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::332.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::333.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::334.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::335.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::336.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::337.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::338.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::339.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::34.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::340.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::341.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::342.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::343.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::344.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::345.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::346.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::347.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::348.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::349.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::35.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::350.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::351.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::352.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::353.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::354.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::355.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::356.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::357.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::358.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::359.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::36.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::360.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::361.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::362.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::363.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::364.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::365.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::366.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::367.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::368.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::369.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::37.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::370.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::371.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::372.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::373.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::374.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::375.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::376.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::377.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::378.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::379.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::38.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::380.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::381.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::382.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::383.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::384.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::385.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::386.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::387.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::388.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::389.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::39.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::390.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::391.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::392.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::393.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::394.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::395.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::396.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::397.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::398.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::399.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::4.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::40.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::400.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::401.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::402.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::403.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::404.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::405.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::406.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::407.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::408.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::409.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::41.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::410.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::411.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::412.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::413.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::414.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::415.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::416.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::417.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::418.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::419.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::42.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::43.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::44.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::45.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::46.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::47.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::48.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::49.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::5.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::50.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::51.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::52.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::53.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::54.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::55.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::56.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::57.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::58.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::59.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::6.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::60.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::61.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::62.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::63.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::64.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::65.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::66.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::67.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::68.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::69.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::7.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::70.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::71.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::72.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::73.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::74.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::75.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::76.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::77.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::78.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::79.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::8.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::80.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::81.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::82.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::83.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::84.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::85.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::86.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::87.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::88.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::89.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::9.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::90.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::91.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::92.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::93.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::94.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::95.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::96.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::97.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::98.0,4,1
+Tomato___Spider_mites Two-spotted_spider_mite:::99.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::1.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::10.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::100.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::101.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::102.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::103.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::104.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::105.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::106.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::107.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::108.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::109.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::11.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::110.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::111.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::112.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::113.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::114.0,3,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::115.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::116.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::117.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::118.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::119.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::12.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::120.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::121.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::122.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::123.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::124.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::125.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::126.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::127.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::128.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::129.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::13.0,3,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::130.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::131.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::132.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::133.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::134.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::135.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::136.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::137.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::138.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::139.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::14.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::140.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::141.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::142.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::143.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::144.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::145.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::146.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::147.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::148.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::149.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::15.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::150.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::151.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::152.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::153.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::154.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::155.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::156.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::157.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::158.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::159.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::16.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::160.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::161.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::162.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::163.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::164.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::165.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::166.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::167.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::168.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::169.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::17.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::170.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::171.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::172.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::173.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::174.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::175.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::176.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::177.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::178.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::179.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::18.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::180.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::181.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::182.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::183.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::184.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::185.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::186.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::187.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::188.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::189.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::19.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::190.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::191.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::192.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::193.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::194.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::195.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::196.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::197.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::198.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::199.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::2.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::20.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::200.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::201.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::202.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::203.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::204.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::205.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::206.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::207.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::208.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::209.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::21.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::210.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::211.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::212.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::213.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::214.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::215.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::216.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::217.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::218.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::219.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::22.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::220.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::221.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::222.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::223.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::224.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::225.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::226.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::227.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::228.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::229.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::23.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::230.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::231.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::232.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::233.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::234.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::235.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::236.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::237.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::238.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::239.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::24.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::240.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::241.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::242.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::243.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::244.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::245.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::246.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::247.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::248.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::249.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::25.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::250.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::251.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::252.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::253.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::254.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::255.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::256.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::257.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::258.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::259.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::26.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::260.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::261.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::262.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::263.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::264.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::265.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::266.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::267.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::268.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::269.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::27.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::270.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::271.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::272.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::273.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::274.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::275.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::276.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::277.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::278.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::279.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::28.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::280.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::281.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::282.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::283.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::284.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::285.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::286.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::287.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::288.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::289.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::29.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::290.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::291.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::292.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::293.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::294.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::295.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::296.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::297.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::298.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::299.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::3.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::30.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::300.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::301.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::302.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::303.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::304.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::305.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::306.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::307.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::308.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::309.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::31.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::310.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::311.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::312.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::313.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::314.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::315.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::316.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::317.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::318.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::319.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::32.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::320.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::321.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::322.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::323.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::324.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::325.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::326.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::327.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::328.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::329.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::33.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::330.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::331.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::332.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::333.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::334.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::335.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::336.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::337.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::338.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::339.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::34.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::340.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::341.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::342.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::343.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::344.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::345.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::346.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::347.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::348.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::349.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::35.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::350.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::351.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::352.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::353.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::354.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::355.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::356.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::357.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::358.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::359.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::36.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::360.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::361.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::362.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::363.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::364.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::365.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::366.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::367.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::368.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::369.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::37.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::370.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::371.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::372.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::373.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::374.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::375.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::376.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::377.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::378.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::379.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::38.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::380.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::381.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::382.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::383.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::384.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::385.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::386.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::387.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::388.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::389.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::39.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::390.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::391.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::392.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::393.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::394.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::395.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::396.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::397.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::398.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::399.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::4.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::40.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::400.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::401.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::402.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::403.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::404.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::405.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::406.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::407.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::408.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::409.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::41.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::410.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::411.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::412.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::413.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::414.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::415.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::416.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::417.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::418.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::419.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::42.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::420.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::421.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::422.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::423.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::424.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::425.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::426.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::427.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::428.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::429.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::43.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::430.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::431.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::432.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::433.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::434.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::435.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::436.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::437.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::438.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::439.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::44.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::440.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::441.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::442.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::443.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::444.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::445.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::446.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::447.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::448.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::449.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::45.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::450.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::451.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::452.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::453.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::454.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::455.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::456.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::457.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::458.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::459.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::46.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::460.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::461.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::462.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::463.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::464.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::465.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::466.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::467.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::468.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::469.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::47.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::470.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::471.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::472.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::473.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::474.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::475.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::476.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::477.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::478.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::479.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::48.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::480.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::481.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::482.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::483.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::484.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::485.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::486.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::487.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::488.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::489.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::49.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::490.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::491.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::492.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::493.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::494.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::495.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::496.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::497.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::498.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::499.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::5.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::50.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::500.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::501.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::502.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::503.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::504.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::505.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::506.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::507.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::508.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::509.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::51.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::510.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::511.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::512.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::513.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::514.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::515.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::516.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::517.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::518.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::519.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::52.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::520.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::521.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::522.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::523.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::524.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::525.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::526.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::527.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::528.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::529.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::53.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::530.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::531.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::532.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::533.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::534.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::535.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::536.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::537.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::538.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::539.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::54.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::540.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::541.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::542.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::543.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::544.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::545.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::546.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::547.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::548.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::549.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::55.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::550.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::551.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::552.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::553.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::554.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::555.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::556.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::557.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::558.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::559.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::56.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::560.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::561.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::562.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::563.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::564.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::565.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::566.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::567.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::568.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::569.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::57.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::570.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::571.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::572.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::573.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::574.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::575.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::576.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::577.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::578.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::579.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::58.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::580.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::581.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::582.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::583.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::584.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::585.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::586.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::587.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::588.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::589.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::59.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::590.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::591.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::592.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::593.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::594.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::595.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::596.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::597.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::598.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::599.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::6.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::60.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::600.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::601.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::602.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::603.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::604.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::605.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::606.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::607.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::608.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::609.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::61.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::610.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::611.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::612.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::613.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::614.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::615.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::616.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::617.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::618.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::619.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::62.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::620.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::621.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::622.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::623.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::624.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::625.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::626.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::627.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::628.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::629.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::63.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::630.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::631.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::632.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::633.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::634.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::635.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::636.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::637.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::638.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::639.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::64.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::640.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::641.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::642.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::643.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::644.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::645.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::646.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::647.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::648.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::649.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::65.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::650.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::651.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::652.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::653.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::654.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::655.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::656.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::657.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::658.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::659.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::66.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::660.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::661.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::662.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::663.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::664.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::665.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::666.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::667.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::668.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::669.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::67.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::670.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::671.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::672.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::673.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::674.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::675.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::676.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::677.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::678.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::679.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::68.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::680.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::681.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::682.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::683.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::684.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::685.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::69.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::7.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::70.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::71.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::72.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::73.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::74.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::75.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::76.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::77.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::78.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::79.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::8.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::80.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::81.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::82.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::83.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::84.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::85.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::86.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::87.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::88.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::89.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::9.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::90.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::91.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::92.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::93.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::94.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::95.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::96.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::97.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::98.0,4,1
+Tomato___Tomato_Yellow_Leaf_Curl_Virus:::99.0,4,1
+Tomato___healthy:::1.0,4,1
+Tomato___healthy:::10.0,4,1
+Tomato___healthy:::100.0,4,1
+Tomato___healthy:::101.0,4,1
+Tomato___healthy:::102.0,4,1
+Tomato___healthy:::103.0,4,1
+Tomato___healthy:::104.0,4,1
+Tomato___healthy:::105.0,4,1
+Tomato___healthy:::106.0,4,1
+Tomato___healthy:::107.0,4,1
+Tomato___healthy:::108.0,4,1
+Tomato___healthy:::109.0,4,1
+Tomato___healthy:::11.0,4,1
+Tomato___healthy:::110.0,4,1
+Tomato___healthy:::111.0,4,1
+Tomato___healthy:::112.0,4,1
+Tomato___healthy:::113.0,4,1
+Tomato___healthy:::114.0,4,1
+Tomato___healthy:::115.0,4,1
+Tomato___healthy:::116.0,4,1
+Tomato___healthy:::117.0,4,1
+Tomato___healthy:::118.0,4,1
+Tomato___healthy:::119.0,4,1
+Tomato___healthy:::12.0,4,1
+Tomato___healthy:::120.0,4,1
+Tomato___healthy:::121.0,4,1
+Tomato___healthy:::122.0,4,1
+Tomato___healthy:::123.0,4,1
+Tomato___healthy:::124.0,4,1
+Tomato___healthy:::125.0,4,1
+Tomato___healthy:::126.0,4,1
+Tomato___healthy:::127.0,4,1
+Tomato___healthy:::128.0,4,1
+Tomato___healthy:::129.0,4,1
+Tomato___healthy:::13.0,4,1
+Tomato___healthy:::130.0,4,1
+Tomato___healthy:::131.0,4,1
+Tomato___healthy:::132.0,4,1
+Tomato___healthy:::133.0,4,1
+Tomato___healthy:::134.0,4,1
+Tomato___healthy:::135.0,4,1
+Tomato___healthy:::136.0,4,1
+Tomato___healthy:::137.0,4,1
+Tomato___healthy:::138.0,4,1
+Tomato___healthy:::139.0,4,1
+Tomato___healthy:::14.0,4,1
+Tomato___healthy:::140.0,4,1
+Tomato___healthy:::141.0,4,1
+Tomato___healthy:::142.0,4,1
+Tomato___healthy:::143.0,4,1
+Tomato___healthy:::144.0,4,1
+Tomato___healthy:::145.0,4,1
+Tomato___healthy:::146.0,4,1
+Tomato___healthy:::147.0,4,1
+Tomato___healthy:::148.0,4,1
+Tomato___healthy:::149.0,4,1
+Tomato___healthy:::15.0,4,1
+Tomato___healthy:::150.0,4,1
+Tomato___healthy:::151.0,4,1
+Tomato___healthy:::152.0,4,1
+Tomato___healthy:::153.0,4,1
+Tomato___healthy:::154.0,4,1
+Tomato___healthy:::155.0,4,1
+Tomato___healthy:::156.0,4,1
+Tomato___healthy:::157.0,4,1
+Tomato___healthy:::158.0,4,1
+Tomato___healthy:::159.0,4,1
+Tomato___healthy:::16.0,4,1
+Tomato___healthy:::160.0,4,1
+Tomato___healthy:::161.0,4,1
+Tomato___healthy:::162.0,4,1
+Tomato___healthy:::163.0,4,1
+Tomato___healthy:::164.0,4,1
+Tomato___healthy:::165.0,4,1
+Tomato___healthy:::166.0,4,1
+Tomato___healthy:::167.0,4,1
+Tomato___healthy:::168.0,4,1
+Tomato___healthy:::169.0,4,1
+Tomato___healthy:::17.0,4,1
+Tomato___healthy:::170.0,4,1
+Tomato___healthy:::171.0,4,1
+Tomato___healthy:::172.0,4,1
+Tomato___healthy:::173.0,4,1
+Tomato___healthy:::174.0,4,1
+Tomato___healthy:::175.0,4,1
+Tomato___healthy:::176.0,4,1
+Tomato___healthy:::177.0,4,1
+Tomato___healthy:::178.0,4,1
+Tomato___healthy:::179.0,4,1
+Tomato___healthy:::18.0,4,1
+Tomato___healthy:::180.0,4,1
+Tomato___healthy:::181.0,4,1
+Tomato___healthy:::182.0,4,1
+Tomato___healthy:::183.0,4,1
+Tomato___healthy:::184.0,4,1
+Tomato___healthy:::185.0,4,1
+Tomato___healthy:::186.0,4,1
+Tomato___healthy:::187.0,4,1
+Tomato___healthy:::188.0,4,1
+Tomato___healthy:::189.0,4,1
+Tomato___healthy:::19.0,4,1
+Tomato___healthy:::190.0,4,1
+Tomato___healthy:::191.0,4,1
+Tomato___healthy:::192.0,4,1
+Tomato___healthy:::193.0,4,1
+Tomato___healthy:::194.0,4,1
+Tomato___healthy:::195.0,4,1
+Tomato___healthy:::196.0,4,1
+Tomato___healthy:::197.0,4,1
+Tomato___healthy:::198.0,4,1
+Tomato___healthy:::199.0,4,1
+Tomato___healthy:::2.0,4,1
+Tomato___healthy:::20.0,4,1
+Tomato___healthy:::200.0,4,1
+Tomato___healthy:::201.0,4,1
+Tomato___healthy:::202.0,4,1
+Tomato___healthy:::203.0,4,1
+Tomato___healthy:::204.0,4,1
+Tomato___healthy:::205.0,4,1
+Tomato___healthy:::206.0,4,1
+Tomato___healthy:::207.0,4,1
+Tomato___healthy:::208.0,4,1
+Tomato___healthy:::209.0,4,1
+Tomato___healthy:::21.0,4,1
+Tomato___healthy:::210.0,4,1
+Tomato___healthy:::211.0,4,1
+Tomato___healthy:::212.0,4,1
+Tomato___healthy:::213.0,4,1
+Tomato___healthy:::214.0,4,1
+Tomato___healthy:::215.0,4,1
+Tomato___healthy:::216.0,3,1
+Tomato___healthy:::217.0,4,1
+Tomato___healthy:::218.0,4,1
+Tomato___healthy:::219.0,4,1
+Tomato___healthy:::22.0,4,1
+Tomato___healthy:::220.0,4,1
+Tomato___healthy:::221.0,4,1
+Tomato___healthy:::222.0,4,1
+Tomato___healthy:::223.0,4,1
+Tomato___healthy:::224.0,4,1
+Tomato___healthy:::225.0,4,1
+Tomato___healthy:::226.0,4,1
+Tomato___healthy:::227.0,4,1
+Tomato___healthy:::228.0,4,1
+Tomato___healthy:::229.0,4,1
+Tomato___healthy:::23.0,4,1
+Tomato___healthy:::230.0,4,1
+Tomato___healthy:::231.0,4,1
+Tomato___healthy:::232.0,4,1
+Tomato___healthy:::233.0,4,1
+Tomato___healthy:::234.0,4,1
+Tomato___healthy:::235.0,4,1
+Tomato___healthy:::236.0,4,1
+Tomato___healthy:::237.0,4,1
+Tomato___healthy:::238.0,4,1
+Tomato___healthy:::239.0,4,1
+Tomato___healthy:::24.0,4,1
+Tomato___healthy:::240.0,4,1
+Tomato___healthy:::241.0,4,1
+Tomato___healthy:::242.0,4,1
+Tomato___healthy:::243.0,4,1
+Tomato___healthy:::244.0,4,1
+Tomato___healthy:::245.0,4,1
+Tomato___healthy:::246.0,4,1
+Tomato___healthy:::247.0,4,1
+Tomato___healthy:::248.0,4,1
+Tomato___healthy:::249.0,4,1
+Tomato___healthy:::25.0,4,1
+Tomato___healthy:::250.0,4,1
+Tomato___healthy:::26.0,4,1
+Tomato___healthy:::27.0,4,1
+Tomato___healthy:::28.0,4,1
+Tomato___healthy:::29.0,4,1
+Tomato___healthy:::3.0,4,1
+Tomato___healthy:::30.0,4,1
+Tomato___healthy:::31.0,4,1
+Tomato___healthy:::32.0,4,1
+Tomato___healthy:::33.0,4,1
+Tomato___healthy:::34.0,4,1
+Tomato___healthy:::35.0,4,1
+Tomato___healthy:::36.0,4,1
+Tomato___healthy:::37.0,4,1
+Tomato___healthy:::38.0,4,1
+Tomato___healthy:::39.0,4,1
+Tomato___healthy:::4.0,4,1
+Tomato___healthy:::40.0,4,1
+Tomato___healthy:::41.0,4,1
+Tomato___healthy:::42.0,4,1
+Tomato___healthy:::43.0,4,1
+Tomato___healthy:::44.0,4,1
+Tomato___healthy:::45.0,4,1
+Tomato___healthy:::46.0,4,1
+Tomato___healthy:::47.0,4,1
+Tomato___healthy:::48.0,4,1
+Tomato___healthy:::49.0,4,1
+Tomato___healthy:::5.0,4,1
+Tomato___healthy:::50.0,4,1
+Tomato___healthy:::51.0,4,1
+Tomato___healthy:::52.0,4,1
+Tomato___healthy:::53.0,4,1
+Tomato___healthy:::54.0,4,1
+Tomato___healthy:::55.0,4,1
+Tomato___healthy:::56.0,4,1
+Tomato___healthy:::57.0,4,1
+Tomato___healthy:::58.0,4,1
+Tomato___healthy:::59.0,4,1
+Tomato___healthy:::6.0,4,1
+Tomato___healthy:::60.0,4,1
+Tomato___healthy:::61.0,4,1
+Tomato___healthy:::62.0,4,1
+Tomato___healthy:::63.0,4,1
+Tomato___healthy:::64.0,4,1
+Tomato___healthy:::65.0,4,1
+Tomato___healthy:::66.0,4,1
+Tomato___healthy:::67.0,4,1
+Tomato___healthy:::68.0,4,1
+Tomato___healthy:::69.0,4,1
+Tomato___healthy:::7.0,4,1
+Tomato___healthy:::70.0,4,1
+Tomato___healthy:::71.0,4,1
+Tomato___healthy:::72.0,4,1
+Tomato___healthy:::73.0,4,1
+Tomato___healthy:::74.0,4,1
+Tomato___healthy:::75.0,4,1
+Tomato___healthy:::76.0,4,1
+Tomato___healthy:::77.0,4,1
+Tomato___healthy:::78.0,4,1
+Tomato___healthy:::79.0,4,1
+Tomato___healthy:::8.0,4,1
+Tomato___healthy:::80.0,4,1
+Tomato___healthy:::81.0,4,1
+Tomato___healthy:::82.0,4,1
+Tomato___healthy:::83.0,4,1
+Tomato___healthy:::84.0,4,1
+Tomato___healthy:::85.0,4,1
+Tomato___healthy:::86.0,4,1
+Tomato___healthy:::87.0,4,1
+Tomato___healthy:::88.0,4,1
+Tomato___healthy:::89.0,4,1
+Tomato___healthy:::9.0,4,1
+Tomato___healthy:::90.0,4,1
+Tomato___healthy:::91.0,4,1
+Tomato___healthy:::92.0,4,1
+Tomato___healthy:::93.0,4,1
+Tomato___healthy:::94.0,4,1
+Tomato___healthy:::95.0,4,1
+Tomato___healthy:::96.0,4,1
+Tomato___healthy:::97.0,4,1
+Tomato___healthy:::98.0,4,1
+Tomato___healthy:::99.0,4,1

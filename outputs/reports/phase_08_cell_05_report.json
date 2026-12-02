@@ -1,0 +1,23 @@
+{
+    "phase": "08",
+    "cell": "05",
+    "name": "External Test Independence Audit",
+    "external_images": 2316,
+    "external_candidate_families": 904,
+    "singleton_families": 175,
+    "multi_image_families": 729,
+    "shared_with_train_families": 897,
+    "test_only_families": 7,
+    "possible_ungrouped_connections": 5,
+    "status": "COMPLETED",
+    "checks": {
+        "external_test_images": true,
+        "external_test_families": true,
+        "unique_external_paths": true,
+        "all_images_have_family_ids": true,
+        "all_families_have_one_class": true,
+        "family_image_accounting": true,
+        "no_quarantined_images": true,
+        "all_test_hashes_unique": true
+    }
+}

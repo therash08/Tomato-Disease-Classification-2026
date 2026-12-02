@@ -1,0 +1,4 @@
+split,Total_Images,Total_Families,Total_Classes,Image_Percentage
+train,6070,1518,7,69.99
+validation,1300,325,7,14.99
+internal_test,1303,326,7,15.02

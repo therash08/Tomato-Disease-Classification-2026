@@ -1,0 +1,234 @@
+{
+    "phase": "13",
+    "cell": "13",
+    "model": "EfficientNet-B0",
+    "status": "EFFICIENTNET_B0_BASELINE_COMPLETED_WITH_LIMITATIONS",
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_experiments": 3,
+    "total_parameters": 4016515,
+    "training_images": 6070,
+    "validation_images": 1300,
+    "source_split_locked": true,
+    "external_protocol_locked": true,
+    "selection_metric": "Validation Macro-F1",
+    "statistics": [
+        {
+            "Metric": "Accuracy (%)",
+            "N_Seeds": 3,
+            "Mean": 99.74358974358974,
+            "Standard_Deviation": 0.044411559168426436,
+            "Minimum": 99.6923076923077,
+            "Maximum": 99.76923076923076,
+            "Mean_Plus_Minus_SD": "99.7436 \u00b1 0.0444"
+        },
+        {
+            "Metric": "Macro Precision (%)",
+            "N_Seeds": 3,
+            "Mean": 99.69674026274784,
+            "Standard_Deviation": 0.0695452119905867,
+            "Minimum": 99.6203005847879,
+            "Maximum": 99.75627367101714,
+            "Mean_Plus_Minus_SD": "99.6967 \u00b1 0.0695"
+        },
+        {
+            "Metric": "Macro Recall (%)",
+            "N_Seeds": 3,
+            "Mean": 99.70180639823498,
+            "Standard_Deviation": 0.05109111085885405,
+            "Minimum": 99.64923469387756,
+            "Maximum": 99.75127551020408,
+            "Mean_Plus_Minus_SD": "99.7018 \u00b1 0.0511"
+        },
+        {
+            "Metric": "Macro-F1 (%)",
+            "N_Seeds": 3,
+            "Mean": 99.69759175245377,
+            "Standard_Deviation": 0.057246563436334066,
+            "Minimum": 99.63148973828969,
+            "Maximum": 99.73089139151129,
+            "Mean_Plus_Minus_SD": "99.6976 \u00b1 0.0572"
+        },
+        {
+            "Metric": "Balanced Accuracy (%)",
+            "N_Seeds": 3,
+            "Mean": 99.70180639823498,
+            "Standard_Deviation": 0.05109111085885405,
+            "Minimum": 99.64923469387756,
+            "Maximum": 99.75127551020408,
+            "Mean_Plus_Minus_SD": "99.7018 \u00b1 0.0511"
+        },
+        {
+            "Metric": "Cross-Entropy Loss",
+            "N_Seeds": 3,
+            "Mean": 0.012394147267464994,
+            "Standard_Deviation": 0.0024324046994723897,
+            "Minimum": 0.00981141828773476,
+            "Maximum": 0.014641401858210744,
+            "Mean_Plus_Minus_SD": "0.0124 \u00b1 0.0024"
+        },
+        {
+            "Metric": "Training Accuracy (%)",
+            "N_Seeds": 3,
+            "Mean": 99.57715540911586,
+            "Standard_Deviation": 0.3135923456401739,
+            "Minimum": 99.27512355848435,
+            "Maximum": 99.90115321252058,
+            "Mean_Plus_Minus_SD": "99.5772 \u00b1 0.3136"
+        },
+        {
+            "Metric": "Training Macro-F1 (%)",
+            "N_Seeds": 3,
+            "Mean": 99.53337524235762,
+            "Standard_Deviation": 0.3486978611021598,
+            "Minimum": 99.19832231523206,
+            "Maximum": 99.89427918743174,
+            "Mean_Plus_Minus_SD": "99.5334 \u00b1 0.3487"
+        },
+        {
+            "Metric": "Train-Val F1 Gap (percentage points)",
+            "N_Seeds": 3,
+            "Mean": -0.1642165100961527,
+            "Standard_Deviation": 0.4007183629617263,
+            "Minimum": -0.5320718123282497,
+            "Maximum": 0.2627894491420424,
+            "Mean_Plus_Minus_SD": "-0.1642 \u00b1 0.4007"
+        },
+        {
+            "Metric": "Completed Epochs",
+            "N_Seeds": 3,
+            "Mean": 12.666666666666666,
+            "Standard_Deviation": 2.516611478423583,
+            "Minimum": 10.0,
+            "Maximum": 15.0,
+            "Mean_Plus_Minus_SD": "12.6667 \u00b1 2.5166"
+        },
+        {
+            "Metric": "Best Epoch",
+            "N_Seeds": 3,
+            "Mean": 8.0,
+            "Standard_Deviation": 3.0,
+            "Minimum": 5.0,
+            "Maximum": 11.0,
+            "Mean_Plus_Minus_SD": "8.0000 \u00b1 3.0000"
+        },
+        {
+            "Metric": "Training Time (min)",
+            "N_Seeds": 3,
+            "Mean": 10.163904692222422,
+            "Standard_Deviation": 0.9675467899870492,
+            "Minimum": 9.078172821666522,
+            "Maximum": 10.934885773333857,
+            "Mean_Plus_Minus_SD": "10.1639 \u00b1 0.9675"
+        },
+        {
+            "Metric": "Validation Time (min)",
+            "N_Seeds": 3,
+            "Mean": 1.2937909894443387,
+            "Standard_Deviation": 0.24218302242062578,
+            "Minimum": 1.074352366667396,
+            "Maximum": 1.5536356966661211,
+            "Mean_Plus_Minus_SD": "1.2938 \u00b1 0.2422"
+        },
+        {
+            "Metric": "Peak Allocated VRAM (GiB)",
+            "N_Seeds": 3,
+            "Mean": 0.7471122741699219,
+            "Standard_Deviation": 0.0,
+            "Minimum": 0.7471122741699219,
+            "Maximum": 0.7471122741699219,
+            "Mean_Plus_Minus_SD": "0.7471 \u00b1 0.0000"
+        }
+    ],
+    "standard_deviation_definition": "Sample standard deviation, ddof=1",
+    "total_completed_epochs": 38,
+    "total_training_minutes": 30.491714076667265,
+    "total_skipped_amp_updates": 0,
+    "all_three_seed_checkpoints_retained": true,
+    "best_checkpoint_artifacts": {
+        "42": {
+            "best_checkpoint": {
+                "file": "outputs\\models\\efficientnet_b0\\seed_42\\best_model.pt",
+                "sha256": "f4aa458d0214c589b3dcd4038841e5acc83bd461c427f70b1b66c6a9cecd20b2"
+            },
+            "training_history": {
+                "file": "outputs\\models\\efficientnet_b0\\seed_42\\training_history.csv",
+                "sha256": "a194e795e139dcf09050899da828a31f334de4826bb87ca25ab4953a04e3612d"
+            },
+            "experiment_report": {
+                "file": "outputs\\reports\\phase_13_efficientnet_b0_seed42_report.json",
+                "sha256": "2af701f438a4d6df841fa573739a72d6bda68e7a9b0df4e01345bfa64224ab59"
+            }
+        },
+        "123": {
+            "best_checkpoint": {
+                "file": "outputs\\models\\efficientnet_b0\\seed_123\\best_model.pt",
+                "sha256": "6f943570b1ab22b3e1c2d456ac0120821a3f6ef01e3333702d1644582e124665"
+            },
+            "training_history": {
+                "file": "outputs\\models\\efficientnet_b0\\seed_123\\training_history.csv",
+                "sha256": "abca92e7b6ff956879b4f09ff5dade6a3e1926a820dfb610783b15925bc156c4"
+            },
+            "experiment_report": {
+                "file": "outputs\\reports\\phase_13_efficientnet_b0_seed123_report.json",
+                "sha256": "85ca9198548ad2090106bc12d7c9a24b6ddace1d82ebdf931ae792dc8175087d"
+            }
+        },
+        "2026": {
+            "best_checkpoint": {
+                "file": "outputs\\models\\efficientnet_b0\\seed_2026\\best_model.pt",
+                "sha256": "6021b6b6fbfc525b441b46d7a0c0b19e8e14e63a917cdbefec2fb0cf2069ae36"
+            },
+            "training_history": {
+                "file": "outputs\\models\\efficientnet_b0\\seed_2026\\training_history.csv",
+                "sha256": "afea230020d6c27df85651a75105675aec09c6da8e3c440efc9d8798ed6e47a0"
+            },
+            "experiment_report": {
+                "file": "outputs\\reports\\phase_13_efficientnet_b0_seed2026_report.json",
+                "sha256": "d5a25229d4f5820a965422fb8a313bb058838566f24a3f59d43316b651b1a150"
+            }
+        }
+    },
+    "configuration_sha256": "630da9f685386c8d46032a62b54943a5e7eaec11bcafaabc2f024bb8fe753dcc",
+    "internal_test_used": false,
+    "external_test_used": false,
+    "global_model_freeze_completed": false,
+    "passed_checks": 17,
+    "total_checks": 17,
+    "checks": {
+        "three_seeds_completed": true,
+        "all_seed_artifacts_verified": true,
+        "all_learning_histories_available": true,
+        "same_locked_dataset_split": true,
+        "same_training_configuration": true,
+        "all_checkpoints_verified": true,
+        "valid_epoch_budgets": true,
+        "total_epochs_match_training_report": true,
+        "amp_update_counts_match": true,
+        "finite_statistical_values": true,
+        "nonnegative_standard_deviation": true,
+        "correct_statistical_sample_size": true,
+        "internal_test_unused": true,
+        "external_test_unused": true,
+        "png_figure_saved": true,
+        "pdf_figure_saved": true,
+        "statistical_results_saved": true
+    },
+    "output_files": [
+        "outputs\\reports\\phase_13_efficientnet_b0_final_seed_results.csv",
+        "outputs\\reports\\phase_13_efficientnet_b0_mean_std_summary.csv",
+        "outputs\\figures\\phase_13\\efficientnet_b0\\03_efficientnet_b0_multiseed_learning_curves.png",
+        "outputs\\figures\\phase_13\\efficientnet_b0\\03_efficientnet_b0_multiseed_learning_curves.pdf"
+    ],
+    "limitations": [
+        "All results represent source validation performance.",
+        "Validation data were used for checkpoint selection.",
+        "Three seeds quantify training variability on one split.",
+        "Seed standard deviation is not a confidence interval.",
+        "Shared hyperparameters may not be optimal for every architecture.",
+        "Independent internal and external evaluation is pending."
+    ]
+}

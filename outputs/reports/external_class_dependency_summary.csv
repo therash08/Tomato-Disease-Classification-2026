@@ -1,0 +1,8 @@
+standardized_class,External_Images,Original_Families,Refined_Families,Visual_Dependency_Blocks,Conservative_Dependency_Blocks,Eligible_Images,Held_Images
+Bacterial_Spot,400,163,163,163,163,400,0
+Early_Blight,400,117,117,117,117,400,0
+Healthy,385,191,191,191,191,385,0
+Late_Blight,282,85,85,85,85,282,0
+Leaf_Mold,390,134,134,134,134,390,0
+Septoria_Leaf_Spot,335,90,89,89,89,335,0
+Spider_Mites,124,124,124,124,124,124,0

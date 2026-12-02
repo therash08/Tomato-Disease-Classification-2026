@@ -1,0 +1,43 @@
+{
+    "python_version": "3.12.10",
+    "python_executable": "d:\\Tomatoo_disease\\.venv\\Scripts\\python.exe",
+    "operating_system": "Windows",
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_memory_gb": 6.0,
+    "cuda_version": "12.6",
+    "pytorch_version": "2.8.0+cu126",
+    "torchvision_version": "0.23.0+cu126",
+    "pytorch_install_index": "https://download.pytorch.org/whl/cu126",
+    "random_seed": 42,
+    "packages": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "scipy": "1.18.1",
+        "sklearn": "1.9.1",
+        "PIL": "13.0.0",
+        "cv2": "5.1.0",
+        "imagehash": "4.3.2",
+        "tqdm": "4.70.1",
+        "torch": "2.8.0+cu126",
+        "torchvision": "0.23.0+cu126",
+        "ipykernel": "7.4.0"
+    },
+    "library_checks": {
+        "numpy": true,
+        "pandas": true,
+        "matplotlib": true,
+        "seaborn": true,
+        "scipy": true,
+        "sklearn": true,
+        "PIL": true,
+        "cv2": true,
+        "imagehash": true,
+        "tqdm": true,
+        "torch": true,
+        "torchvision": true,
+        "ipykernel": true
+    },
+    "dependencies_passed": true
+}

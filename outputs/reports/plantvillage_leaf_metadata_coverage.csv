@@ -1,0 +1,9 @@
+standardized_class,Matched,Unmatched,Ambiguous,Total,Coverage (%)
+Bacterial_Spot,2127,0,0,2127,100.0
+Early_Blight,999,1,0,1000,99.9
+Healthy,999,586,0,1585,63.03
+Late_Blight,920,981,0,1901,48.4
+Leaf_Curl,2738,2619,0,5357,51.11
+Leaf_Mold,952,0,0,952,100.0
+Septoria_Leaf_Spot,1000,771,0,1771,56.47
+Spider_Mites,1676,0,0,1676,100.0

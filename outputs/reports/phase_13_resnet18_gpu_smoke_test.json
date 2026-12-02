@@ -1,0 +1,49 @@
+{
+    "status": "GPU_SMOKE_TEST_PASSED",
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "batch_size": 16,
+    "input_shape": [
+        16,
+        3,
+        224,
+        224
+    ],
+    "output_shape": [
+        16,
+        7
+    ],
+    "output_dtype": "torch.float16",
+    "smoke_test_loss": 2.432861328125,
+    "total_parameters": 11180103,
+    "trainable_parameters": 11180103,
+    "total_vram_gib": 5.9995,
+    "free_vram_before_gib": 5.0234,
+    "free_vram_after_gib": 4.6133,
+    "peak_allocated_gib": 0.2863,
+    "peak_reserved_gib": 0.3809,
+    "amp_scale_before": 1024.0,
+    "amp_scale_after": 1024.0,
+    "passed_checks": 10,
+    "total_checks": 10,
+    "checks": {
+        "correct_model_output_shape": true,
+        "all_layers_trainable": true,
+        "finite_model_outputs": true,
+        "finite_loss": true,
+        "valid_gradients": true,
+        "backward_pass_completed": true,
+        "optimizer_states_initialized": true,
+        "classifier_weights_updated": true,
+        "amp_optimizer_step_completed": true,
+        "training_batch_only": true
+    },
+    "phase": "13",
+    "cell": "01",
+    "model": "ResNet18",
+    "temporary_optimizer_step_only": true,
+    "full_experiment_training_started": false,
+    "completed_training_epochs": 0,
+    "model_checkpoint_saved": false,
+    "internal_test_images_used": 0,
+    "external_test_images_used": 0
+}

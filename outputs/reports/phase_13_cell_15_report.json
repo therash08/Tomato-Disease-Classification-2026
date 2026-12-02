@@ -1,0 +1,35 @@
+{
+    "phase": "13",
+    "cell": "15",
+    "model": "MobileNetV3-Large",
+    "status": "MOBILENET_V3_LARGE_MULTISEED_TRAINING_COMPLETED",
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_experiments": 3,
+    "total_parameters": 4210999,
+    "all_best_checkpoints_verified": true,
+    "previous_baseline_artifacts_unchanged": true,
+    "protected_models": [
+        "resnet18",
+        "resnet50",
+        "efficientnet_b0"
+    ],
+    "same_locked_dataset_split": true,
+    "same_training_configuration": true,
+    "internal_test_used": false,
+    "external_test_used": false,
+    "total_training_minutes": 21.51614889333287,
+    "total_completed_epochs": 34,
+    "total_skipped_amp_updates": 0,
+    "configuration_sha256": "77dba0d4118a0a9ecb3e4ac26d2b24280d8b6385b3ca73047172d42720cbce60",
+    "comparison_file": "outputs\\reports\\phase_13_mobilenet_v3_large_multiseed_validation_results.csv",
+    "limitations": [
+        "All metrics represent source validation performance.",
+        "Three seeds share the same locked dataset split.",
+        "Shared hyperparameters may not be optimal for every architecture.",
+        "Independent internal and external evaluation is pending."
+    ]
+}

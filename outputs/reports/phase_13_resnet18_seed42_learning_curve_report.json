@@ -1,0 +1,44 @@
+{
+    "phase": "13",
+    "cell": "04",
+    "model": "ResNet18",
+    "seed": 42,
+    "status": "COMPLETED",
+    "completed_epochs": 13,
+    "best_epoch": 8,
+    "minimum_validation_loss_epoch": 6,
+    "minimum_validation_loss": 0.01499739173746023,
+    "best_validation_macro_f1": 0.9964770961017442,
+    "best_validation_accuracy": 0.9969230769230769,
+    "best_epoch_f1_gap": 0.00044368341120126775,
+    "final_epoch_f1_gap": 0.004862428585775902,
+    "training_history_sha256": "e54b67929a85f5bafb11e40ac37c74ee8b949fdbbdd177dc0e11174ed0067422",
+    "internal_test_used": false,
+    "external_test_used": false,
+    "passed_checks": 13,
+    "total_checks": 13,
+    "checks": {
+        "complete_epoch_history": true,
+        "continuous_epoch_sequence": true,
+        "finite_metric_values": true,
+        "valid_loss_values": true,
+        "valid_accuracy_and_f1_ranges": true,
+        "best_epoch_correct": true,
+        "best_macro_f1_matches_report": true,
+        "early_stopping_correct": true,
+        "no_skipped_amp_updates": true,
+        "no_internal_test_usage": true,
+        "no_external_test_usage": true,
+        "png_figure_saved": true,
+        "pdf_figure_saved": true
+    },
+    "figure_files": [
+        "outputs\\figures\\phase_13\\resnet18\\seed_42\\01_resnet18_learning_curves.png",
+        "outputs\\figures\\phase_13\\resnet18\\seed_42\\01_resnet18_learning_curves.pdf"
+    ],
+    "limitations": [
+        "Results represent one experimental seed.",
+        "Validation performance is not final test performance.",
+        "Learning curves alone cannot establish absence of overfitting."
+    ]
+}

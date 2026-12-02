@@ -1,0 +1,147 @@
+{
+    "phase": "09",
+    "cell": "07",
+    "name": "Group-Aware Source Dataset Splitting",
+    "status": "COMPLETED_WITH_LIMITATIONS",
+    "source_split_locked": true,
+    "external_evaluation_protocol_locked": false,
+    "created_at_utc": "2026-12-01T14:25:18.103755+00:00",
+    "source_dataset": "PlantVillage",
+    "external_dataset": "PlantCity",
+    "num_classes": 7,
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "class_names": [
+        "Bacterial_Spot",
+        "Early_Blight",
+        "Healthy",
+        "Late_Blight",
+        "Leaf_Mold",
+        "Septoria_Leaf_Spot",
+        "Spider_Mites"
+    ],
+    "split_seed": 42,
+    "split_method": "Two-stage stratified official leaf-family splitting",
+    "target_split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "internal_test": 0.15
+    },
+    "source_images": 8673,
+    "source_families": 2169,
+    "split_images": {
+        "train": 6070,
+        "validation": 1300,
+        "internal_test": 1303
+    },
+    "split_families": {
+        "train": 1518,
+        "validation": 325,
+        "internal_test": 326
+    },
+    "unresolved_source_images_excluded": 2339,
+    "external_candidate_images": 2316,
+    "external_candidate_families": 903,
+    "plantcity_training_allowed": false,
+    "external_test_tuning_allowed": false,
+    "default_reference_loss": "Unweighted CrossEntropyLoss",
+    "candidate_weighted_loss": "Weighted CrossEntropyLoss",
+    "class_weights_applied": false,
+    "oversampling_applied": false,
+    "primary_evaluation_metric": "Macro-F1",
+    "manifest_fingerprints": {
+        "source": {
+            "file": "metadata\\phase_09_source_image_manifest.csv",
+            "sha256": "ab2661d4e90f9850b961ef346f883e5c7da46ec176f6a9bd3b1182d78c7de2f8"
+        },
+        "all_splits": {
+            "file": "metadata\\phase_09_image_split_manifest.csv",
+            "sha256": "1cd988531606f3ae298e7d8fccfbd626ae7399269e35da662fc587c7d60b5cb0"
+        },
+        "families": {
+            "file": "metadata\\phase_09_family_assignments.csv",
+            "sha256": "93c560c3ae349bcd771782d3778200013aa46467f939cdfb3f5901c1dd38552c"
+        },
+        "train": {
+            "file": "metadata\\phase_09_train_manifest.csv",
+            "sha256": "1170af955b2b38b02cbfac7ecdf15bee7cf74a5ac74d82f704a9e7d3e01a8e1a"
+        },
+        "validation": {
+            "file": "metadata\\phase_09_validation_manifest.csv",
+            "sha256": "ecf9f8ee79abc20c26cea5998961074bbf3c6c0b894fc76f1237d9a939bf6c1b"
+        },
+        "internal_test": {
+            "file": "metadata\\phase_09_internal_test_manifest.csv",
+            "sha256": "d6208d20e6d457789211645d5c701ea63f3536041aeaed9875343f655817c640"
+        },
+        "class_weights": {
+            "file": "metadata\\phase_09_class_weights.csv",
+            "sha256": "25c18c38ccc4526b3eb14cb2ffc7eb83cb917d9853f00226f211998969406e12"
+        },
+        "weight_config": {
+            "file": "metadata\\phase_09_class_weight_config.json",
+            "sha256": "7abe4463fd39bf6606a7de52a45058f5a557770efe977902b9b1bd09718a60d5"
+        }
+    },
+    "passed_checks": 41,
+    "total_checks": 41,
+    "checks": {
+        "phase_08_completed": true,
+        "total_source_images": true,
+        "unique_image_paths": true,
+        "unique_file_hashes": true,
+        "unique_pixel_hashes": true,
+        "no_missing_required_metadata": true,
+        "official_family_count": true,
+        "source_manifest_identity_preserved": true,
+        "individual_split_manifests_match": true,
+        "unique_family_assignments": true,
+        "complete_family_assignment_coverage": true,
+        "all_family_assignments_match": true,
+        "family_class_labels_match": true,
+        "family_image_counts_match": true,
+        "one_split_per_family": true,
+        "one_class_per_family": true,
+        "expected_image_counts": true,
+        "expected_family_counts": true,
+        "correct_individual_split_labels": true,
+        "all_seven_classes_in_every_split": true,
+        "no_image_path_overlap": true,
+        "no_official_family_overlap": true,
+        "no_exact_file_overlap": true,
+        "no_exact_pixel_overlap": true,
+        "plantvillage_only": true,
+        "only_eligible_source_images": true,
+        "no_quarantined_images": true,
+        "structural_leakage_checks_passed": true,
+        "no_high_similarity_cross_split_pairs": true,
+        "possible_similarity_pair_screened": true,
+        "visual_screening_completed": true,
+        "no_images_removed_after_review": true,
+        "no_family_or_split_changes_after_review": true,
+        "class_imbalance_analysis_completed": true,
+        "weights_calculated_from_training_only": true,
+        "class_weight_order_correct": true,
+        "class_weights_recalculation_matches": true,
+        "saved_weight_table_matches": true,
+        "weights_not_applied": true,
+        "oversampling_not_applied": true,
+        "all_figures_available": true
+    },
+    "limitations": [
+        "2339 source images lack resolved official leaf-family IDs and remain excluded.",
+        "Class-dependent metadata coverage may introduce selection bias.",
+        "Near-duplicate screening is limited by the selected similarity methods.",
+        "The single suspicious cross-split pair was assistant-screened, not independently expert-verified.",
+        "PlantCity candidate families are provisional similarity-based groups.",
+        "Previously identified PlantCity family bridges require conservative dependency grouping.",
+        "Individual PlantCity original-to-augmented lineage remains unverified."
+    ]
+}

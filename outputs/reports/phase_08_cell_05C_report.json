@@ -1,0 +1,31 @@
+{
+    "phase": "08",
+    "cell": "05C",
+    "name": "External Test Family Refinement",
+    "merged_families": [
+        "PC_01026",
+        "PC_01027"
+    ],
+    "refined_family_id": "PC_01026",
+    "original_test_families": 904,
+    "refined_test_families": 903,
+    "external_test_images": 2316,
+    "original_shared_families": 897,
+    "refined_shared_families": 897,
+    "images_deleted": 0,
+    "status": "COMPLETED",
+    "checks": {
+        "five_candidate_pairs_verified": true,
+        "both_original_families_present": true,
+        "same_disease_class": true,
+        "no_quarantined_members": true,
+        "original_family_ids_preserved": true,
+        "strict_family_ids_unchanged": true,
+        "all_plantcity_images_preserved": true,
+        "external_test_images_preserved": true,
+        "external_test_families_reduced_by_one": true,
+        "no_class_labels_changed": true,
+        "unique_image_paths": true,
+        "quarantine_count_unchanged": true
+    }
+}

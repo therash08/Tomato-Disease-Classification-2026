@@ -1,0 +1,74 @@
+{
+    "phase": "10",
+    "name": "Image Preprocessing",
+    "status": "COMPLETED_WITH_LIMITATIONS",
+    "source_split_locked": true,
+    "external_protocol_locked": true,
+    "image_size": [
+        224,
+        224
+    ],
+    "channels": 3,
+    "color_mode": "RGB",
+    "tensor_dtype": "float32",
+    "normalization": "ImageNet",
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "interpolation": "Bilinear",
+    "antialias": true,
+    "preserve_aspect_ratio": false,
+    "processing_mode": "On-the-fly",
+    "training_samples_tested": 7,
+    "synthetic_rectangular_samples_tested": 2,
+    "external_images_processed": 0,
+    "original_images_modified": 0,
+    "augmentation_applied": false,
+    "gpu_computation_used": false,
+    "config_sha256": "b4d2b386e86a6bca308da5fbf17fe3946fdd3506f940041d2d3b5e5624bd12aa",
+    "cell_01_passed_checks": 14,
+    "cell_02_passed_checks": 15,
+    "cell_02_total_checks": 15,
+    "figure_files": [
+        "outputs\\figures\\phase_10\\01_original_vs_preprocessed.png",
+        "outputs\\figures\\phase_10\\01_original_vs_preprocessed.pdf"
+    ],
+    "checks": {
+        "preprocessing_configuration_unchanged": true,
+        "source_split_locked": true,
+        "external_protocol_locked": true,
+        "seven_training_samples": true,
+        "all_seven_classes_visualized": true,
+        "training_samples_only": true,
+        "original_sample_hashes_match": true,
+        "correct_output_tensor_shapes": true,
+        "finite_tensor_values": true,
+        "inverse_normalization_verified": true,
+        "rectangular_input_shapes_valid": true,
+        "rectangular_input_dtype_valid": true,
+        "rectangular_input_values_finite": true,
+        "png_figure_saved": true,
+        "pdf_figure_saved": true
+    },
+    "limitations": [
+        "Fixed-size resizing may distort non-square images.",
+        "Visual samples cover seven training images only.",
+        "Synthetic rectangular tests verify compatibility, not disease-feature preservation.",
+        "Visual inspection covers seven samples and is not independent expert verification of lesion preservation."
+    ],
+    "visual_review": {
+        "status": "PASSED_WITH_LIMITATIONS",
+        "method": "Assistant-assisted visual inspection",
+        "samples_reviewed": 7,
+        "major_visual_information_loss_observed": false,
+        "minor_texture_smoothing_observed": true,
+        "independent_expert_verified": false
+    }
+}

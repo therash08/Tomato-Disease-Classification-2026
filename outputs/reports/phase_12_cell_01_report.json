@@ -1,0 +1,49 @@
+{
+    "phase": "12",
+    "cell": "01",
+    "name": "PyTorch Dataset and DataLoader",
+    "status": "DATALOADER_SMOKE_TEST_PASSED",
+    "dataset_counts": {
+        "train": 6070,
+        "validation": 1300,
+        "internal_test": 1303,
+        "external_test": 2316
+    },
+    "training_batches": 380,
+    "validation_batches": 82,
+    "internal_test_batches": 82,
+    "batch_size": 16,
+    "internal_test_images_decoded": 0,
+    "external_test_images_decoded": 0,
+    "model_training_started": false,
+    "config_sha256": "2ae2e778f9f2f966c01d3c249fbf77c0a448d03c764aae80ff8c6ae957680baa",
+    "passed_checks": 19,
+    "total_checks": 19,
+    "checks": {
+        "training_dataset_size": true,
+        "validation_dataset_size": true,
+        "internal_test_dataset_size": true,
+        "external_dataset_size": true,
+        "training_batch_shape": true,
+        "validation_batch_shape": true,
+        "float32_image_tensors": true,
+        "long_class_labels": true,
+        "valid_class_label_range": true,
+        "finite_training_values": true,
+        "finite_validation_values": true,
+        "training_batch_reproducibility": true,
+        "validation_batch_deterministic": true,
+        "augmentation_training_only": true,
+        "transform_configuration_equivalent": true,
+        "training_batch_membership": true,
+        "validation_batch_membership": true,
+        "source_sample_weights_uniform": true,
+        "source_batch_remains_on_cpu": true
+    },
+    "limitations": [
+        "Smoke tests cover selected batches only.",
+        "Batch size 16 requires model-specific GPU memory testing.",
+        "Multi-worker loading is not supported by the current RNG design.",
+        "Reproducibility was tested within the current software environment."
+    ]
+}

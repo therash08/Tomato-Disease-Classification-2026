@@ -1,0 +1,4 @@
+Dataset,Majority Class,Majority Count,Minority Class,Minority Count,Imbalance Ratio
+PlantVillage,Tomato___Tomato_Yellow_Leaf_Curl_Virus,5357,Tomato___Leaf_Mold,952,5.63
+PlantCity Train,tomato_early_blight,1525,tomato spider mites,508,3.0
+PlantCity Test,tomato_leaf_curl,413,tomato spider mites,127,3.25

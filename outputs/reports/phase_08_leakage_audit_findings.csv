@@ -1,0 +1,10 @@
+Area,Finding,Status,Limitation
+Cross-dataset exact overlap,0 exact file overlaps,PASS,Based on available SHA-256 hashes
+Cross-dataset pixel overlap,0 exact pixel overlaps,PASS,Based on decoded pixel hashes
+Cross-dataset perceptual similarity,0 pairs matched both hash thresholds,SCREENING COMPLETED,Perceptual hashes cannot prove biological independence
+Selected visual comparison,21 pairs quantitatively compared,PARTIAL REVIEW,Not an exhaustive visual audit
+PlantCity internal families,903 refined test families,PROVISIONAL,"Similarity-based candidate families, not verified leaf identities"
+PlantCity Train-Test overlap,897 shared primary candidate families,DOCUMENTED,PlantCity Train is not used for model training
+PlantVillage metadata,2339 unresolved primary images,LIMITATION,Incomplete official leaf-family coverage
+Mixed-label quarantine,36 images in three candidate families quarantined,DOCUMENTED,Disease labels require expert verification
+PlantCity provenance,All eight original class counts matched,COUNT VERIFIED,Individual original-to-augmented mapping not verified

@@ -1,0 +1,49 @@
+{
+    "phase": "14",
+    "cell": "01",
+    "status": "PILOT_GENERATED_VISUAL_REVIEW_PENDING",
+    "method": "HSV-Lab-guided GrabCut",
+    "pilot_images": 28,
+    "distinct_leaf_families": 28,
+    "masks_generated": 28,
+    "flagged_masks": 0,
+    "failed_masks": 0,
+    "source_training_only": true,
+    "validation_images_used": 0,
+    "internal_test_images_used": 0,
+    "external_test_images_used": 0,
+    "gpu_computation_used": false,
+    "segmentation_method_finalized": false,
+    "ground_truth_masks_available": false,
+    "configuration_sha256": "989fbf1fe0ba50ae067b28dfb4d9f4cb97136eafe6362d9f34c12243be0e331e",
+    "passed_checks": 12,
+    "total_checks": 12,
+    "checks": {
+        "locked_training_manifest_unchanged": true,
+        "twenty_eight_pilot_samples": true,
+        "seven_classes_represented": true,
+        "four_samples_per_class": true,
+        "distinct_leaf_families": true,
+        "training_samples_only": true,
+        "plantvillage_samples_only": true,
+        "all_original_images_unchanged": true,
+        "generated_masks_valid": true,
+        "extraction_results_complete": true,
+        "all_visual_review_figures_saved": true,
+        "visual_review_not_yet_finalized": true
+    },
+    "figure_files": [
+        "outputs\\figures\\phase_14\\01_pilot_foreground_review_sheet_1.png",
+        "outputs\\figures\\phase_14\\01_pilot_foreground_review_sheet_1.pdf",
+        "outputs\\figures\\phase_14\\01_pilot_foreground_review_sheet_2.png",
+        "outputs\\figures\\phase_14\\01_pilot_foreground_review_sheet_2.pdf"
+    ],
+    "limitations": [
+        "Thresholds are initial heuristic settings.",
+        "Diagnostic flags are not segmentation accuracy metrics.",
+        "Foreground masks may omit discolored or necrotic regions.",
+        "Foreground masks do not identify disease lesions.",
+        "Manual visual review is required.",
+        "No segmentation ground-truth comparison was performed."
+    ]
+}
