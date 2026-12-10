@@ -1,0 +1,38 @@
+{
+    "backbone": "ResNet18",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "max_epochs": 15,
+    "min_epochs": 8,
+    "patience": 5,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "eta_min": 1e-06,
+    "experiments": {
+        "A0_rgb_only": {
+            "background_replacement": false,
+            "alpha": 0.0,
+            "lambda": 0.0,
+            "quality_weighted": false
+        },
+        "A1_without_consistency": {
+            "background_replacement": true,
+            "alpha": 0.5,
+            "lambda": 0.0,
+            "quality_weighted": true
+        },
+        "A2_without_quality_weighting": {
+            "background_replacement": true,
+            "alpha": 0.5,
+            "lambda": 0.5,
+            "quality_weighted": false
+        }
+    },
+    "fcl_config_sha256": "ec2b83e1006d7932754bd7fb7bf65d8f3bb5004147db6008cfeebf30acc01d15",
+    "selection_metric": "Validation Macro-F1",
+    "external_test_allowed": false
+}

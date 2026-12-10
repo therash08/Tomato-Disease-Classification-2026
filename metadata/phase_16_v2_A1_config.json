@@ -1,0 +1,22 @@
+{
+    "variant": "A1_without_consistency",
+    "settings": {
+        "background_replacement": true,
+        "alpha": 0.5,
+        "lambda": 0.0,
+        "quality_weighted": false
+    },
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "batch_size": 16,
+    "max_epochs": 15,
+    "min_epochs": 8,
+    "patience": 5,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "eta_min": 1e-06,
+    "fcl_config_sha256": "ec2b83e1006d7932754bd7fb7bf65d8f3bb5004147db6008cfeebf30acc01d15"
+}
