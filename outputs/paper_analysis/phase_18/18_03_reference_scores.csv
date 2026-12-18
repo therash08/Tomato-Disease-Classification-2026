@@ -1,0 +1,3 @@
+,accuracy,macro_f1,weighted_f1
+Random guess,14.29,13.92,14.03
+Always Early Blight,17.27,4.21,3.28

@@ -1,0 +1,7 @@
+status,arm,seed,best_epoch,epochs_run,val_macro_f1,checkpoint,checkpoint_sha256,test_used_for_selection
+COMPLETED,official,42,11,15,1.0,outputs/models/phase_21_leakage/official/seed_42/best_model.pt,4ac9b37afb2dd59785fa1961fa2d6e2fe4aeee0910d1ee06b81009a93c817747,False
+COMPLETED,official,123,12,15,1.0,outputs/models/phase_21_leakage/official/seed_123/best_model.pt,377cc0a975d2df2b6283460a55f62f7a17464d9aef0afebec7c400e9b2e9e8b6,False
+COMPLETED,official,2026,9,14,0.9992121276524947,outputs/models/phase_21_leakage/official/seed_2026/best_model.pt,da9f00fd1b81e41e58af8e222176f67666bec755c5c6c61c154b067a1048976e,False
+COMPLETED,clean,42,12,15,0.9953391464855811,outputs/models/phase_21_leakage/clean/seed_42/best_model.pt,6326de59cf6813a1f353e978a29ad469aeb49bb3c11ab35930006b4ccfdee6d6,False
+COMPLETED,clean,123,10,15,0.9917131152419222,outputs/models/phase_21_leakage/clean/seed_123/best_model.pt,1d0446073121de46fecdaa5aa6f0014be0b3bbff04bbd9d7be5a9a25693cd652,False
+COMPLETED,clean,2026,15,15,0.993904730153134,outputs/models/phase_21_leakage/clean/seed_2026/best_model.pt,001ffe2ed671ebe1e6c27ab0da9d7689279afcb8af23e46d3475a220c6d54c25,False

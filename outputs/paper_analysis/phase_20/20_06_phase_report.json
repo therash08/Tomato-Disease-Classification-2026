@@ -1,0 +1,50 @@
+{
+    "phase": "20",
+    "name": "Background robustness test (RQ3)",
+    "status": "COMPLETED",
+    "training": false,
+    "new_inference": true,
+    "test_images": 1300,
+    "models": [
+        "A0",
+        "A1",
+        "A2",
+        "Context-FCL"
+    ],
+    "model_note": "Matched ablation chain A0-A2 plus Context-FCL. Baseline and Full FCL checkpoints were not on disk.",
+    "mask_source": "Official PlantVillage segmented images, commit 7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+    "backgrounds": [
+        "Original",
+        "Black",
+        "Smooth (FCL-seen)",
+        "Green (unseen)",
+        "Brown (unseen)"
+    ],
+    "rq3_verdict": "SUPPORTED",
+    "files": [
+        "20_01_mask_example.png",
+        "20_02_internal_test_mask_manifest.csv",
+        "20_02_mask_examples.png",
+        "20_03_background_variants.png",
+        "20_04_background_predictions.csv",
+        "20_04_background_variants_final.png",
+        "20_05_accuracy_table.csv",
+        "20_05_background_robustness.pdf",
+        "20_05_background_robustness.png",
+        "20_05_flip_rate_table.csv",
+        "20_05_macro_f1_table.csv",
+        "20_05_metrics_all_runs.csv",
+        "20_05_paired_flip_ci.csv",
+        "20_05_summary.csv"
+    ],
+    "key_findings": [
+        "Official PlantVillage segmented masks were ready for 1300/1303 internal test images; holes inside leaves were filled so lesions are never replaced.",
+        "A0 (no background replacement) falls from 99.4% to 58.6% accuracy on unseen backgrounds (worst 48.4%), and 41.4% of its predictions flip.",
+        "Background replacement (A1) keeps 96.7% accuracy (flip 3.2%); adding the consistency loss (A2) keeps 97.9% (flip 2.0%).",
+        "A2 vs A0: unseen flip rate -39.4 pp (95% CI -42.2 to -36.7).",
+        "A2 vs A1: unseen flip rate -1.28 pp (95% CI -1.74 to -0.83), so the consistency loss adds a small but real gain.",
+        "Context-FCL is weaker on the smooth texture background (88.3%), which it never saw in training.",
+        "Background-robust models still fail in the field: A2 external weighted F1 is 9.23%, so background bias alone does not explain the lab-to-field gap.",
+        "RQ3 (FCL reduces background dependence): SUPPORTED."
+    ]
+}

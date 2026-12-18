@@ -1,0 +1,40 @@
+{
+    "phase": "19",
+    "name": "Uncertainty and calibration (RQ4)",
+    "status": "COMPLETED",
+    "training": false,
+    "new_inference": false,
+    "models": [
+        "ResNet18",
+        "Full FCL",
+        "Context-FCL"
+    ],
+    "rq4_verdict": "NOT SUPPORTED",
+    "files": [
+        "19_01_accuracy_vs_confidence.csv",
+        "19_01_all_predictions.csv",
+        "19_02_confidence_all_seeds.csv",
+        "19_02_confidence_table.csv",
+        "19_02_external_confidence_hist.pdf",
+        "19_02_external_confidence_hist.png",
+        "19_03_calibration_all_seeds.csv",
+        "19_03_calibration_table.csv",
+        "19_03_reliability_diagram.pdf",
+        "19_03_reliability_diagram.png",
+        "19_04_auroc_all_seeds.csv",
+        "19_04_auroc_table.csv",
+        "19_04_error_detection_auroc.pdf",
+        "19_04_error_detection_auroc.png",
+        "19_04_seed_agreement.csv"
+    ],
+    "key_findings": [
+        "Internal: all models are well calibrated (ECE <= 0.45%).",
+        "External overconfidence (confidence - accuracy): ResNet18 72.8, Full FCL 58.8, Context-FCL 51.7 points.",
+        "Confidently wrong (>= 90% confidence) field images: ResNet18 60.3%, Full FCL 28.4%, Context-FCL 21.5%.",
+        "External ECE: ResNet18 72.8%, Full FCL 58.8%, Context-FCL 51.7%.",
+        "External Brier scores (1.21-1.50) are worse than a uniform 1/7 prediction (0.857).",
+        "External error detection AUROC is 46.6-54.4%, close to a random detector (50%).",
+        "ResNet18 seeds agree on 89.2% of field images, but accuracy is only 17.9% when they agree.",
+        "RQ4 hypothesis (disagreement beats confidence): NOT SUPPORTED."
+    ]
+}

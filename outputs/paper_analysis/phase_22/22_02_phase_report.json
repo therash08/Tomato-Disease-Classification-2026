@@ -1,0 +1,23 @@
+{
+    "phase": "22",
+    "name": "Computational cost",
+    "status": "COMPLETED",
+    "training": false,
+    "hardware": {
+        "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "pytorch": "2.8.0+cu126"
+    },
+    "files": [
+        "22_01_inference_cost.csv",
+        "22_02_cost_vs_performance.csv",
+        "22_02_training_cost.csv"
+    ],
+    "key_findings": [
+        "FCL and all its variants use the plain ResNet18 at test time: 11.18M parameters, 44.8 MB, 3.63 GFLOPs, 5.0 ms per image on the GPU and 83 ms on the CPU. FCL adds no inference cost.",
+        "FCL costs more only during training: 128 s per epoch vs 39 s for ResNet18 (3.3x), and 0.91 GiB vs 0.37 GiB peak VRAM (2.4x).",
+        "All training fits on a single 6 GB laptop GPU (max peak VRAM 1.02 GiB).",
+        "Lower FLOPs do not mean lower GPU latency: MobileNetV3-Large has 0.43 GFLOPs but 15.3 ms at batch 1, vs 5.0 ms for ResNet18. On the CPU it is the fastest (26 ms).",
+        "Model size does not buy field robustness: external weighted F1 ranges from 5.95% to 14.62% across 0.43-8.17 GFLOPs."
+    ]
+}

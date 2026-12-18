@@ -1,0 +1,39 @@
+{
+    "phase": "21",
+    "name": "Leakage experiment: official vs block-aware PlantCity split",
+    "status": "COMPLETED",
+    "training": true,
+    "runs": "2 protocols x 3 seeds, ImageNet ResNet18, Phase 13 recipe",
+    "model_selection": "Validation Macro-F1 only; test used once after freeze",
+    "note": "In-domain PlantCity experiment, separate from the source-only PlantVillage-to-PlantCity protocol.",
+    "leakage_significant": true,
+    "files": [
+        "21_01_leakage_audit.csv",
+        "21_01_leaked_examples.png",
+        "21_01_split_clean.csv",
+        "21_01_split_official.csv",
+        "21_03_frozen_checkpoints.csv",
+        "21_04_leakage_effect.pdf",
+        "21_04_leakage_effect.png",
+        "21_04_leakage_inflation_ci.csv",
+        "21_04_per_class_f1.csv",
+        "21_04_results_all_seeds.csv",
+        "21_04_results_table.csv",
+        "21_04_test_predictions_clean_seed123.csv",
+        "21_04_test_predictions_clean_seed2026.csv",
+        "21_04_test_predictions_clean_seed42.csv",
+        "21_04_test_predictions_official_seed123.csv",
+        "21_04_test_predictions_official_seed2026.csv",
+        "21_04_test_predictions_official_seed42.csv"
+    ],
+    "key_findings": [
+        "In the official PlantCity split, 99.7% of test images and 82.9% of validation images share a near-duplicate dependency block with training images; the clean split has 0%.",
+        "Leaked pairs are rotated, mirrored or zoomed copies of the same photo.",
+        "Same data, model and recipe: official test Macro-F1 100.00% (3/3 seeds perfect) vs clean 97.68%.",
+        "Leakage inflation: +2.32 pp Macro-F1 (95% CI 1.06 to 4.01); block-weighted +1.84 pp (0.92 to 2.85).",
+        "The official split hides every error: test error rate 0.00% vs 2.23% on the clean split.",
+        "Largest per-class gaps: Early Blight (5.1 pp) and Late Blight (4.3 pp).",
+        "Scale: leakage adds about 2.3 pp, while the lab-to-field shift removes 85.1-93.5 pp (Phase 18).",
+        "Leakage inflation: SIGNIFICANT (both 95% CIs exclude zero: True), moderate in size."
+    ]
+}

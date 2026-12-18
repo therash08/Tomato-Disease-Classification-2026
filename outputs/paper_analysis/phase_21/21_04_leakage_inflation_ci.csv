@@ -1,0 +1,3 @@
+metric,inflation (pp),ci_low,ci_high,ci_excludes_zero
+Test Macro-F1,2.319264265937818,1.0582920657196895,4.01100984607195,True
+Test weighted Macro-F1,1.836971456019981,0.92003931210701,2.8464650499915867,True

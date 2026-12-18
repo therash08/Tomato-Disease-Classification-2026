@@ -1,0 +1,3 @@
+protocol,train,val,test,test imgs with block in train (%),val imgs with block in train (%)
+Official (publisher),7306,1289,2316,99.65457685664938,82.85492629945695
+Clean (block-aware),7305,1290,2316,0.0,0.0

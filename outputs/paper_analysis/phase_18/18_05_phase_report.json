@@ -1,0 +1,28 @@
+{
+    "phase": "18",
+    "name": "Result consolidation",
+    "status": "COMPLETED",
+    "training": false,
+    "new_inference": false,
+    "files": [
+        "18_02_all_seed_results.csv",
+        "18_02_master_table.csv",
+        "18_02_mean_sd_summary.csv",
+        "18_03_ci_vs_random.csv",
+        "18_03_external_f1_vs_random.pdf",
+        "18_03_external_f1_vs_random.png",
+        "18_03_reference_scores.csv",
+        "18_04_prediction_share_all_seeds.csv",
+        "18_04_prediction_share_heatmap.pdf",
+        "18_04_prediction_share_heatmap.png",
+        "18_04_prediction_share_table.csv"
+    ],
+    "key_findings": [
+        "All 9 models reach over 99% internal Macro-F1, but drop by 85.1-93.5 points on PlantCity.",
+        "8 of 9 models score below random guessing (14.0% weighted Macro-F1).",
+        "Best model is Context-FCL with 14.62% (95% CI 13.28-15.94), which is same as random.",
+        "Models label 40-94% of field images as Early Blight (true share 17.3%).",
+        "Healthy is almost never predicted (max 0.9%, true share 16.6%). Spider Mites max 0.1% (true 5.4%).",
+        "Foreground learning reduces the Early Blight collapse: A0 82% -> Full FCL 64% -> Context-FCL 40%, but does not fix it."
+    ]
+}
